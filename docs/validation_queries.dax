@@ -1,0 +1,52 @@
+// DAX queries used for validation (saved in the PBIX: DAX query view -> Query 1 and Query 3)
+// V0 Overall totals
+EVALUATE
+ROW ( "Gross Sales", [Gross Sales], "Discount Amount", [Discount Amount], "Net Sales Before Returns", [Net Sales Before Returns],
+      "Returns Value", [Returns Value], "Net Revenue", [Net Revenue], "COGS", [COGS], "Gross Profit", [Gross Profit],
+      "Gross Margin %", [Gross Margin %], "Completed Orders", [Completed Orders], "Average Order Value", [Average Order Value],
+      "Return Rate %", [Return Rate %], "Revenue Target", [Revenue Target], "Target Attainment %", [Target Attainment %] )
+
+// V1 Completed order O000001
+EVALUATE
+CALCULATETABLE ( ROW ( "Gross Sales", [Gross Sales], "Discount Amount", [Discount Amount], "Net Sales Before Returns", [Net Sales Before Returns],
+    "Returns Value", [Returns Value], "Net Revenue", [Net Revenue], "COGS", [COGS], "Gross Profit", [Gross Profit], "Completed Orders", [Completed Orders] ),
+    order_lines[OrderID] = "O000001" )
+
+// V2 Cancelled order O000030
+EVALUATE
+CALCULATETABLE ( ROW ( "Gross Sales", [Gross Sales], "Net Revenue", [Net Revenue], "Completed Orders", [Completed Orders],
+    "Cancelled Orders", [Cancelled Orders], "Cancelled Gross Value (Excluded)", [Cancelled Gross Value (Excluded)] ),
+    order_lines[OrderID] = "O000030" )
+
+// V3 Return R00001 on line O000011-L2
+EVALUATE
+CALCULATETABLE ( ROW ( "Net Sales Before Returns", [Net Sales Before Returns], "Returns Value", [Returns Value], "Net Revenue", [Net Revenue],
+    "COGS", [COGS], "Gross Profit", [Gross Profit], "Units Returned", [Units Returned] ),
+    order_lines[LineID] = "O000011-L2" )
+
+// V4 Store-month target S01, January 2024
+EVALUATE
+CALCULATETABLE ( ROW ( "Revenue Target", [Revenue Target], "Net Revenue", [Net Revenue], "Target Attainment %", [Target Attainment %],
+    "Target Variance", [Target Variance], "Completed Orders", [Completed Orders] ),
+    stores[StoreID] = "S01", Calendar[Year-Month] = "2024-01" )
+
+// V5 Grain safety
+EVALUATE
+ROW ( "order_lines rows", COUNTROWS ( order_lines ), "Distinct LineID", DISTINCTCOUNT ( order_lines[LineID] ),
+      "returns rows", COUNTROWS ( returns ), "Sum ReturnQty (returns)", SUM ( returns[ReturnQty] ),
+      "Sum ReturnedQty (order_lines)", SUM ( order_lines[ReturnedQty] ), "monthly_targets rows", COUNTROWS ( monthly_targets ),
+      "Raw target sum", SUM ( monthly_targets[RevenueTargetKES] ), "Revenue Target measure", [Revenue Target],
+      "Null order dates", COUNTBLANK ( order_lines[OrderDate] ) )
+
+// V6 Mixed date: O000041 raw text was 26/09/2025
+EVALUATE
+SELECTCOLUMNS ( FILTER ( order_lines, order_lines[OrderID] = "O000041" ), "LineID", order_lines[LineID], "OrderDate (parsed)", order_lines[OrderDate] )
+
+// V7 Referential integrity (all should be blank/0)
+EVALUATE
+ROW ( "order_lines without Calendar match", COUNTROWS ( FILTER ( order_lines, ISBLANK ( RELATED ( Calendar[Date] ) ) ) ),
+      "targets without Calendar match", COUNTROWS ( FILTER ( monthly_targets, ISBLANK ( RELATED ( Calendar[Date] ) ) ) ),
+      "order_lines without store", COUNTROWS ( FILTER ( order_lines, ISBLANK ( RELATED ( stores[StoreID] ) ) ) ),
+      "order_lines without product", COUNTROWS ( FILTER ( order_lines, ISBLANK ( RELATED ( products[ProductID] ) ) ) ),
+      "order_lines without customer", COUNTROWS ( FILTER ( order_lines, ISBLANK ( RELATED ( customers[CustomerID] ) ) ) ),
+      "returns without line", COUNTROWS ( FILTER ( returns, ISBLANK ( RELATED ( order_lines[LineID] ) ) ) ) )
