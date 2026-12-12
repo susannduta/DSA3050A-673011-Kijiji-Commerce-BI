@@ -1,0 +1,31 @@
+DSA 3050A — Power BI 72-Hour Practical Examination Dataset
+SCENARIO: Kijiji Commerce, a fictional Kenyan omnichannel retailer.
+DATA: Synthetic, reproducibly generated teaching data (not genuine customer records).
+PERIOD: 01 Jan 2024–31 Dec 2025 (order dates). Currency: Kenyan shillings (KES).
+
+FILES / GRAIN / KEYS
+stores.csv — one row per store; StoreID is unique.
+products.csv — one row per product; ProductID is unique. UnitCostKES and ListPriceKES are attributes.
+customers.csv — one row per customer; CustomerID is unique.
+orders.csv — one row per order; OrderID is unique; CustomerID and StoreID are foreign keys.
+order_lines.csv — one row per order line; LineID is unique; OrderID and ProductID are foreign keys.
+returns.csv — one row per return; ReturnID unique; LineID references order_lines.
+monthly_targets.csv — one row per store and calendar month; TargetID is unique.
+
+BUSINESS RULES
+1. Only orders with OrderStatus = Completed count toward sales, profit, and revenue performance.
+2. Gross sales = Quantity × UnitPriceKES for qualifying order lines.
+3. Net sales before returns = Quantity × UnitPriceKES × (1 − DiscountPct / 100).
+4. Returns value = ReturnQty × UnitPriceKES × (1 − DiscountPct / 100), qualifying completed orders only.
+5. Net revenue = Net sales before returns − Returns value; ShippingKES is excluded from revenue.
+6. Cost of goods sold (COGS) = (Quantity − ReturnedQty) × UnitCostKES, qualifying completed orders only.
+7. Gross profit = Net revenue − COGS. Margin % = Gross profit / Net revenue.
+8. ShippingKES is per order LINE, for reporting costs only; do not add to net revenue.
+9. Blank DiscountPct represents zero discount; categorical whitespace/case and mixed order-date formats require cleaning.
+10. Targets are by store and month; do NOT directly sum monthly targets across duplicated order lines.
+11. All data is fictional. Do not claim analysis concerns real customers or a real company.
+
+NOTES
+Power BI Desktop is expected; no paid workspace or Power BI Service publication required.
+Original source CSVs should remain untouched. Transform in Power Query and document choices.
+The answer key is intentionally not included.

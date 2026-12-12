@@ -1,0 +1,18 @@
+# Power BI temporary and cache files
+*.pbix.bak
+~$*
+*.tmp
+.pbi/
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+# Editor and OS caches
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+# Credentials - never commit
+.env
+*.pem
+*.key
+credentials*

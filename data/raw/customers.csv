@@ -1,0 +1,2201 @@
+﻿CustomerID,CustomerSegment,County,JoinDate,AcquisitionChannel
+C00001,Consumer,Nakuru,2023-11-02,Social
+C00002,Consumer,Nairobi,2022-11-14,Paid Search
+C00003,Consumer,Uasin Gishu,2024-02-08,Organic
+C00004,Corporate,Kisumu,2023-05-24,Paid Search
+C00005,Corporate,Nakuru,2023-10-16,Referral
+C00006,Consumer,Nakuru,2024-02-04,Organic
+C00007,Consumer,Nairobi,2022-10-08,Social
+C00008,Consumer,Kisumu,2024-07-23,Paid Search
+C00009,Consumer,Mombasa,2024-07-29,Organic
+C00010,Consumer,Machakos,2022-10-31,Referral
+C00011,SME,Nakuru,2024-02-04,Organic
+C00012,SME,Kisumu,2023-05-01,Referral
+C00013,Consumer,Mombasa,2023-05-13,Paid Search
+C00014,SME,Uasin Gishu,2022-04-14,Referral
+C00015,Consumer,Nairobi,2023-07-10,Referral
+C00016,Consumer,Machakos,2024-01-16,Referral
+C00017,SME,Mombasa,2022-05-31,Referral
+C00018,SME,Nairobi,2024-06-25,Paid Search
+C00019,Consumer,Uasin Gishu,2022-10-26,Organic
+C00020,SME,Nairobi,2023-05-16,Social
+C00021,Consumer,Nakuru,2022-01-14,Referral
+C00022,SME,Mombasa,2023-02-12,Social
+C00023,Consumer,Mombasa,2022-12-22,Organic
+C00024,Consumer,Uasin Gishu,2022-01-18,Paid Search
+C00025,Consumer,Machakos,2023-10-01,Paid Search
+C00026,Consumer,Kisumu,2024-10-24,Referral
+C00027,Consumer,Nairobi,2022-03-31,Referral
+C00028,Consumer,Nakuru,2022-10-27,Paid Search
+C00029,Consumer,Kiambu,2024-10-21,Referral
+C00030,Consumer,Nairobi,2023-04-13,Paid Search
+C00031,SME,Kiambu,2023-08-04,Referral
+C00032,Consumer,Kiambu,2022-03-08,Paid Search
+C00033,Consumer,Nairobi,2023-09-26,Social
+C00034,Consumer,Kisumu,2022-12-22,Social
+C00035,SME,Mombasa,2023-04-19,Paid Search
+C00036,Consumer,Uasin Gishu,2024-03-23,Organic
+C00037,Corporate,Kiambu,2023-05-08,Referral
+C00038,Consumer,Uasin Gishu,2022-05-12,Referral
+C00039,Consumer,Mombasa,2023-11-11,Organic
+C00040,Consumer,Uasin Gishu,2023-12-06,Referral
+C00041,Consumer,Kiambu,2023-11-24,Organic
+C00042,Corporate,Nairobi,2024-07-23,Paid Search
+C00043,Consumer,Machakos,2022-05-06,Paid Search
+C00044,Consumer,Uasin Gishu,2023-04-13,Organic
+C00045,Consumer,Kisumu,2023-01-16,Organic
+C00046,Consumer,Nairobi,2022-04-13,Paid Search
+C00047,SME,Nakuru,2024-08-15,Paid Search
+C00048,Consumer,Uasin Gishu,2024-02-07,Social
+C00049,Consumer,Machakos,2022-08-06,Referral
+C00050,Consumer,Uasin Gishu,2023-10-19,Paid Search
+C00051,Consumer,Nairobi,2022-04-02,Referral
+C00052,Consumer,Nakuru,2022-03-18,Organic
+C00053,SME,Nairobi,2024-07-09,Paid Search
+C00054,Consumer,Kisumu,2023-12-11,Paid Search
+C00055,Consumer,Kiambu,2023-01-20,Referral
+C00056,Consumer,Nairobi,2024-06-12,Referral
+C00057,SME,Machakos,2023-02-09,Organic
+C00058,SME,Machakos,2022-06-16,Organic
+C00059,Consumer,Kisumu,2023-09-26,Social
+C00060,Consumer,Mombasa,2022-11-10,Referral
+C00061,Consumer,Machakos,2023-09-05,Organic
+C00062,Consumer,Nakuru,2024-04-10,Paid Search
+C00063,SME,Nakuru,2023-09-06,Social
+C00064,Consumer,Machakos,2024-04-28,Referral
+C00065,Consumer,Mombasa,2022-08-18,Referral
+C00066,Consumer,Nairobi,2024-07-10,Paid Search
+C00067,Consumer,Uasin Gishu,2023-09-23,Social
+C00068,Consumer,Nairobi,2023-05-07,Paid Search
+C00069,Consumer,Uasin Gishu,2022-01-16,Social
+C00070,Consumer,Machakos,2022-01-15,Referral
+C00071,Consumer,Kiambu,2022-10-16,Referral
+C00072,SME,Mombasa,2023-10-12,Referral
+C00073,SME,Uasin Gishu,2023-04-10,Referral
+C00074,SME,Mombasa,2022-10-16,Referral
+C00075,Consumer,Nairobi,2023-06-25,Paid Search
+C00076,SME,Nakuru,2022-01-18,Organic
+C00077,Consumer,Kisumu,2022-01-10,Social
+C00078,Consumer,Nairobi,2023-07-30,Referral
+C00079,SME,Machakos,2024-09-06,Referral
+C00080,Consumer,Uasin Gishu,2024-09-24,Paid Search
+C00081,Corporate,Nakuru,2024-05-24,Referral
+C00082,SME,Nairobi,2022-11-11,Social
+C00083,Consumer,Machakos,2022-05-08,Organic
+C00084,Consumer,Nairobi,2022-09-13,Social
+C00085,Consumer,Nakuru,2024-05-08,Organic
+C00086,Consumer,Kisumu,2023-12-02,Paid Search
+C00087,Consumer,Machakos,2023-08-05,Referral
+C00088,Corporate,Kisumu,2022-07-10,Social
+C00089,SME,Mombasa,2024-10-09,Paid Search
+C00090,Consumer,Nakuru,2022-10-19,Paid Search
+C00091,Consumer,Machakos,2023-05-20,Organic
+C00092,Consumer,Kisumu,2023-10-07,Paid Search
+C00093,Consumer,Nairobi,2022-02-05,Referral
+C00094,Consumer,Nakuru,2024-07-12,Social
+C00095,SME,Kisumu,2022-10-24,Social
+C00096,SME,Uasin Gishu,2022-08-07,Paid Search
+C00097,Corporate,Nakuru,2024-02-04,Organic
+C00098,Consumer,Uasin Gishu,2024-05-01,Social
+C00099,Consumer,Machakos,2023-05-25,Paid Search
+C00100,Consumer,Machakos,2024-04-24,Social
+C00101,SME,Kiambu,2024-09-23,Paid Search
+C00102,Consumer,Mombasa,2022-03-05,Referral
+C00103,Consumer,Kiambu,2022-03-20,Organic
+C00104,Consumer,Machakos,2024-06-21,Referral
+C00105,Consumer,Mombasa,2024-01-19,Paid Search
+C00106,SME,Nakuru,2023-09-07,Referral
+C00107,Consumer,Kisumu,2023-07-16,Referral
+C00108,Consumer,Kisumu,2022-07-19,Social
+C00109,Consumer,Kiambu,2023-03-07,Paid Search
+C00110,Consumer,Nakuru,2023-09-06,Referral
+C00111,Consumer,Mombasa,2023-04-06,Referral
+C00112,Consumer,Nairobi,2024-03-26,Referral
+C00113,Consumer,Mombasa,2023-12-20,Organic
+C00114,Consumer,Mombasa,2024-05-01,Paid Search
+C00115,Consumer,Kisumu,2022-11-25,Social
+C00116,SME,Kiambu,2022-06-06,Social
+C00117,Consumer,Nakuru,2022-09-09,Paid Search
+C00118,Corporate,Uasin Gishu,2023-08-19,Referral
+C00119,Consumer,Mombasa,2023-03-24,Social
+C00120,Consumer,Nakuru,2023-03-11,Social
+C00121,SME,Nairobi,2023-05-29,Social
+C00122,Consumer,Kiambu,2023-10-22,Referral
+C00123,Consumer,Kiambu,2023-05-03,Referral
+C00124,Consumer,Uasin Gishu,2022-09-06,Referral
+C00125,SME,Mombasa,2023-02-14,Organic
+C00126,Consumer,Machakos,2023-09-21,Organic
+C00127,Consumer,Machakos,2023-04-09,Social
+C00128,SME,Machakos,2024-10-23,Referral
+C00129,SME,Mombasa,2023-02-24,Social
+C00130,Consumer,Nairobi,2024-11-07,Referral
+C00131,Consumer,Machakos,2023-02-14,Organic
+C00132,Consumer,Nairobi,2022-11-18,Paid Search
+C00133,Consumer,Nakuru,2022-10-30,Referral
+C00134,Consumer,Machakos,2023-01-16,Organic
+C00135,SME,Kisumu,2023-10-13,Paid Search
+C00136,Consumer,Kisumu,2022-09-19,Paid Search
+C00137,Consumer,Nairobi,2022-04-12,Organic
+C00138,Consumer,Nakuru,2024-09-29,Organic
+C00139,Corporate,Nairobi,2023-07-28,Referral
+C00140,Consumer,Mombasa,2024-06-30,Referral
+C00141,Corporate,Kiambu,2024-10-09,Social
+C00142,Consumer,Machakos,2022-02-08,Paid Search
+C00143,SME,Kisumu,2022-12-26,Organic
+C00144,Consumer,Mombasa,2024-05-15,Paid Search
+C00145,Consumer,Mombasa,2022-11-22,Referral
+C00146,Consumer,Mombasa,2022-04-20,Social
+C00147,Consumer,Machakos,2022-08-12,Referral
+C00148,SME,Kiambu,2023-05-30,Paid Search
+C00149,Consumer,Nairobi,2024-08-06,Organic
+C00150,Consumer,Machakos,2022-12-27,Social
+C00151,Consumer,Machakos,2024-05-13,Referral
+C00152,Corporate,Machakos,2024-11-05,Social
+C00153,Consumer,Nairobi,2023-02-21,Paid Search
+C00154,Consumer,Nakuru,2022-02-07,Paid Search
+C00155,SME,Mombasa,2023-07-31,Organic
+C00156,Consumer,Mombasa,2024-01-04,Referral
+C00157,Consumer,Mombasa,2023-09-28,Social
+C00158,Consumer,Kiambu,2024-09-05,Social
+C00159,SME,Mombasa,2023-08-03,Referral
+C00160,Consumer,Uasin Gishu,2023-02-07,Paid Search
+C00161,Consumer,Nakuru,2023-03-06,Paid Search
+C00162,Corporate,Nairobi,2024-07-08,Paid Search
+C00163,Consumer,Machakos,2022-03-28,Organic
+C00164,Consumer,Nakuru,2022-08-11,Organic
+C00165,Consumer,Machakos,2022-04-08,Paid Search
+C00166,Consumer,Kisumu,2022-01-18,Organic
+C00167,Consumer,Kiambu,2024-11-11,Referral
+C00168,SME,Nakuru,2022-11-30,Referral
+C00169,Consumer,Machakos,2023-07-14,Referral
+C00170,Consumer,Kisumu,2023-03-17,Paid Search
+C00171,SME,Nakuru,2023-12-14,Organic
+C00172,Consumer,Kisumu,2022-08-08,Referral
+C00173,Consumer,Nairobi,2022-11-18,Referral
+C00174,SME,Kisumu,2024-09-24,Paid Search
+C00175,Consumer,Uasin Gishu,2022-05-01,Referral
+C00176,Consumer,Nakuru,2024-08-05,Paid Search
+C00177,SME,Uasin Gishu,2023-11-17,Organic
+C00178,Consumer,Nairobi,2023-11-17,Referral
+C00179,SME,Nairobi,2023-03-03,Organic
+C00180,Consumer,Kisumu,2022-09-14,Paid Search
+C00181,Consumer,Mombasa,2022-11-16,Organic
+C00182,SME,Kiambu,2022-08-08,Social
+C00183,Consumer,Kiambu,2022-11-12,Referral
+C00184,Consumer,Machakos,2022-09-10,Organic
+C00185,Consumer,Mombasa,2023-04-26,Referral
+C00186,SME,Kisumu,2023-10-08,Referral
+C00187,Consumer,Nakuru,2022-05-29,Organic
+C00188,Consumer,Nairobi,2022-01-17,Paid Search
+C00189,Consumer,Machakos,2022-04-28,Social
+C00190,SME,Kiambu,2024-05-19,Organic
+C00191,Consumer,Mombasa,2024-01-03,Referral
+C00192,SME,Nairobi,2022-12-17,Organic
+C00193,SME,Nairobi,2023-11-18,Organic
+C00194,SME,Kiambu,2023-09-10,Referral
+C00195,SME,Nakuru,2024-02-17,Paid Search
+C00196,Consumer,Kiambu,2022-02-26,Paid Search
+C00197,Consumer,Machakos,2023-07-09,Paid Search
+C00198,Consumer,Machakos,2023-07-13,Paid Search
+C00199,Consumer,Mombasa,2023-09-22,Social
+C00200,Consumer,Nairobi,2023-08-14,Paid Search
+C00201,SME,Kiambu,2023-11-24,Organic
+C00202,Consumer,Mombasa,2022-03-04,Organic
+C00203,Consumer,Nakuru,2023-09-07,Social
+C00204,Consumer,Uasin Gishu,2023-05-07,Referral
+C00205,SME,Kisumu,2022-12-31,Social
+C00206,Consumer,Mombasa,2022-11-21,Referral
+C00207,Consumer,Kiambu,2022-03-25,Social
+C00208,Consumer,Nakuru,2023-10-17,Social
+C00209,SME,Kiambu,2023-07-18,Social
+C00210,Consumer,Kisumu,2023-11-25,Social
+C00211,Consumer,Mombasa,2023-03-26,Organic
+C00212,Consumer,Machakos,2023-11-19,Paid Search
+C00213,Consumer,Nakuru,2023-09-27,Referral
+C00214,SME,Nairobi,2022-11-25,Paid Search
+C00215,SME,Nairobi,2023-03-22,Referral
+C00216,SME,Kiambu,2023-03-28,Organic
+C00217,SME,Kiambu,2023-07-17,Paid Search
+C00218,Consumer,Machakos,2023-09-30,Organic
+C00219,SME,Mombasa,2024-07-11,Social
+C00220,Consumer,Kiambu,2022-08-09,Social
+C00221,Consumer,Kiambu,2023-06-28,Organic
+C00222,Consumer,Uasin Gishu,2023-04-16,Paid Search
+C00223,SME,Mombasa,2024-04-17,Paid Search
+C00224,Consumer,Mombasa,2023-08-31,Paid Search
+C00225,Consumer,Kiambu,2022-10-13,Organic
+C00226,SME,Nairobi,2023-01-02,Social
+C00227,SME,Nakuru,2022-04-24,Paid Search
+C00228,Consumer,Machakos,2023-09-07,Social
+C00229,SME,Machakos,2023-09-27,Paid Search
+C00230,SME,Kiambu,2023-04-30,Organic
+C00231,Consumer,Nakuru,2024-06-05,Referral
+C00232,Consumer,Kiambu,2022-12-22,Organic
+C00233,Consumer,Uasin Gishu,2024-02-05,Paid Search
+C00234,SME,Nairobi,2024-05-15,Referral
+C00235,Corporate,Uasin Gishu,2024-08-13,Organic
+C00236,Consumer,Machakos,2022-07-08,Referral
+C00237,Consumer,Machakos,2023-02-01,Organic
+C00238,SME,Mombasa,2023-06-14,Social
+C00239,Consumer,Kiambu,2022-08-03,Referral
+C00240,SME,Mombasa,2024-08-21,Referral
+C00241,Consumer,Nairobi,2024-01-07,Organic
+C00242,Consumer,Mombasa,2024-02-11,Organic
+C00243,Consumer,Uasin Gishu,2022-09-06,Organic
+C00244,Consumer,Nairobi,2022-03-09,Paid Search
+C00245,Consumer,Nakuru,2024-03-30,Social
+C00246,Consumer,Nairobi,2024-06-10,Paid Search
+C00247,Consumer,Mombasa,2024-05-02,Organic
+C00248,Consumer,Machakos,2024-07-13,Paid Search
+C00249,Corporate,Nairobi,2022-09-14,Paid Search
+C00250,SME,Nakuru,2022-09-10,Referral
+C00251,Consumer,Mombasa,2024-09-01,Social
+C00252,Consumer,Uasin Gishu,2024-10-25,Social
+C00253,Consumer,Mombasa,2022-12-23,Referral
+C00254,Corporate,Nairobi,2022-10-17,Referral
+C00255,SME,Mombasa,2022-09-06,Organic
+C00256,Consumer,Kiambu,2022-02-04,Referral
+C00257,Consumer,Machakos,2023-03-24,Organic
+C00258,Consumer,Kiambu,2022-03-10,Referral
+C00259,Consumer,Kiambu,2023-06-29,Paid Search
+C00260,Consumer,Nakuru,2023-11-03,Social
+C00261,Consumer,Mombasa,2022-03-13,Referral
+C00262,SME,Uasin Gishu,2024-07-21,Organic
+C00263,Consumer,Machakos,2024-06-08,Referral
+C00264,Consumer,Kiambu,2023-10-27,Organic
+C00265,SME,Kisumu,2022-11-06,Organic
+C00266,Consumer,Machakos,2022-11-29,Organic
+C00267,Consumer,Uasin Gishu,2023-07-06,Referral
+C00268,Consumer,Kisumu,2023-08-05,Organic
+C00269,SME,Kisumu,2022-08-14,Paid Search
+C00270,Consumer,Nakuru,2023-07-12,Paid Search
+C00271,Consumer,Nairobi,2022-09-11,Referral
+C00272,Consumer,Machakos,2023-04-20,Social
+C00273,Consumer,Machakos,2023-06-18,Social
+C00274,Consumer,Kiambu,2024-07-06,Organic
+C00275,Consumer,Machakos,2022-05-22,Social
+C00276,Consumer,Kisumu,2022-10-08,Social
+C00277,Consumer,Nakuru,2023-04-19,Social
+C00278,Consumer,Uasin Gishu,2023-11-18,Paid Search
+C00279,Corporate,Kiambu,2023-02-10,Social
+C00280,Consumer,Kisumu,2022-04-11,Organic
+C00281,SME,Machakos,2023-12-04,Social
+C00282,Consumer,Nakuru,2023-06-25,Paid Search
+C00283,Consumer,Machakos,2023-03-28,Social
+C00284,SME,Nakuru,2023-09-24,Referral
+C00285,Consumer,Mombasa,2022-05-19,Organic
+C00286,Corporate,Uasin Gishu,2024-08-22,Paid Search
+C00287,Consumer,Mombasa,2022-11-04,Social
+C00288,Consumer,Kisumu,2022-02-02,Paid Search
+C00289,Consumer,Mombasa,2022-06-05,Organic
+C00290,SME,Kiambu,2023-11-01,Social
+C00291,Corporate,Kisumu,2024-09-04,Organic
+C00292,Consumer,Machakos,2022-05-18,Paid Search
+C00293,Consumer,Nairobi,2023-04-22,Organic
+C00294,Consumer,Kiambu,2022-11-22,Social
+C00295,SME,Nakuru,2023-10-14,Social
+C00296,SME,Mombasa,2024-05-11,Social
+C00297,Consumer,Nairobi,2024-04-27,Paid Search
+C00298,Consumer,Kisumu,2023-03-15,Organic
+C00299,Consumer,Nakuru,2024-04-18,Paid Search
+C00300,Consumer,Machakos,2023-02-18,Organic
+C00301,Consumer,Kiambu,2023-02-21,Social
+C00302,Consumer,Machakos,2023-11-09,Paid Search
+C00303,SME,Nakuru,2022-01-08,Referral
+C00304,Consumer,Nairobi,2024-05-16,Organic
+C00305,SME,Kisumu,2022-12-02,Referral
+C00306,Consumer,Uasin Gishu,2022-04-28,Organic
+C00307,Consumer,Uasin Gishu,2024-05-22,Referral
+C00308,Consumer,Kiambu,2024-02-28,Referral
+C00309,Consumer,Nakuru,2024-09-06,Organic
+C00310,SME,Nakuru,2022-07-24,Paid Search
+C00311,Consumer,Mombasa,2022-03-05,Social
+C00312,Consumer,Nairobi,2022-02-09,Organic
+C00313,Consumer,Kiambu,2024-10-01,Paid Search
+C00314,SME,Machakos,2022-08-04,Organic
+C00315,Consumer,Nakuru,2023-05-25,Paid Search
+C00316,Consumer,Mombasa,2024-05-02,Social
+C00317,SME,Nairobi,2023-03-27,Organic
+C00318,Consumer,Kisumu,2023-04-07,Paid Search
+C00319,Consumer,Kisumu,2023-02-03,Social
+C00320,Corporate,Kiambu,2023-01-30,Referral
+C00321,Consumer,Kiambu,2023-09-29,Organic
+C00322,Consumer,Kisumu,2022-07-23,Social
+C00323,SME,Kiambu,2024-08-08,Social
+C00324,SME,Machakos,2022-12-15,Paid Search
+C00325,Consumer,Mombasa,2023-10-22,Social
+C00326,SME,Uasin Gishu,2023-05-11,Social
+C00327,SME,Nakuru,2023-03-26,Social
+C00328,Consumer,Machakos,2022-07-24,Paid Search
+C00329,SME,Mombasa,2022-12-19,Social
+C00330,Consumer,Nakuru,2024-04-21,Paid Search
+C00331,Consumer,Nakuru,2024-02-05,Social
+C00332,SME,Uasin Gishu,2022-09-30,Referral
+C00333,Consumer,Uasin Gishu,2022-04-20,Paid Search
+C00334,Consumer,Kisumu,2024-06-24,Organic
+C00335,Consumer,Kiambu,2022-05-30,Organic
+C00336,Consumer,Kisumu,2024-01-08,Referral
+C00337,Consumer,Machakos,2024-11-10,Referral
+C00338,Consumer,Nairobi,2022-05-20,Social
+C00339,Consumer,Machakos,2024-04-10,Social
+C00340,Consumer,Mombasa,2023-01-14,Paid Search
+C00341,SME,Mombasa,2022-11-18,Social
+C00342,SME,Mombasa,2023-09-22,Referral
+C00343,Corporate,Nakuru,2023-08-17,Paid Search
+C00344,Consumer,Kiambu,2022-03-16,Organic
+C00345,Consumer,Kiambu,2023-01-28,Social
+C00346,Consumer,Nakuru,2022-05-25,Social
+C00347,Consumer,Kisumu,2023-03-14,Paid Search
+C00348,Consumer,Nairobi,2024-07-09,Social
+C00349,Consumer,Kiambu,2023-08-11,Organic
+C00350,Corporate,Uasin Gishu,2024-02-24,Organic
+C00351,Consumer,Kisumu,2023-08-07,Social
+C00352,Consumer,Mombasa,2023-09-23,Social
+C00353,Corporate,Mombasa,2024-06-12,Organic
+C00354,Consumer,Mombasa,2023-02-26,Referral
+C00355,Consumer,Machakos,2023-01-11,Paid Search
+C00356,Consumer,Kiambu,2022-08-12,Referral
+C00357,SME,Uasin Gishu,2023-05-11,Organic
+C00358,Consumer,Kiambu,2023-09-17,Paid Search
+C00359,SME,Nakuru,2022-01-30,Social
+C00360,SME,Uasin Gishu,2024-07-15,Organic
+C00361,SME,Machakos,2022-01-26,Social
+C00362,Consumer,Kisumu,2023-04-08,Referral
+C00363,SME,Nakuru,2024-03-13,Paid Search
+C00364,Consumer,Kiambu,2022-11-27,Social
+C00365,Consumer,Kiambu,2024-01-03,Social
+C00366,Consumer,Nakuru,2022-08-28,Social
+C00367,SME,Machakos,2024-10-08,Paid Search
+C00368,SME,Nairobi,2022-04-16,Organic
+C00369,Consumer,Kisumu,2023-03-24,Referral
+C00370,Consumer,Mombasa,2023-10-02,Referral
+C00371,Consumer,Kisumu,2022-12-09,Paid Search
+C00372,SME,Mombasa,2024-01-26,Referral
+C00373,Consumer,Mombasa,2024-05-21,Referral
+C00374,Consumer,Kiambu,2022-08-13,Organic
+C00375,Consumer,Uasin Gishu,2023-06-08,Referral
+C00376,Consumer,Nairobi,2022-02-16,Social
+C00377,Consumer,Uasin Gishu,2024-11-07,Referral
+C00378,Consumer,Kiambu,2023-05-20,Social
+C00379,Corporate,Kiambu,2023-07-01,Organic
+C00380,SME,Machakos,2022-04-20,Social
+C00381,Consumer,Mombasa,2024-03-02,Referral
+C00382,Consumer,Mombasa,2023-04-26,Referral
+C00383,Consumer,Nairobi,2024-09-04,Social
+C00384,Corporate,Mombasa,2022-11-03,Organic
+C00385,Consumer,Uasin Gishu,2024-02-03,Referral
+C00386,Consumer,Uasin Gishu,2022-11-10,Referral
+C00387,Consumer,Kiambu,2023-08-13,Organic
+C00388,Consumer,Machakos,2023-11-21,Referral
+C00389,Consumer,Nairobi,2024-10-11,Organic
+C00390,Consumer,Nakuru,2024-10-23,Referral
+C00391,SME,Uasin Gishu,2024-05-18,Social
+C00392,Consumer,Kisumu,2023-12-15,Referral
+C00393,Corporate,Kisumu,2022-02-14,Organic
+C00394,Consumer,Kiambu,2024-03-15,Paid Search
+C00395,Corporate,Uasin Gishu,2022-10-23,Organic
+C00396,Consumer,Machakos,2024-01-13,Referral
+C00397,Consumer,Kiambu,2022-08-07,Organic
+C00398,SME,Kisumu,2023-04-03,Organic
+C00399,SME,Kisumu,2024-09-19,Organic
+C00400,SME,Uasin Gishu,2024-05-04,Referral
+C00401,Consumer,Kisumu,2023-11-13,Social
+C00402,Consumer,Uasin Gishu,2024-10-04,Paid Search
+C00403,Consumer,Nairobi,2023-10-22,Referral
+C00404,Consumer,Nairobi,2022-07-12,Paid Search
+C00405,Consumer,Nakuru,2023-02-15,Organic
+C00406,Consumer,Kiambu,2022-02-27,Paid Search
+C00407,SME,Nairobi,2022-06-13,Paid Search
+C00408,Consumer,Machakos,2022-04-07,Referral
+C00409,SME,Nakuru,2022-01-10,Social
+C00410,Consumer,Kiambu,2024-06-13,Organic
+C00411,Consumer,Nakuru,2023-04-24,Organic
+C00412,SME,Nairobi,2022-05-18,Paid Search
+C00413,Consumer,Nakuru,2023-01-27,Referral
+C00414,Consumer,Nakuru,2023-04-19,Paid Search
+C00415,SME,Machakos,2024-02-20,Organic
+C00416,Consumer,Kisumu,2023-02-19,Social
+C00417,Corporate,Kisumu,2024-04-09,Organic
+C00418,Consumer,Kiambu,2023-07-01,Referral
+C00419,SME,Machakos,2022-06-22,Referral
+C00420,Consumer,Machakos,2022-10-24,Paid Search
+C00421,Consumer,Uasin Gishu,2023-04-25,Organic
+C00422,Consumer,Machakos,2024-10-27,Social
+C00423,Consumer,Machakos,2022-01-01,Organic
+C00424,Consumer,Nairobi,2022-01-23,Social
+C00425,Consumer,Kisumu,2024-11-01,Referral
+C00426,Consumer,Mombasa,2023-03-09,Social
+C00427,Consumer,Mombasa,2023-08-19,Organic
+C00428,Consumer,Mombasa,2023-01-19,Paid Search
+C00429,SME,Nairobi,2023-11-26,Paid Search
+C00430,SME,Machakos,2024-10-27,Paid Search
+C00431,Consumer,Kisumu,2024-06-06,Paid Search
+C00432,Consumer,Uasin Gishu,2023-03-05,Referral
+C00433,SME,Machakos,2023-06-08,Organic
+C00434,SME,Nairobi,2024-07-06,Social
+C00435,Consumer,Machakos,2023-12-08,Organic
+C00436,Consumer,Machakos,2024-07-01,Organic
+C00437,Consumer,Nakuru,2024-09-11,Organic
+C00438,SME,Mombasa,2023-04-03,Paid Search
+C00439,SME,Kiambu,2023-05-24,Social
+C00440,Consumer,Kisumu,2023-11-20,Referral
+C00441,SME,Nakuru,2024-04-29,Referral
+C00442,Consumer,Mombasa,2024-09-16,Paid Search
+C00443,Consumer,Kisumu,2022-05-28,Paid Search
+C00444,Consumer,Machakos,2024-02-13,Organic
+C00445,Consumer,Mombasa,2023-03-12,Organic
+C00446,Corporate,Nairobi,2022-06-09,Referral
+C00447,Consumer,Nairobi,2023-05-27,Paid Search
+C00448,Consumer,Mombasa,2024-04-29,Social
+C00449,Consumer,Nairobi,2022-02-23,Organic
+C00450,Consumer,Nairobi,2023-07-16,Organic
+C00451,Consumer,Kiambu,2022-06-24,Referral
+C00452,Consumer,Nairobi,2022-03-28,Social
+C00453,Consumer,Mombasa,2023-01-28,Referral
+C00454,Corporate,Mombasa,2023-03-27,Referral
+C00455,Consumer,Machakos,2024-02-21,Referral
+C00456,Consumer,Nairobi,2022-09-19,Referral
+C00457,Consumer,Uasin Gishu,2022-10-04,Paid Search
+C00458,Corporate,Machakos,2024-10-12,Social
+C00459,Consumer,Nakuru,2022-09-07,Referral
+C00460,Consumer,Kiambu,2022-05-04,Organic
+C00461,Consumer,Uasin Gishu,2024-11-09,Social
+C00462,SME,Nakuru,2024-09-29,Social
+C00463,SME,Machakos,2022-01-24,Referral
+C00464,Consumer,Kiambu,2023-12-07,Organic
+C00465,Consumer,Mombasa,2022-03-15,Organic
+C00466,Consumer,Nairobi,2024-01-28,Referral
+C00467,Consumer,Mombasa,2024-01-28,Referral
+C00468,Consumer,Mombasa,2023-12-19,Referral
+C00469,Consumer,Machakos,2022-09-16,Organic
+C00470,Consumer,Nakuru,2024-08-21,Organic
+C00471,Consumer,Nakuru,2024-05-20,Social
+C00472,Consumer,Mombasa,2023-03-14,Social
+C00473,Consumer,Mombasa,2022-12-25,Social
+C00474,Consumer,Kiambu,2023-04-01,Paid Search
+C00475,Consumer,Nairobi,2023-11-10,Paid Search
+C00476,Consumer,Mombasa,2024-07-11,Social
+C00477,Consumer,Uasin Gishu,2023-05-06,Organic
+C00478,Consumer,Nakuru,2023-06-22,Social
+C00479,Consumer,Nakuru,2024-02-02,Referral
+C00480,Consumer,Nakuru,2022-02-27,Social
+C00481,SME,Kisumu,2022-03-12,Organic
+C00482,SME,Kiambu,2023-11-03,Paid Search
+C00483,Consumer,Mombasa,2023-05-30,Organic
+C00484,SME,Nairobi,2022-01-01,Organic
+C00485,Consumer,Kisumu,2024-11-02,Social
+C00486,Consumer,Uasin Gishu,2024-07-15,Organic
+C00487,Consumer,Mombasa,2023-06-25,Paid Search
+C00488,SME,Nakuru,2023-09-06,Social
+C00489,SME,Mombasa,2022-02-07,Paid Search
+C00490,Corporate,Kisumu,2024-10-27,Social
+C00491,Consumer,Mombasa,2023-07-19,Referral
+C00492,Consumer,Nakuru,2024-07-30,Organic
+C00493,Consumer,Kisumu,2023-04-17,Social
+C00494,Consumer,Machakos,2022-04-15,Paid Search
+C00495,Consumer,Nairobi,2023-04-03,Paid Search
+C00496,SME,Uasin Gishu,2024-06-02,Paid Search
+C00497,Consumer,Uasin Gishu,2023-04-11,Organic
+C00498,Consumer,Kiambu,2022-01-15,Paid Search
+C00499,Consumer,Uasin Gishu,2022-07-16,Social
+C00500,SME,Kisumu,2023-05-10,Social
+C00501,Consumer,Machakos,2023-01-20,Organic
+C00502,SME,Kisumu,2022-08-30,Paid Search
+C00503,Consumer,Machakos,2022-10-02,Social
+C00504,Consumer,Nairobi,2023-03-17,Social
+C00505,Corporate,Machakos,2022-07-04,Paid Search
+C00506,SME,Kiambu,2023-01-25,Social
+C00507,Consumer,Kisumu,2022-01-08,Social
+C00508,SME,Kiambu,2023-12-30,Referral
+C00509,SME,Nairobi,2022-03-01,Paid Search
+C00510,SME,Kiambu,2022-01-27,Organic
+C00511,SME,Kiambu,2024-04-26,Organic
+C00512,Consumer,Kiambu,2024-08-18,Organic
+C00513,Corporate,Mombasa,2022-05-12,Referral
+C00514,Consumer,Kiambu,2024-07-13,Referral
+C00515,SME,Uasin Gishu,2022-10-20,Paid Search
+C00516,Consumer,Kiambu,2023-09-22,Referral
+C00517,Consumer,Nakuru,2023-02-12,Social
+C00518,SME,Kisumu,2024-09-10,Paid Search
+C00519,Consumer,Machakos,2022-06-24,Organic
+C00520,Consumer,Nakuru,2023-05-26,Referral
+C00521,Consumer,Uasin Gishu,2022-09-21,Social
+C00522,SME,Nairobi,2022-06-14,Social
+C00523,Consumer,Nakuru,2023-11-26,Referral
+C00524,Consumer,Kiambu,2024-01-01,Referral
+C00525,Consumer,Machakos,2024-06-19,Referral
+C00526,Corporate,Kisumu,2024-11-13,Referral
+C00527,Corporate,Mombasa,2022-11-30,Organic
+C00528,Consumer,Uasin Gishu,2023-04-27,Referral
+C00529,SME,Machakos,2023-09-28,Organic
+C00530,Consumer,Nakuru,2023-10-05,Paid Search
+C00531,Consumer,Nairobi,2023-11-16,Social
+C00532,Consumer,Nairobi,2022-09-05,Referral
+C00533,Consumer,Mombasa,2023-05-09,Social
+C00534,Consumer,Kiambu,2023-04-13,Organic
+C00535,Consumer,Mombasa,2023-04-23,Social
+C00536,Consumer,Kisumu,2022-07-14,Social
+C00537,SME,Machakos,2022-03-31,Organic
+C00538,SME,Mombasa,2022-12-15,Organic
+C00539,Consumer,Nairobi,2023-02-18,Paid Search
+C00540,Consumer,Kiambu,2023-09-12,Referral
+C00541,Consumer,Nairobi,2022-08-19,Social
+C00542,Consumer,Uasin Gishu,2024-11-06,Paid Search
+C00543,Corporate,Kiambu,2024-04-03,Referral
+C00544,Corporate,Machakos,2022-04-15,Social
+C00545,SME,Nakuru,2022-05-09,Organic
+C00546,SME,Nairobi,2022-04-29,Social
+C00547,SME,Nairobi,2023-01-21,Organic
+C00548,Consumer,Nakuru,2023-11-17,Referral
+C00549,Consumer,Kisumu,2023-02-14,Paid Search
+C00550,Consumer,Nakuru,2023-04-14,Paid Search
+C00551,Consumer,Nairobi,2022-07-17,Paid Search
+C00552,Consumer,Mombasa,2023-07-11,Organic
+C00553,Consumer,Machakos,2023-01-28,Referral
+C00554,Consumer,Kisumu,2022-06-13,Referral
+C00555,Corporate,Nairobi,2022-04-24,Organic
+C00556,Corporate,Nakuru,2022-12-19,Paid Search
+C00557,Consumer,Uasin Gishu,2024-04-02,Organic
+C00558,Consumer,Uasin Gishu,2022-03-11,Referral
+C00559,SME,Uasin Gishu,2023-10-22,Referral
+C00560,SME,Uasin Gishu,2024-10-23,Social
+C00561,Consumer,Nairobi,2022-02-18,Social
+C00562,Consumer,Mombasa,2022-09-12,Social
+C00563,Consumer,Kisumu,2022-01-06,Organic
+C00564,SME,Uasin Gishu,2024-06-29,Organic
+C00565,SME,Uasin Gishu,2022-06-10,Paid Search
+C00566,Consumer,Machakos,2024-02-10,Paid Search
+C00567,Consumer,Kisumu,2024-09-04,Social
+C00568,Consumer,Mombasa,2023-03-14,Social
+C00569,Consumer,Nairobi,2023-12-11,Social
+C00570,Corporate,Machakos,2022-08-03,Organic
+C00571,Consumer,Machakos,2023-06-23,Referral
+C00572,Consumer,Mombasa,2024-01-04,Referral
+C00573,Consumer,Kiambu,2022-10-24,Referral
+C00574,Consumer,Mombasa,2024-03-05,Referral
+C00575,SME,Uasin Gishu,2024-05-17,Social
+C00576,Consumer,Kisumu,2024-03-17,Paid Search
+C00577,Consumer,Kiambu,2023-08-25,Paid Search
+C00578,Consumer,Mombasa,2024-02-08,Paid Search
+C00579,Consumer,Nairobi,2023-09-21,Organic
+C00580,Consumer,Nakuru,2024-06-26,Referral
+C00581,Consumer,Mombasa,2024-02-07,Referral
+C00582,Consumer,Machakos,2023-09-30,Referral
+C00583,SME,Nairobi,2024-01-24,Referral
+C00584,SME,Machakos,2022-09-24,Referral
+C00585,SME,Uasin Gishu,2024-09-30,Organic
+C00586,Consumer,Uasin Gishu,2023-01-17,Social
+C00587,Consumer,Nairobi,2024-01-04,Organic
+C00588,SME,Kisumu,2023-11-03,Referral
+C00589,Consumer,Kiambu,2022-01-03,Paid Search
+C00590,Consumer,Machakos,2023-08-15,Social
+C00591,SME,Mombasa,2023-02-07,Referral
+C00592,Consumer,Uasin Gishu,2022-08-16,Social
+C00593,SME,Kiambu,2024-07-24,Organic
+C00594,Consumer,Nairobi,2023-11-22,Organic
+C00595,Consumer,Machakos,2023-05-07,Paid Search
+C00596,Consumer,Kisumu,2024-06-07,Paid Search
+C00597,Consumer,Kiambu,2023-08-02,Organic
+C00598,Corporate,Nakuru,2024-08-01,Organic
+C00599,Consumer,Nairobi,2023-10-15,Organic
+C00600,SME,Kiambu,2024-03-17,Organic
+C00601,Consumer,Uasin Gishu,2022-03-13,Referral
+C00602,Consumer,Kiambu,2022-10-10,Organic
+C00603,Consumer,Mombasa,2022-11-06,Referral
+C00604,Consumer,Nairobi,2023-10-30,Social
+C00605,Consumer,Kiambu,2024-09-29,Referral
+C00606,Consumer,Machakos,2024-05-11,Organic
+C00607,Consumer,Nairobi,2024-05-01,Organic
+C00608,SME,Nairobi,2024-10-23,Social
+C00609,Consumer,Kisumu,2023-10-17,Referral
+C00610,Corporate,Kiambu,2024-05-07,Social
+C00611,Consumer,Machakos,2023-12-16,Organic
+C00612,Consumer,Mombasa,2022-09-20,Referral
+C00613,SME,Uasin Gishu,2022-09-20,Social
+C00614,Consumer,Kiambu,2022-01-17,Social
+C00615,Consumer,Mombasa,2023-10-06,Referral
+C00616,Consumer,Machakos,2022-12-19,Social
+C00617,Consumer,Nakuru,2023-12-25,Paid Search
+C00618,SME,Mombasa,2024-07-21,Paid Search
+C00619,Consumer,Mombasa,2023-11-10,Social
+C00620,Consumer,Mombasa,2023-10-17,Paid Search
+C00621,Consumer,Machakos,2022-04-29,Organic
+C00622,Consumer,Kiambu,2022-10-05,Organic
+C00623,Consumer,Nairobi,2023-07-01,Paid Search
+C00624,Consumer,Kiambu,2022-08-25,Organic
+C00625,Consumer,Uasin Gishu,2024-08-19,Organic
+C00626,Consumer,Nakuru,2024-03-25,Referral
+C00627,Consumer,Nakuru,2024-03-03,Social
+C00628,Consumer,Nakuru,2024-06-24,Organic
+C00629,Consumer,Machakos,2022-12-15,Referral
+C00630,SME,Uasin Gishu,2024-01-15,Organic
+C00631,Consumer,Kiambu,2023-09-17,Organic
+C00632,Consumer,Machakos,2022-04-13,Social
+C00633,Consumer,Kisumu,2024-01-12,Organic
+C00634,SME,Nairobi,2024-09-28,Organic
+C00635,Consumer,Nairobi,2022-03-20,Organic
+C00636,SME,Mombasa,2022-06-30,Social
+C00637,Consumer,Machakos,2022-10-15,Referral
+C00638,Consumer,Kiambu,2023-05-13,Organic
+C00639,SME,Nairobi,2022-01-18,Social
+C00640,Consumer,Nakuru,2023-08-16,Referral
+C00641,Consumer,Kisumu,2023-08-28,Organic
+C00642,SME,Mombasa,2024-04-17,Paid Search
+C00643,Consumer,Uasin Gishu,2022-11-17,Referral
+C00644,Consumer,Uasin Gishu,2022-09-01,Social
+C00645,Consumer,Kisumu,2022-07-28,Referral
+C00646,SME,Kiambu,2023-05-10,Social
+C00647,Consumer,Nairobi,2022-05-20,Referral
+C00648,Consumer,Kiambu,2024-06-25,Social
+C00649,SME,Nairobi,2022-03-17,Paid Search
+C00650,Consumer,Mombasa,2022-05-29,Referral
+C00651,Consumer,Kiambu,2023-10-15,Social
+C00652,Consumer,Mombasa,2022-11-09,Organic
+C00653,Consumer,Kiambu,2024-08-19,Organic
+C00654,Consumer,Kisumu,2023-12-26,Referral
+C00655,Consumer,Kisumu,2024-10-26,Referral
+C00656,Consumer,Uasin Gishu,2023-10-12,Paid Search
+C00657,SME,Nakuru,2023-10-19,Social
+C00658,Consumer,Machakos,2023-05-16,Paid Search
+C00659,Consumer,Uasin Gishu,2023-05-22,Social
+C00660,Consumer,Nairobi,2023-04-24,Organic
+C00661,Consumer,Nakuru,2024-05-09,Organic
+C00662,SME,Kisumu,2024-02-16,Social
+C00663,Consumer,Uasin Gishu,2022-01-15,Organic
+C00664,SME,Uasin Gishu,2024-06-18,Social
+C00665,SME,Uasin Gishu,2023-04-06,Paid Search
+C00666,Consumer,Uasin Gishu,2024-10-10,Social
+C00667,SME,Kisumu,2022-01-01,Social
+C00668,Consumer,Mombasa,2023-08-20,Paid Search
+C00669,SME,Mombasa,2024-03-20,Organic
+C00670,Consumer,Kisumu,2022-01-04,Organic
+C00671,Consumer,Kiambu,2024-10-05,Referral
+C00672,SME,Kiambu,2022-07-21,Referral
+C00673,Consumer,Uasin Gishu,2024-07-28,Referral
+C00674,Consumer,Uasin Gishu,2024-09-01,Referral
+C00675,Consumer,Nairobi,2023-03-29,Referral
+C00676,Consumer,Kiambu,2022-10-29,Organic
+C00677,Consumer,Kisumu,2023-12-02,Organic
+C00678,Consumer,Kiambu,2023-12-27,Paid Search
+C00679,Consumer,Nakuru,2024-01-30,Referral
+C00680,SME,Mombasa,2024-06-08,Social
+C00681,Corporate,Uasin Gishu,2024-05-18,Referral
+C00682,Consumer,Nakuru,2024-06-26,Social
+C00683,Consumer,Kiambu,2023-07-22,Organic
+C00684,SME,Kisumu,2023-09-14,Social
+C00685,Consumer,Machakos,2024-10-11,Social
+C00686,Consumer,Nairobi,2024-03-13,Social
+C00687,Consumer,Mombasa,2022-04-06,Paid Search
+C00688,SME,Kisumu,2022-09-07,Paid Search
+C00689,SME,Mombasa,2023-03-07,Social
+C00690,SME,Kiambu,2022-11-24,Referral
+C00691,Consumer,Kisumu,2024-05-06,Paid Search
+C00692,Consumer,Mombasa,2022-12-13,Paid Search
+C00693,SME,Kisumu,2024-10-10,Social
+C00694,SME,Nairobi,2022-12-24,Referral
+C00695,Consumer,Kiambu,2023-03-04,Referral
+C00696,Consumer,Nakuru,2023-03-15,Referral
+C00697,Consumer,Uasin Gishu,2022-12-26,Organic
+C00698,SME,Nairobi,2022-04-24,Organic
+C00699,Consumer,Nairobi,2023-04-08,Social
+C00700,Consumer,Uasin Gishu,2023-02-17,Social
+C00701,SME,Nakuru,2022-12-14,Referral
+C00702,SME,Uasin Gishu,2022-09-29,Organic
+C00703,SME,Machakos,2022-12-19,Social
+C00704,Consumer,Kisumu,2022-06-06,Referral
+C00705,Consumer,Nakuru,2022-05-21,Referral
+C00706,SME,Kisumu,2023-08-31,Referral
+C00707,Consumer,Nakuru,2022-02-03,Referral
+C00708,Corporate,Uasin Gishu,2022-01-15,Organic
+C00709,Consumer,Machakos,2023-08-16,Paid Search
+C00710,Consumer,Nakuru,2023-06-14,Social
+C00711,Consumer,Nakuru,2024-05-31,Paid Search
+C00712,Consumer,Nairobi,2023-08-17,Paid Search
+C00713,Consumer,Kisumu,2024-04-26,Paid Search
+C00714,Corporate,Nairobi,2024-05-09,Social
+C00715,Consumer,Kiambu,2022-11-03,Referral
+C00716,Consumer,Mombasa,2022-07-23,Organic
+C00717,Consumer,Kiambu,2022-05-08,Social
+C00718,Consumer,Nakuru,2022-06-04,Paid Search
+C00719,Consumer,Machakos,2023-01-15,Organic
+C00720,Consumer,Machakos,2024-02-25,Referral
+C00721,SME,Mombasa,2022-02-18,Social
+C00722,Consumer,Kisumu,2023-06-20,Paid Search
+C00723,Corporate,Kiambu,2024-01-12,Social
+C00724,Consumer,Mombasa,2024-01-09,Organic
+C00725,Consumer,Uasin Gishu,2022-08-14,Paid Search
+C00726,Consumer,Nakuru,2022-03-14,Organic
+C00727,Consumer,Machakos,2023-03-18,Paid Search
+C00728,Consumer,Kiambu,2024-01-08,Organic
+C00729,SME,Uasin Gishu,2023-09-19,Paid Search
+C00730,Corporate,Nairobi,2023-12-28,Organic
+C00731,SME,Uasin Gishu,2022-11-28,Referral
+C00732,SME,Uasin Gishu,2024-11-14,Referral
+C00733,Consumer,Nakuru,2022-04-25,Paid Search
+C00734,Corporate,Nairobi,2023-10-16,Referral
+C00735,SME,Machakos,2022-08-21,Organic
+C00736,Corporate,Nakuru,2022-09-16,Paid Search
+C00737,Consumer,Kiambu,2023-08-20,Referral
+C00738,Consumer,Nairobi,2022-11-04,Social
+C00739,Consumer,Nakuru,2022-03-14,Organic
+C00740,Consumer,Nairobi,2023-02-03,Paid Search
+C00741,SME,Uasin Gishu,2024-05-28,Organic
+C00742,SME,Kisumu,2023-04-01,Organic
+C00743,Consumer,Uasin Gishu,2024-02-14,Paid Search
+C00744,Consumer,Nakuru,2023-01-02,Organic
+C00745,Consumer,Machakos,2022-05-12,Organic
+C00746,Consumer,Nakuru,2023-09-09,Social
+C00747,SME,Machakos,2022-10-01,Paid Search
+C00748,Consumer,Kisumu,2022-07-11,Referral
+C00749,Consumer,Kiambu,2024-09-14,Referral
+C00750,SME,Mombasa,2022-03-30,Referral
+C00751,Consumer,Nairobi,2022-03-13,Paid Search
+C00752,Consumer,Kisumu,2024-06-27,Organic
+C00753,Consumer,Machakos,2023-10-29,Social
+C00754,Consumer,Mombasa,2023-10-22,Referral
+C00755,SME,Nakuru,2024-02-15,Referral
+C00756,Consumer,Uasin Gishu,2024-08-03,Organic
+C00757,Consumer,Kisumu,2022-07-31,Organic
+C00758,Consumer,Nairobi,2023-02-17,Referral
+C00759,SME,Nakuru,2023-10-08,Referral
+C00760,SME,Nairobi,2023-09-23,Paid Search
+C00761,Consumer,Nakuru,2023-06-30,Paid Search
+C00762,Consumer,Machakos,2024-03-04,Organic
+C00763,Consumer,Kisumu,2022-05-20,Referral
+C00764,SME,Nairobi,2024-06-27,Organic
+C00765,Consumer,Nakuru,2023-10-09,Social
+C00766,Consumer,Kiambu,2024-08-12,Referral
+C00767,SME,Nakuru,2022-10-28,Paid Search
+C00768,Consumer,Uasin Gishu,2024-11-06,Referral
+C00769,Consumer,Mombasa,2022-06-25,Paid Search
+C00770,Consumer,Mombasa,2024-07-04,Organic
+C00771,Consumer,Mombasa,2022-04-21,Organic
+C00772,Consumer,Kisumu,2022-01-17,Organic
+C00773,Consumer,Uasin Gishu,2022-01-19,Referral
+C00774,Corporate,Machakos,2023-01-20,Paid Search
+C00775,Consumer,Uasin Gishu,2022-11-18,Organic
+C00776,Consumer,Uasin Gishu,2022-11-05,Social
+C00777,Consumer,Uasin Gishu,2022-12-23,Organic
+C00778,Corporate,Machakos,2022-09-16,Paid Search
+C00779,Consumer,Machakos,2024-07-29,Social
+C00780,Consumer,Nakuru,2024-10-17,Organic
+C00781,Consumer,Uasin Gishu,2022-01-12,Referral
+C00782,SME,Uasin Gishu,2023-10-11,Social
+C00783,SME,Kiambu,2022-07-05,Organic
+C00784,Consumer,Nairobi,2023-10-07,Organic
+C00785,Consumer,Mombasa,2024-06-21,Social
+C00786,Consumer,Nakuru,2024-02-10,Referral
+C00787,Consumer,Machakos,2022-11-26,Social
+C00788,Consumer,Kiambu,2023-08-14,Social
+C00789,Consumer,Nairobi,2022-03-17,Paid Search
+C00790,Consumer,Machakos,2024-08-19,Organic
+C00791,Consumer,Uasin Gishu,2024-03-26,Organic
+C00792,Consumer,Mombasa,2024-02-14,Social
+C00793,Consumer,Nairobi,2023-03-16,Social
+C00794,SME,Machakos,2024-02-09,Organic
+C00795,Consumer,Uasin Gishu,2023-05-14,Organic
+C00796,Consumer,Kiambu,2023-06-07,Referral
+C00797,Consumer,Mombasa,2024-09-11,Referral
+C00798,Corporate,Kiambu,2024-05-03,Organic
+C00799,Consumer,Kisumu,2023-04-16,Social
+C00800,Corporate,Kiambu,2023-02-10,Social
+C00801,SME,Kiambu,2022-07-24,Social
+C00802,Corporate,Kiambu,2022-06-26,Organic
+C00803,SME,Uasin Gishu,2023-08-06,Organic
+C00804,Consumer,Nairobi,2024-07-01,Social
+C00805,SME,Nairobi,2024-07-22,Social
+C00806,Consumer,Kiambu,2023-10-15,Organic
+C00807,Consumer,Kiambu,2022-05-08,Social
+C00808,Consumer,Nairobi,2023-08-31,Social
+C00809,Consumer,Uasin Gishu,2022-07-29,Organic
+C00810,Consumer,Uasin Gishu,2023-06-04,Paid Search
+C00811,Consumer,Uasin Gishu,2022-08-26,Organic
+C00812,Consumer,Uasin Gishu,2022-11-10,Organic
+C00813,Consumer,Kiambu,2022-10-08,Organic
+C00814,Consumer,Mombasa,2023-08-10,Organic
+C00815,Consumer,Kisumu,2024-06-02,Organic
+C00816,Consumer,Nakuru,2022-06-03,Paid Search
+C00817,Corporate,Nakuru,2022-09-29,Organic
+C00818,Consumer,Machakos,2022-11-19,Social
+C00819,Consumer,Nairobi,2022-11-26,Referral
+C00820,Corporate,Nairobi,2023-04-09,Social
+C00821,Consumer,Mombasa,2023-12-31,Organic
+C00822,SME,Nakuru,2024-05-06,Social
+C00823,SME,Nakuru,2022-02-23,Social
+C00824,Consumer,Kisumu,2023-07-19,Social
+C00825,Consumer,Nairobi,2023-12-09,Social
+C00826,Consumer,Uasin Gishu,2023-07-23,Organic
+C00827,Consumer,Nairobi,2022-04-18,Organic
+C00828,Consumer,Mombasa,2023-09-13,Paid Search
+C00829,Consumer,Kiambu,2023-10-31,Organic
+C00830,SME,Kiambu,2022-01-27,Social
+C00831,Consumer,Nairobi,2023-02-22,Social
+C00832,Consumer,Nakuru,2022-11-03,Referral
+C00833,Consumer,Kiambu,2024-04-21,Organic
+C00834,Consumer,Uasin Gishu,2023-07-09,Paid Search
+C00835,Consumer,Kisumu,2023-04-05,Paid Search
+C00836,SME,Uasin Gishu,2022-06-04,Social
+C00837,Consumer,Kisumu,2023-04-26,Paid Search
+C00838,Consumer,Nakuru,2022-08-30,Referral
+C00839,Consumer,Mombasa,2022-08-31,Social
+C00840,SME,Nakuru,2024-07-16,Organic
+C00841,Consumer,Nakuru,2022-04-22,Organic
+C00842,Consumer,Uasin Gishu,2024-07-18,Social
+C00843,Consumer,Mombasa,2022-03-24,Paid Search
+C00844,Consumer,Kiambu,2022-06-10,Organic
+C00845,SME,Machakos,2024-07-27,Organic
+C00846,Consumer,Kisumu,2022-02-13,Paid Search
+C00847,Corporate,Nakuru,2023-04-05,Paid Search
+C00848,Consumer,Uasin Gishu,2023-10-14,Social
+C00849,Consumer,Kiambu,2024-10-27,Organic
+C00850,Corporate,Kisumu,2023-05-21,Social
+C00851,SME,Kiambu,2022-07-23,Organic
+C00852,Consumer,Mombasa,2023-04-06,Paid Search
+C00853,Consumer,Kisumu,2022-02-08,Organic
+C00854,SME,Machakos,2024-06-22,Paid Search
+C00855,SME,Kiambu,2022-02-01,Referral
+C00856,Consumer,Uasin Gishu,2024-04-24,Social
+C00857,Consumer,Machakos,2023-10-24,Referral
+C00858,Consumer,Kiambu,2024-06-28,Organic
+C00859,SME,Kisumu,2022-07-15,Paid Search
+C00860,Consumer,Kiambu,2024-07-20,Organic
+C00861,Consumer,Nakuru,2024-03-03,Paid Search
+C00862,Consumer,Kiambu,2023-07-11,Paid Search
+C00863,Consumer,Uasin Gishu,2024-10-15,Referral
+C00864,Consumer,Machakos,2024-04-29,Referral
+C00865,SME,Nairobi,2023-02-25,Social
+C00866,Consumer,Kiambu,2023-08-09,Paid Search
+C00867,SME,Mombasa,2023-01-16,Social
+C00868,Consumer,Mombasa,2022-10-07,Organic
+C00869,Consumer,Nakuru,2024-08-15,Organic
+C00870,Consumer,Uasin Gishu,2022-08-22,Social
+C00871,Corporate,Kisumu,2022-08-02,Organic
+C00872,SME,Nakuru,2024-03-03,Referral
+C00873,SME,Kiambu,2022-11-21,Organic
+C00874,Consumer,Machakos,2022-10-05,Social
+C00875,Consumer,Machakos,2023-03-24,Social
+C00876,Consumer,Machakos,2023-11-25,Organic
+C00877,Consumer,Nakuru,2022-06-13,Referral
+C00878,Corporate,Nakuru,2022-04-28,Social
+C00879,Consumer,Kiambu,2024-02-22,Paid Search
+C00880,Consumer,Kiambu,2023-04-30,Referral
+C00881,Consumer,Machakos,2024-08-06,Social
+C00882,Consumer,Machakos,2022-02-04,Paid Search
+C00883,Consumer,Mombasa,2023-09-08,Referral
+C00884,SME,Mombasa,2024-05-29,Paid Search
+C00885,Consumer,Kisumu,2023-12-23,Organic
+C00886,Consumer,Uasin Gishu,2024-02-18,Social
+C00887,Consumer,Uasin Gishu,2022-01-23,Paid Search
+C00888,Consumer,Uasin Gishu,2023-08-18,Referral
+C00889,Consumer,Nairobi,2022-11-26,Paid Search
+C00890,Consumer,Nairobi,2024-02-01,Social
+C00891,SME,Kiambu,2022-03-19,Referral
+C00892,Consumer,Kiambu,2023-10-02,Referral
+C00893,Consumer,Mombasa,2024-11-02,Paid Search
+C00894,Corporate,Uasin Gishu,2024-07-13,Referral
+C00895,Consumer,Machakos,2024-06-30,Paid Search
+C00896,Consumer,Machakos,2024-07-26,Social
+C00897,Consumer,Mombasa,2022-05-15,Referral
+C00898,SME,Machakos,2023-01-05,Social
+C00899,Consumer,Nakuru,2024-11-08,Paid Search
+C00900,Consumer,Uasin Gishu,2022-11-13,Organic
+C00901,Consumer,Machakos,2022-04-22,Organic
+C00902,SME,Nakuru,2023-11-06,Referral
+C00903,Consumer,Machakos,2022-05-14,Organic
+C00904,Consumer,Nakuru,2022-12-20,Organic
+C00905,Consumer,Nairobi,2022-12-11,Organic
+C00906,SME,Nairobi,2022-09-08,Organic
+C00907,Consumer,Mombasa,2024-07-11,Paid Search
+C00908,SME,Kiambu,2024-06-16,Organic
+C00909,SME,Kiambu,2024-09-21,Organic
+C00910,SME,Nakuru,2023-05-06,Paid Search
+C00911,Consumer,Nairobi,2023-12-09,Social
+C00912,SME,Uasin Gishu,2023-01-05,Paid Search
+C00913,Consumer,Kiambu,2024-03-14,Organic
+C00914,Consumer,Nairobi,2024-06-05,Paid Search
+C00915,Consumer,Machakos,2022-11-28,Organic
+C00916,Consumer,Uasin Gishu,2022-12-23,Paid Search
+C00917,Consumer,Nakuru,2022-08-08,Paid Search
+C00918,Consumer,Nakuru,2023-11-15,Social
+C00919,Consumer,Machakos,2022-02-16,Paid Search
+C00920,Consumer,Mombasa,2023-09-27,Paid Search
+C00921,Consumer,Nakuru,2024-02-16,Referral
+C00922,Consumer,Uasin Gishu,2024-09-07,Referral
+C00923,Consumer,Uasin Gishu,2022-10-21,Paid Search
+C00924,Consumer,Machakos,2023-10-03,Social
+C00925,Consumer,Nairobi,2023-08-08,Paid Search
+C00926,Consumer,Uasin Gishu,2022-05-12,Referral
+C00927,Consumer,Mombasa,2022-04-17,Organic
+C00928,Consumer,Uasin Gishu,2022-01-02,Paid Search
+C00929,Consumer,Nakuru,2023-03-22,Social
+C00930,SME,Uasin Gishu,2023-09-02,Paid Search
+C00931,Consumer,Mombasa,2024-08-09,Organic
+C00932,Consumer,Uasin Gishu,2022-06-17,Organic
+C00933,SME,Mombasa,2022-10-22,Organic
+C00934,SME,Mombasa,2024-07-24,Paid Search
+C00935,Consumer,Kisumu,2023-07-25,Social
+C00936,SME,Uasin Gishu,2022-12-14,Referral
+C00937,Corporate,Machakos,2024-09-07,Paid Search
+C00938,Consumer,Kisumu,2024-02-17,Organic
+C00939,Corporate,Uasin Gishu,2023-05-05,Referral
+C00940,SME,Mombasa,2023-07-23,Paid Search
+C00941,Consumer,Uasin Gishu,2022-11-29,Social
+C00942,Consumer,Kisumu,2022-03-13,Social
+C00943,Consumer,Nairobi,2023-08-12,Social
+C00944,Consumer,Nairobi,2024-04-12,Referral
+C00945,Consumer,Kisumu,2022-06-16,Organic
+C00946,Consumer,Nairobi,2024-10-23,Referral
+C00947,Corporate,Nakuru,2023-08-25,Referral
+C00948,SME,Nairobi,2022-08-21,Social
+C00949,Consumer,Kiambu,2023-08-17,Social
+C00950,SME,Kiambu,2024-07-07,Social
+C00951,Consumer,Nairobi,2023-03-15,Social
+C00952,SME,Nakuru,2023-08-01,Referral
+C00953,Corporate,Kisumu,2023-10-20,Organic
+C00954,Consumer,Machakos,2022-07-10,Organic
+C00955,Consumer,Nakuru,2024-11-02,Social
+C00956,Consumer,Uasin Gishu,2024-11-07,Social
+C00957,SME,Kisumu,2022-02-03,Organic
+C00958,SME,Kiambu,2023-08-08,Social
+C00959,Consumer,Machakos,2022-02-25,Organic
+C00960,SME,Uasin Gishu,2024-02-25,Organic
+C00961,Consumer,Uasin Gishu,2024-06-11,Social
+C00962,Consumer,Kiambu,2024-08-23,Referral
+C00963,Consumer,Mombasa,2022-03-22,Organic
+C00964,Consumer,Uasin Gishu,2023-11-08,Organic
+C00965,Consumer,Nakuru,2024-02-01,Social
+C00966,Consumer,Machakos,2022-11-24,Organic
+C00967,Consumer,Kisumu,2024-11-11,Referral
+C00968,SME,Uasin Gishu,2024-03-29,Organic
+C00969,Consumer,Uasin Gishu,2022-07-24,Paid Search
+C00970,Consumer,Machakos,2023-07-30,Referral
+C00971,Consumer,Kisumu,2024-04-07,Referral
+C00972,SME,Uasin Gishu,2022-02-26,Referral
+C00973,Consumer,Nairobi,2024-11-11,Paid Search
+C00974,Consumer,Nakuru,2024-04-19,Organic
+C00975,Consumer,Kisumu,2023-04-02,Referral
+C00976,Consumer,Kiambu,2022-05-27,Organic
+C00977,Consumer,Mombasa,2022-09-22,Referral
+C00978,SME,Mombasa,2024-09-07,Referral
+C00979,Consumer,Kisumu,2024-06-24,Social
+C00980,Consumer,Nakuru,2023-03-14,Organic
+C00981,Consumer,Mombasa,2023-03-27,Paid Search
+C00982,Corporate,Mombasa,2022-02-21,Social
+C00983,SME,Nakuru,2023-04-16,Social
+C00984,Consumer,Mombasa,2022-06-03,Paid Search
+C00985,Consumer,Uasin Gishu,2023-04-20,Social
+C00986,Consumer,Mombasa,2023-09-28,Referral
+C00987,SME,Kisumu,2022-08-24,Social
+C00988,SME,Mombasa,2022-01-27,Paid Search
+C00989,Consumer,Kiambu,2023-10-07,Social
+C00990,Consumer,Machakos,2024-01-22,Organic
+C00991,Consumer,Nakuru,2022-02-17,Social
+C00992,Consumer,Uasin Gishu,2023-01-06,Organic
+C00993,Consumer,Nairobi,2024-04-27,Social
+C00994,SME,Nairobi,2023-01-11,Paid Search
+C00995,Consumer,Kisumu,2023-03-22,Paid Search
+C00996,Consumer,Kisumu,2023-09-12,Paid Search
+C00997,Consumer,Nairobi,2024-07-05,Organic
+C00998,Consumer,Mombasa,2022-12-17,Organic
+C00999,Consumer,Nakuru,2023-01-15,Paid Search
+C01000,SME,Mombasa,2023-01-22,Social
+C01001,SME,Nairobi,2023-02-08,Referral
+C01002,Consumer,Kiambu,2024-04-17,Paid Search
+C01003,Consumer,Kiambu,2022-03-21,Referral
+C01004,Consumer,Nakuru,2022-05-22,Paid Search
+C01005,SME,Nairobi,2022-07-28,Social
+C01006,SME,Machakos,2024-10-29,Paid Search
+C01007,Consumer,Nairobi,2023-02-28,Paid Search
+C01008,Consumer,Machakos,2024-07-27,Social
+C01009,Consumer,Mombasa,2023-05-04,Referral
+C01010,Consumer,Uasin Gishu,2024-07-20,Social
+C01011,SME,Uasin Gishu,2024-07-07,Organic
+C01012,SME,Machakos,2023-04-29,Referral
+C01013,SME,Kiambu,2023-02-24,Organic
+C01014,Consumer,Nairobi,2023-01-28,Paid Search
+C01015,Consumer,Kisumu,2023-04-25,Social
+C01016,SME,Mombasa,2022-07-10,Paid Search
+C01017,Consumer,Uasin Gishu,2023-03-18,Paid Search
+C01018,Consumer,Nakuru,2024-04-21,Paid Search
+C01019,Consumer,Nakuru,2024-05-12,Social
+C01020,Consumer,Nakuru,2023-12-07,Organic
+C01021,Consumer,Mombasa,2022-01-16,Organic
+C01022,Consumer,Machakos,2022-11-23,Organic
+C01023,SME,Kisumu,2023-10-02,Organic
+C01024,Consumer,Nakuru,2024-01-30,Paid Search
+C01025,Consumer,Nakuru,2024-02-05,Social
+C01026,Consumer,Machakos,2023-07-20,Social
+C01027,Consumer,Machakos,2024-01-08,Social
+C01028,Consumer,Mombasa,2023-06-15,Social
+C01029,Consumer,Kiambu,2023-02-27,Social
+C01030,Consumer,Uasin Gishu,2022-09-25,Social
+C01031,Consumer,Nairobi,2024-01-30,Social
+C01032,SME,Kisumu,2024-09-30,Social
+C01033,Consumer,Nairobi,2022-04-07,Organic
+C01034,Consumer,Kiambu,2024-11-02,Paid Search
+C01035,Consumer,Nakuru,2024-08-04,Social
+C01036,SME,Mombasa,2024-07-16,Organic
+C01037,Consumer,Nairobi,2022-02-16,Referral
+C01038,SME,Kisumu,2023-05-11,Referral
+C01039,SME,Kiambu,2022-10-06,Organic
+C01040,Consumer,Mombasa,2024-09-20,Organic
+C01041,Corporate,Kiambu,2024-07-06,Social
+C01042,Consumer,Kiambu,2022-06-02,Paid Search
+C01043,Consumer,Machakos,2022-09-12,Referral
+C01044,SME,Kiambu,2022-10-19,Paid Search
+C01045,Consumer,Nairobi,2022-05-26,Paid Search
+C01046,SME,Nakuru,2022-04-21,Social
+C01047,Consumer,Machakos,2023-04-10,Referral
+C01048,Consumer,Kisumu,2023-04-03,Paid Search
+C01049,Consumer,Nakuru,2022-11-23,Referral
+C01050,Consumer,Kisumu,2023-10-06,Social
+C01051,Consumer,Uasin Gishu,2022-01-08,Social
+C01052,Consumer,Mombasa,2023-01-02,Organic
+C01053,SME,Uasin Gishu,2022-01-19,Paid Search
+C01054,SME,Nairobi,2022-03-21,Paid Search
+C01055,Consumer,Nairobi,2023-11-05,Paid Search
+C01056,Consumer,Kiambu,2024-08-09,Referral
+C01057,Consumer,Mombasa,2023-03-15,Social
+C01058,SME,Machakos,2023-07-25,Social
+C01059,Consumer,Uasin Gishu,2024-09-05,Referral
+C01060,Consumer,Machakos,2023-08-23,Paid Search
+C01061,Consumer,Uasin Gishu,2023-05-06,Organic
+C01062,SME,Machakos,2022-12-06,Referral
+C01063,Corporate,Mombasa,2024-07-27,Organic
+C01064,Consumer,Kisumu,2022-10-26,Paid Search
+C01065,Consumer,Nairobi,2024-03-28,Social
+C01066,Consumer,Machakos,2024-03-25,Referral
+C01067,SME,Nairobi,2024-03-18,Organic
+C01068,Consumer,Nakuru,2024-08-22,Social
+C01069,Consumer,Kisumu,2022-04-28,Social
+C01070,Consumer,Nakuru,2022-04-20,Social
+C01071,Corporate,Machakos,2023-03-03,Referral
+C01072,SME,Mombasa,2022-03-27,Paid Search
+C01073,Consumer,Nakuru,2022-05-16,Paid Search
+C01074,Consumer,Uasin Gishu,2024-03-05,Paid Search
+C01075,Consumer,Nakuru,2023-07-30,Referral
+C01076,Consumer,Nairobi,2023-08-20,Referral
+C01077,Consumer,Kisumu,2024-02-29,Social
+C01078,SME,Machakos,2023-05-01,Social
+C01079,SME,Machakos,2023-03-29,Organic
+C01080,Consumer,Nairobi,2024-10-21,Organic
+C01081,Consumer,Uasin Gishu,2022-10-09,Social
+C01082,Consumer,Uasin Gishu,2023-11-19,Referral
+C01083,Consumer,Machakos,2024-02-19,Paid Search
+C01084,SME,Nairobi,2022-08-05,Referral
+C01085,Corporate,Uasin Gishu,2022-01-17,Organic
+C01086,Corporate,Uasin Gishu,2022-12-31,Paid Search
+C01087,Consumer,Kisumu,2022-02-12,Organic
+C01088,SME,Nairobi,2024-04-16,Organic
+C01089,Consumer,Kisumu,2022-01-26,Paid Search
+C01090,Consumer,Machakos,2022-03-17,Paid Search
+C01091,Consumer,Kisumu,2023-05-31,Paid Search
+C01092,SME,Uasin Gishu,2023-01-05,Organic
+C01093,Consumer,Machakos,2024-03-19,Paid Search
+C01094,Consumer,Nakuru,2024-06-26,Social
+C01095,SME,Nairobi,2024-10-17,Organic
+C01096,Corporate,Mombasa,2024-01-09,Referral
+C01097,Consumer,Nairobi,2024-08-22,Paid Search
+C01098,SME,Kisumu,2023-06-01,Organic
+C01099,Consumer,Nakuru,2022-02-18,Organic
+C01100,Consumer,Mombasa,2023-03-06,Social
+C01101,Consumer,Uasin Gishu,2024-03-12,Referral
+C01102,Consumer,Nairobi,2022-10-16,Referral
+C01103,Consumer,Mombasa,2024-08-16,Paid Search
+C01104,SME,Machakos,2024-05-09,Paid Search
+C01105,Consumer,Machakos,2022-07-17,Referral
+C01106,Consumer,Nakuru,2023-06-17,Paid Search
+C01107,Consumer,Nakuru,2022-11-22,Organic
+C01108,SME,Mombasa,2022-08-04,Organic
+C01109,Consumer,Nakuru,2022-05-16,Organic
+C01110,SME,Uasin Gishu,2023-10-30,Paid Search
+C01111,Consumer,Kiambu,2024-09-25,Paid Search
+C01112,Consumer,Machakos,2022-08-23,Referral
+C01113,Corporate,Kiambu,2024-02-04,Social
+C01114,SME,Nakuru,2022-06-07,Organic
+C01115,Consumer,Kisumu,2022-12-31,Paid Search
+C01116,SME,Mombasa,2023-04-18,Social
+C01117,Consumer,Nakuru,2023-03-09,Referral
+C01118,SME,Uasin Gishu,2022-11-02,Referral
+C01119,Consumer,Mombasa,2023-09-16,Referral
+C01120,Consumer,Machakos,2022-06-09,Paid Search
+C01121,Consumer,Uasin Gishu,2023-10-03,Organic
+C01122,Consumer,Mombasa,2024-10-04,Social
+C01123,Consumer,Kisumu,2022-11-12,Referral
+C01124,SME,Kiambu,2023-07-06,Organic
+C01125,SME,Nairobi,2022-09-20,Organic
+C01126,Consumer,Kiambu,2023-05-16,Paid Search
+C01127,Consumer,Uasin Gishu,2022-03-21,Social
+C01128,Corporate,Nairobi,2022-01-13,Paid Search
+C01129,Consumer,Kisumu,2022-08-12,Referral
+C01130,SME,Kiambu,2024-06-11,Paid Search
+C01131,Consumer,Machakos,2022-05-14,Referral
+C01132,Consumer,Kisumu,2023-05-27,Social
+C01133,Consumer,Nairobi,2024-08-03,Organic
+C01134,Consumer,Kiambu,2024-01-14,Organic
+C01135,Consumer,Machakos,2023-01-21,Referral
+C01136,Consumer,Kisumu,2024-02-18,Paid Search
+C01137,Consumer,Mombasa,2023-01-11,Paid Search
+C01138,Consumer,Machakos,2022-07-04,Organic
+C01139,Consumer,Uasin Gishu,2022-05-06,Social
+C01140,Consumer,Mombasa,2022-09-15,Social
+C01141,Consumer,Kisumu,2022-01-28,Referral
+C01142,Consumer,Kiambu,2023-01-10,Referral
+C01143,Consumer,Nakuru,2022-02-22,Organic
+C01144,Consumer,Nakuru,2023-04-02,Paid Search
+C01145,Consumer,Uasin Gishu,2024-04-30,Organic
+C01146,SME,Nakuru,2024-01-31,Organic
+C01147,Consumer,Machakos,2023-04-28,Paid Search
+C01148,Corporate,Uasin Gishu,2024-11-14,Referral
+C01149,Consumer,Machakos,2022-12-01,Paid Search
+C01150,SME,Nakuru,2024-09-02,Social
+C01151,Consumer,Uasin Gishu,2024-07-14,Referral
+C01152,Consumer,Mombasa,2024-03-02,Social
+C01153,Consumer,Mombasa,2024-08-20,Organic
+C01154,SME,Kiambu,2022-06-02,Referral
+C01155,Consumer,Kisumu,2022-02-08,Referral
+C01156,Consumer,Mombasa,2022-12-25,Organic
+C01157,Consumer,Machakos,2023-12-21,Organic
+C01158,Consumer,Mombasa,2022-06-25,Organic
+C01159,SME,Kisumu,2024-06-21,Social
+C01160,Consumer,Uasin Gishu,2022-01-05,Paid Search
+C01161,Consumer,Machakos,2023-08-08,Referral
+C01162,Consumer,Kiambu,2023-06-19,Organic
+C01163,Consumer,Mombasa,2023-12-08,Organic
+C01164,SME,Nairobi,2023-09-26,Referral
+C01165,SME,Uasin Gishu,2022-09-07,Social
+C01166,Consumer,Machakos,2024-07-22,Organic
+C01167,Consumer,Nairobi,2024-10-19,Social
+C01168,Consumer,Uasin Gishu,2023-12-22,Organic
+C01169,Consumer,Uasin Gishu,2022-05-02,Social
+C01170,Consumer,Mombasa,2023-04-06,Referral
+C01171,Consumer,Mombasa,2023-06-24,Paid Search
+C01172,Consumer,Nakuru,2023-12-21,Organic
+C01173,SME,Machakos,2023-11-17,Organic
+C01174,Consumer,Nairobi,2024-07-06,Social
+C01175,Consumer,Nairobi,2024-05-28,Social
+C01176,Consumer,Nairobi,2022-01-01,Referral
+C01177,Consumer,Nairobi,2024-03-23,Referral
+C01178,Consumer,Nairobi,2022-03-07,Social
+C01179,Consumer,Uasin Gishu,2023-06-18,Social
+C01180,Consumer,Kiambu,2022-01-01,Social
+C01181,SME,Kisumu,2023-08-22,Referral
+C01182,Consumer,Nairobi,2022-01-23,Social
+C01183,Consumer,Mombasa,2023-04-20,Social
+C01184,Consumer,Machakos,2024-03-28,Social
+C01185,Consumer,Mombasa,2024-01-20,Organic
+C01186,Consumer,Nakuru,2023-05-27,Organic
+C01187,SME,Kiambu,2023-12-19,Social
+C01188,Consumer,Nairobi,2024-08-30,Referral
+C01189,SME,Machakos,2022-05-31,Social
+C01190,Corporate,Nakuru,2023-06-29,Social
+C01191,SME,Nakuru,2024-01-21,Organic
+C01192,Consumer,Kisumu,2023-06-30,Organic
+C01193,SME,Nairobi,2023-09-20,Social
+C01194,Consumer,Uasin Gishu,2024-07-04,Organic
+C01195,Consumer,Mombasa,2023-08-13,Organic
+C01196,SME,Nakuru,2022-07-29,Organic
+C01197,Consumer,Machakos,2022-12-11,Social
+C01198,SME,Machakos,2023-01-15,Social
+C01199,Corporate,Kisumu,2022-03-13,Social
+C01200,SME,Kisumu,2022-04-20,Paid Search
+C01201,Consumer,Kiambu,2022-08-30,Paid Search
+C01202,Consumer,Machakos,2023-01-09,Organic
+C01203,Consumer,Uasin Gishu,2023-01-08,Paid Search
+C01204,Corporate,Nairobi,2023-02-18,Referral
+C01205,Consumer,Machakos,2022-05-13,Referral
+C01206,Consumer,Nairobi,2023-02-03,Organic
+C01207,Consumer,Machakos,2024-02-11,Social
+C01208,SME,Mombasa,2023-04-15,Social
+C01209,Corporate,Kisumu,2022-06-22,Organic
+C01210,Consumer,Mombasa,2022-09-24,Organic
+C01211,Consumer,Machakos,2023-07-22,Organic
+C01212,SME,Machakos,2024-02-01,Referral
+C01213,SME,Mombasa,2022-05-11,Organic
+C01214,Consumer,Uasin Gishu,2022-02-05,Social
+C01215,SME,Kiambu,2023-01-04,Paid Search
+C01216,Consumer,Nakuru,2024-06-13,Referral
+C01217,SME,Mombasa,2023-09-25,Paid Search
+C01218,SME,Nakuru,2023-01-26,Organic
+C01219,Consumer,Mombasa,2023-06-11,Referral
+C01220,SME,Kisumu,2023-05-04,Referral
+C01221,Consumer,Nairobi,2022-12-13,Referral
+C01222,Consumer,Nakuru,2023-11-05,Social
+C01223,SME,Uasin Gishu,2023-10-05,Social
+C01224,SME,Mombasa,2023-12-24,Social
+C01225,Consumer,Nakuru,2022-09-04,Social
+C01226,Consumer,Kisumu,2024-03-20,Organic
+C01227,Consumer,Nakuru,2024-05-07,Organic
+C01228,Consumer,Nairobi,2023-07-14,Paid Search
+C01229,SME,Nakuru,2024-04-24,Social
+C01230,Consumer,Mombasa,2024-06-30,Social
+C01231,Consumer,Kiambu,2024-03-15,Referral
+C01232,Consumer,Uasin Gishu,2023-01-26,Referral
+C01233,Consumer,Nakuru,2024-07-09,Organic
+C01234,Consumer,Mombasa,2023-07-14,Referral
+C01235,Consumer,Mombasa,2022-10-13,Referral
+C01236,SME,Kisumu,2022-07-04,Organic
+C01237,Consumer,Kiambu,2022-07-20,Paid Search
+C01238,SME,Nairobi,2023-02-17,Paid Search
+C01239,Consumer,Machakos,2023-10-04,Referral
+C01240,SME,Nakuru,2023-05-07,Paid Search
+C01241,SME,Uasin Gishu,2022-06-25,Referral
+C01242,Consumer,Kiambu,2022-05-08,Paid Search
+C01243,SME,Nakuru,2023-09-17,Paid Search
+C01244,Consumer,Machakos,2022-03-14,Social
+C01245,Consumer,Uasin Gishu,2023-11-10,Referral
+C01246,Consumer,Nairobi,2022-07-01,Referral
+C01247,Corporate,Machakos,2022-09-23,Organic
+C01248,Consumer,Machakos,2023-09-05,Social
+C01249,Consumer,Uasin Gishu,2022-06-06,Referral
+C01250,Consumer,Kisumu,2023-11-26,Organic
+C01251,Consumer,Nairobi,2024-08-02,Paid Search
+C01252,Consumer,Nairobi,2023-01-10,Social
+C01253,SME,Kiambu,2023-08-23,Paid Search
+C01254,Consumer,Kisumu,2024-07-02,Organic
+C01255,Consumer,Machakos,2022-11-10,Organic
+C01256,Corporate,Machakos,2023-07-16,Referral
+C01257,SME,Kiambu,2024-04-18,Organic
+C01258,Consumer,Kisumu,2022-03-11,Social
+C01259,SME,Nakuru,2024-09-19,Paid Search
+C01260,Consumer,Kiambu,2022-02-12,Paid Search
+C01261,Corporate,Kisumu,2024-02-28,Organic
+C01262,SME,Kiambu,2023-03-15,Paid Search
+C01263,SME,Kiambu,2022-08-16,Paid Search
+C01264,Consumer,Machakos,2022-11-13,Referral
+C01265,Consumer,Kisumu,2024-10-22,Organic
+C01266,SME,Mombasa,2022-04-26,Paid Search
+C01267,Consumer,Uasin Gishu,2024-03-28,Paid Search
+C01268,SME,Uasin Gishu,2022-05-24,Organic
+C01269,Corporate,Uasin Gishu,2022-01-12,Referral
+C01270,Consumer,Machakos,2024-04-19,Paid Search
+C01271,Consumer,Kisumu,2024-02-19,Referral
+C01272,Consumer,Kisumu,2022-07-28,Social
+C01273,SME,Kiambu,2024-09-24,Referral
+C01274,Consumer,Kiambu,2024-04-11,Organic
+C01275,Consumer,Kisumu,2022-01-15,Referral
+C01276,SME,Nairobi,2022-10-14,Referral
+C01277,SME,Mombasa,2023-01-26,Paid Search
+C01278,Consumer,Kisumu,2022-05-04,Organic
+C01279,Consumer,Kisumu,2024-07-26,Social
+C01280,SME,Uasin Gishu,2023-04-13,Social
+C01281,SME,Nairobi,2022-10-30,Social
+C01282,Consumer,Kiambu,2023-04-19,Social
+C01283,Consumer,Nakuru,2023-12-04,Referral
+C01284,SME,Mombasa,2022-10-13,Paid Search
+C01285,Consumer,Machakos,2022-12-22,Organic
+C01286,Consumer,Machakos,2022-09-07,Referral
+C01287,Consumer,Kiambu,2023-10-23,Referral
+C01288,Consumer,Machakos,2023-07-22,Social
+C01289,Consumer,Machakos,2022-12-22,Social
+C01290,Consumer,Nakuru,2022-03-23,Referral
+C01291,Consumer,Nairobi,2022-07-21,Social
+C01292,SME,Mombasa,2023-12-15,Social
+C01293,Consumer,Kiambu,2024-07-03,Referral
+C01294,Consumer,Machakos,2024-02-14,Paid Search
+C01295,Consumer,Uasin Gishu,2022-09-10,Referral
+C01296,Consumer,Nakuru,2024-03-03,Paid Search
+C01297,SME,Nairobi,2023-08-21,Paid Search
+C01298,Consumer,Uasin Gishu,2023-12-26,Social
+C01299,Consumer,Kiambu,2022-04-09,Organic
+C01300,Consumer,Uasin Gishu,2022-10-15,Organic
+C01301,Consumer,Kisumu,2024-09-27,Paid Search
+C01302,Consumer,Mombasa,2022-06-09,Social
+C01303,SME,Mombasa,2024-10-05,Referral
+C01304,Consumer,Uasin Gishu,2024-07-07,Paid Search
+C01305,Consumer,Kisumu,2024-01-17,Paid Search
+C01306,SME,Nairobi,2024-02-18,Social
+C01307,Consumer,Uasin Gishu,2023-05-14,Organic
+C01308,SME,Machakos,2024-10-30,Social
+C01309,Consumer,Uasin Gishu,2022-06-25,Referral
+C01310,Consumer,Kiambu,2024-11-09,Paid Search
+C01311,Consumer,Mombasa,2022-05-14,Organic
+C01312,Corporate,Kiambu,2023-08-23,Paid Search
+C01313,Consumer,Mombasa,2022-05-09,Social
+C01314,SME,Kiambu,2022-10-16,Organic
+C01315,Consumer,Kiambu,2023-08-25,Organic
+C01316,Consumer,Kisumu,2024-08-23,Referral
+C01317,SME,Kisumu,2023-05-21,Paid Search
+C01318,Consumer,Mombasa,2023-10-12,Social
+C01319,Consumer,Uasin Gishu,2023-09-01,Paid Search
+C01320,Consumer,Nairobi,2023-08-13,Referral
+C01321,Consumer,Mombasa,2023-11-08,Referral
+C01322,Consumer,Machakos,2023-10-27,Social
+C01323,Consumer,Mombasa,2022-04-20,Organic
+C01324,Consumer,Nairobi,2022-09-18,Social
+C01325,Consumer,Kiambu,2023-03-13,Paid Search
+C01326,Consumer,Machakos,2022-04-24,Organic
+C01327,Consumer,Mombasa,2022-05-28,Paid Search
+C01328,Consumer,Nakuru,2022-01-10,Referral
+C01329,Consumer,Kisumu,2022-09-08,Social
+C01330,Consumer,Uasin Gishu,2024-01-17,Paid Search
+C01331,Consumer,Machakos,2023-02-15,Referral
+C01332,SME,Kiambu,2024-08-11,Paid Search
+C01333,Consumer,Uasin Gishu,2024-07-05,Paid Search
+C01334,SME,Nairobi,2022-05-29,Organic
+C01335,SME,Mombasa,2022-10-24,Referral
+C01336,Consumer,Nairobi,2024-07-28,Referral
+C01337,Consumer,Kisumu,2024-06-08,Paid Search
+C01338,Consumer,Kiambu,2023-02-09,Social
+C01339,Consumer,Nakuru,2022-01-08,Organic
+C01340,SME,Kisumu,2023-12-19,Paid Search
+C01341,Consumer,Machakos,2022-09-30,Organic
+C01342,SME,Mombasa,2022-08-27,Social
+C01343,Consumer,Nairobi,2024-05-06,Organic
+C01344,Consumer,Nairobi,2022-07-11,Social
+C01345,SME,Nakuru,2023-06-24,Referral
+C01346,Consumer,Nairobi,2024-03-16,Social
+C01347,Consumer,Kiambu,2024-03-28,Organic
+C01348,Consumer,Nakuru,2022-02-19,Social
+C01349,SME,Uasin Gishu,2022-06-28,Social
+C01350,Consumer,Kisumu,2024-04-11,Social
+C01351,Consumer,Machakos,2022-03-05,Social
+C01352,SME,Kiambu,2022-05-23,Referral
+C01353,SME,Kisumu,2022-09-22,Social
+C01354,Consumer,Kiambu,2023-02-05,Social
+C01355,Consumer,Machakos,2022-04-14,Social
+C01356,Consumer,Mombasa,2022-09-23,Organic
+C01357,Consumer,Nakuru,2022-06-16,Referral
+C01358,Consumer,Nairobi,2023-01-29,Referral
+C01359,SME,Mombasa,2023-11-18,Referral
+C01360,SME,Kiambu,2022-06-23,Organic
+C01361,Consumer,Kiambu,2024-01-12,Social
+C01362,SME,Uasin Gishu,2023-01-30,Social
+C01363,Consumer,Kiambu,2023-11-25,Paid Search
+C01364,Consumer,Kisumu,2022-01-21,Social
+C01365,Consumer,Machakos,2024-05-01,Social
+C01366,Consumer,Machakos,2023-11-13,Referral
+C01367,Consumer,Nairobi,2022-07-07,Paid Search
+C01368,Consumer,Kisumu,2023-01-11,Social
+C01369,Consumer,Kisumu,2023-05-19,Paid Search
+C01370,Consumer,Nairobi,2024-10-11,Social
+C01371,Consumer,Machakos,2024-07-05,Social
+C01372,SME,Kisumu,2024-11-07,Referral
+C01373,Consumer,Kisumu,2022-12-13,Organic
+C01374,Corporate,Kisumu,2024-01-08,Paid Search
+C01375,Consumer,Nakuru,2024-06-04,Social
+C01376,Consumer,Uasin Gishu,2024-06-03,Referral
+C01377,Corporate,Machakos,2022-02-16,Referral
+C01378,Consumer,Kisumu,2022-03-10,Social
+C01379,Consumer,Kisumu,2022-03-26,Referral
+C01380,Consumer,Nairobi,2023-01-20,Referral
+C01381,SME,Kisumu,2024-06-18,Organic
+C01382,SME,Mombasa,2023-12-16,Referral
+C01383,Corporate,Kisumu,2023-01-07,Paid Search
+C01384,Consumer,Kiambu,2022-12-31,Paid Search
+C01385,Consumer,Kiambu,2023-04-22,Referral
+C01386,SME,Kisumu,2022-05-08,Social
+C01387,Consumer,Mombasa,2024-03-15,Organic
+C01388,Consumer,Kiambu,2022-04-23,Paid Search
+C01389,Consumer,Nakuru,2023-08-14,Social
+C01390,SME,Nairobi,2023-06-03,Referral
+C01391,SME,Uasin Gishu,2024-06-24,Referral
+C01392,Consumer,Uasin Gishu,2022-02-17,Paid Search
+C01393,Consumer,Uasin Gishu,2023-10-05,Social
+C01394,Consumer,Machakos,2024-03-18,Social
+C01395,Consumer,Mombasa,2022-04-17,Referral
+C01396,Consumer,Kisumu,2024-02-06,Referral
+C01397,SME,Mombasa,2022-10-19,Organic
+C01398,Consumer,Nairobi,2023-01-04,Referral
+C01399,Consumer,Machakos,2024-02-11,Social
+C01400,SME,Mombasa,2022-03-10,Paid Search
+C01401,SME,Nairobi,2024-01-19,Paid Search
+C01402,Consumer,Uasin Gishu,2022-07-10,Paid Search
+C01403,Consumer,Kiambu,2023-11-07,Paid Search
+C01404,SME,Kiambu,2022-12-05,Organic
+C01405,Corporate,Mombasa,2022-06-06,Social
+C01406,Consumer,Nakuru,2023-05-03,Paid Search
+C01407,Consumer,Uasin Gishu,2023-08-28,Paid Search
+C01408,Consumer,Nakuru,2024-11-07,Organic
+C01409,Consumer,Uasin Gishu,2024-06-10,Organic
+C01410,Consumer,Kisumu,2024-06-18,Referral
+C01411,SME,Nairobi,2024-10-27,Referral
+C01412,Consumer,Kiambu,2024-06-11,Social
+C01413,Consumer,Mombasa,2023-12-14,Referral
+C01414,Consumer,Machakos,2023-09-08,Social
+C01415,Consumer,Kisumu,2023-02-14,Paid Search
+C01416,Consumer,Kiambu,2023-07-23,Organic
+C01417,Consumer,Machakos,2023-11-02,Referral
+C01418,Consumer,Mombasa,2022-08-15,Referral
+C01419,Consumer,Uasin Gishu,2022-01-17,Organic
+C01420,Consumer,Machakos,2022-08-29,Social
+C01421,Consumer,Uasin Gishu,2022-09-15,Organic
+C01422,Consumer,Nairobi,2023-01-26,Paid Search
+C01423,Consumer,Kisumu,2022-05-05,Organic
+C01424,Consumer,Kiambu,2022-10-20,Organic
+C01425,Corporate,Mombasa,2022-10-02,Referral
+C01426,SME,Machakos,2024-05-12,Paid Search
+C01427,Consumer,Kisumu,2023-09-08,Social
+C01428,SME,Nairobi,2023-01-03,Organic
+C01429,Consumer,Kisumu,2023-06-09,Referral
+C01430,Consumer,Kiambu,2022-10-03,Organic
+C01431,Consumer,Machakos,2023-04-02,Organic
+C01432,Consumer,Nairobi,2024-04-16,Social
+C01433,Consumer,Nakuru,2024-01-26,Referral
+C01434,Consumer,Mombasa,2023-11-11,Social
+C01435,Corporate,Kiambu,2022-07-15,Organic
+C01436,Consumer,Nakuru,2022-07-15,Referral
+C01437,Consumer,Kiambu,2024-10-04,Social
+C01438,SME,Nakuru,2022-08-20,Referral
+C01439,Consumer,Kisumu,2022-11-14,Organic
+C01440,Consumer,Kiambu,2024-08-03,Social
+C01441,Consumer,Mombasa,2024-11-05,Organic
+C01442,Corporate,Nairobi,2022-01-15,Social
+C01443,SME,Mombasa,2024-04-02,Social
+C01444,Consumer,Uasin Gishu,2022-05-09,Referral
+C01445,Consumer,Nairobi,2023-02-15,Paid Search
+C01446,Consumer,Kiambu,2024-09-27,Paid Search
+C01447,SME,Mombasa,2023-08-06,Paid Search
+C01448,Consumer,Uasin Gishu,2023-11-07,Paid Search
+C01449,Consumer,Machakos,2022-05-01,Paid Search
+C01450,Consumer,Machakos,2023-07-24,Paid Search
+C01451,Consumer,Kisumu,2022-06-23,Organic
+C01452,Consumer,Uasin Gishu,2023-01-18,Paid Search
+C01453,SME,Kisumu,2022-08-14,Paid Search
+C01454,SME,Kiambu,2022-12-08,Social
+C01455,SME,Nakuru,2022-01-28,Referral
+C01456,SME,Machakos,2022-09-28,Referral
+C01457,Corporate,Machakos,2023-12-21,Referral
+C01458,Consumer,Kisumu,2022-09-08,Social
+C01459,Consumer,Uasin Gishu,2024-05-21,Organic
+C01460,SME,Nakuru,2022-06-23,Paid Search
+C01461,Consumer,Uasin Gishu,2022-11-11,Social
+C01462,Consumer,Kiambu,2022-09-06,Social
+C01463,Consumer,Nakuru,2024-03-02,Paid Search
+C01464,Consumer,Uasin Gishu,2023-08-24,Organic
+C01465,Consumer,Kisumu,2023-02-28,Organic
+C01466,SME,Nakuru,2023-09-22,Organic
+C01467,SME,Kiambu,2023-08-17,Organic
+C01468,Consumer,Mombasa,2022-09-27,Organic
+C01469,Consumer,Nairobi,2024-04-10,Paid Search
+C01470,SME,Mombasa,2022-12-11,Referral
+C01471,Consumer,Nakuru,2022-06-13,Social
+C01472,Consumer,Uasin Gishu,2024-10-03,Referral
+C01473,Consumer,Mombasa,2023-07-01,Organic
+C01474,SME,Nakuru,2023-04-18,Referral
+C01475,Consumer,Nairobi,2023-01-05,Referral
+C01476,Consumer,Kiambu,2023-05-27,Social
+C01477,Consumer,Nakuru,2022-06-09,Paid Search
+C01478,Consumer,Mombasa,2024-10-20,Social
+C01479,Consumer,Nairobi,2022-01-04,Referral
+C01480,Consumer,Kisumu,2022-10-04,Referral
+C01481,Consumer,Machakos,2023-07-08,Organic
+C01482,Consumer,Nairobi,2023-07-01,Social
+C01483,Consumer,Nakuru,2023-11-01,Paid Search
+C01484,Consumer,Nairobi,2022-12-31,Social
+C01485,SME,Nairobi,2022-08-04,Referral
+C01486,Consumer,Uasin Gishu,2024-05-03,Social
+C01487,Consumer,Nairobi,2024-07-17,Organic
+C01488,Consumer,Mombasa,2022-06-06,Paid Search
+C01489,Corporate,Nakuru,2022-10-23,Social
+C01490,SME,Machakos,2024-07-23,Referral
+C01491,Consumer,Kiambu,2022-03-30,Referral
+C01492,SME,Kisumu,2022-12-16,Referral
+C01493,Consumer,Kisumu,2023-02-27,Social
+C01494,Consumer,Kisumu,2023-05-18,Organic
+C01495,SME,Kisumu,2024-11-13,Referral
+C01496,Consumer,Nakuru,2022-07-30,Organic
+C01497,Consumer,Uasin Gishu,2024-01-31,Social
+C01498,Consumer,Kisumu,2023-07-29,Referral
+C01499,SME,Uasin Gishu,2022-11-19,Paid Search
+C01500,Consumer,Nairobi,2022-12-28,Organic
+C01501,SME,Nairobi,2024-02-29,Referral
+C01502,Corporate,Mombasa,2024-06-02,Organic
+C01503,Consumer,Mombasa,2022-04-14,Organic
+C01504,Consumer,Mombasa,2024-06-11,Social
+C01505,Consumer,Nakuru,2024-08-31,Paid Search
+C01506,Consumer,Machakos,2023-10-14,Paid Search
+C01507,Corporate,Mombasa,2023-02-01,Referral
+C01508,SME,Uasin Gishu,2024-09-25,Social
+C01509,Consumer,Kisumu,2023-09-30,Organic
+C01510,Consumer,Uasin Gishu,2024-07-15,Organic
+C01511,Consumer,Nairobi,2023-10-07,Paid Search
+C01512,Consumer,Mombasa,2024-03-18,Social
+C01513,Consumer,Machakos,2023-08-14,Social
+C01514,SME,Nairobi,2024-07-04,Social
+C01515,Consumer,Mombasa,2023-09-23,Organic
+C01516,Consumer,Nairobi,2022-04-23,Social
+C01517,Consumer,Nakuru,2023-02-22,Organic
+C01518,Consumer,Kisumu,2024-10-29,Paid Search
+C01519,Consumer,Mombasa,2024-05-11,Organic
+C01520,Consumer,Kisumu,2022-03-04,Paid Search
+C01521,Consumer,Uasin Gishu,2023-11-18,Referral
+C01522,Consumer,Kisumu,2024-09-05,Social
+C01523,SME,Machakos,2023-12-25,Paid Search
+C01524,SME,Kiambu,2022-06-15,Social
+C01525,SME,Machakos,2023-12-04,Organic
+C01526,Consumer,Machakos,2023-10-15,Organic
+C01527,Consumer,Kisumu,2023-10-08,Organic
+C01528,Consumer,Uasin Gishu,2024-05-19,Social
+C01529,Corporate,Kiambu,2023-07-11,Referral
+C01530,Consumer,Nakuru,2023-01-01,Social
+C01531,SME,Kisumu,2024-06-14,Social
+C01532,Consumer,Uasin Gishu,2022-04-25,Social
+C01533,Consumer,Nakuru,2024-04-27,Social
+C01534,Corporate,Nairobi,2024-05-17,Referral
+C01535,Consumer,Nakuru,2023-09-02,Paid Search
+C01536,SME,Nakuru,2023-07-15,Organic
+C01537,Consumer,Machakos,2023-01-09,Social
+C01538,Consumer,Uasin Gishu,2023-05-07,Paid Search
+C01539,Consumer,Nakuru,2024-10-13,Social
+C01540,Consumer,Kiambu,2023-07-10,Referral
+C01541,Consumer,Nakuru,2024-03-11,Paid Search
+C01542,SME,Nakuru,2023-06-09,Social
+C01543,Consumer,Mombasa,2023-08-26,Paid Search
+C01544,Consumer,Kisumu,2024-03-12,Paid Search
+C01545,Consumer,Uasin Gishu,2024-06-08,Referral
+C01546,Consumer,Kisumu,2022-03-14,Social
+C01547,SME,Machakos,2022-10-25,Referral
+C01548,Consumer,Nairobi,2024-10-16,Organic
+C01549,Corporate,Nakuru,2023-12-23,Referral
+C01550,SME,Kiambu,2024-03-02,Organic
+C01551,Consumer,Uasin Gishu,2024-06-23,Paid Search
+C01552,Consumer,Nakuru,2024-01-01,Paid Search
+C01553,SME,Uasin Gishu,2022-12-17,Social
+C01554,Consumer,Uasin Gishu,2022-12-18,Social
+C01555,Consumer,Machakos,2023-09-10,Paid Search
+C01556,Consumer,Mombasa,2023-06-25,Organic
+C01557,Consumer,Kisumu,2024-02-18,Organic
+C01558,Consumer,Nairobi,2024-04-05,Referral
+C01559,Consumer,Uasin Gishu,2024-03-28,Social
+C01560,Corporate,Nakuru,2023-10-28,Paid Search
+C01561,Consumer,Nakuru,2022-09-08,Social
+C01562,Consumer,Kiambu,2022-03-19,Referral
+C01563,Consumer,Mombasa,2024-02-29,Social
+C01564,Consumer,Nairobi,2024-04-06,Referral
+C01565,SME,Kiambu,2023-02-19,Referral
+C01566,Consumer,Uasin Gishu,2022-08-22,Social
+C01567,Corporate,Kisumu,2022-11-02,Social
+C01568,Consumer,Kiambu,2023-05-05,Referral
+C01569,Consumer,Nakuru,2022-02-21,Referral
+C01570,Consumer,Uasin Gishu,2023-06-06,Paid Search
+C01571,Consumer,Kiambu,2023-05-16,Referral
+C01572,SME,Kisumu,2024-06-28,Paid Search
+C01573,Consumer,Uasin Gishu,2022-11-09,Referral
+C01574,Corporate,Uasin Gishu,2024-06-27,Organic
+C01575,Corporate,Kiambu,2023-01-11,Referral
+C01576,Consumer,Kisumu,2022-09-02,Paid Search
+C01577,Consumer,Nakuru,2024-06-17,Social
+C01578,SME,Machakos,2023-05-19,Referral
+C01579,Consumer,Uasin Gishu,2024-05-19,Social
+C01580,SME,Nakuru,2022-10-03,Paid Search
+C01581,SME,Kisumu,2022-01-21,Social
+C01582,Consumer,Machakos,2024-04-07,Social
+C01583,SME,Nakuru,2023-01-30,Social
+C01584,Consumer,Nakuru,2023-11-04,Organic
+C01585,Corporate,Kiambu,2023-04-07,Organic
+C01586,Consumer,Machakos,2022-08-15,Referral
+C01587,Consumer,Machakos,2022-01-13,Organic
+C01588,Consumer,Nakuru,2022-11-02,Referral
+C01589,SME,Mombasa,2022-12-06,Paid Search
+C01590,Consumer,Nakuru,2023-01-10,Organic
+C01591,Consumer,Machakos,2023-01-22,Social
+C01592,Consumer,Uasin Gishu,2023-07-08,Paid Search
+C01593,Consumer,Nakuru,2023-03-24,Referral
+C01594,SME,Machakos,2023-01-11,Social
+C01595,Consumer,Nakuru,2022-03-23,Social
+C01596,SME,Uasin Gishu,2023-06-12,Paid Search
+C01597,SME,Machakos,2024-01-28,Referral
+C01598,Consumer,Nairobi,2022-10-23,Social
+C01599,SME,Kiambu,2023-08-05,Organic
+C01600,Consumer,Uasin Gishu,2024-04-29,Social
+C01601,Consumer,Nakuru,2022-05-12,Paid Search
+C01602,Consumer,Nairobi,2024-04-25,Social
+C01603,Consumer,Nairobi,2024-09-30,Referral
+C01604,Consumer,Machakos,2024-11-03,Referral
+C01605,Consumer,Uasin Gishu,2023-02-04,Paid Search
+C01606,Consumer,Mombasa,2024-01-16,Organic
+C01607,Consumer,Nakuru,2023-07-18,Organic
+C01608,Consumer,Kiambu,2023-10-19,Referral
+C01609,Consumer,Kiambu,2022-12-04,Social
+C01610,Consumer,Kisumu,2022-01-22,Organic
+C01611,Consumer,Nairobi,2024-06-14,Social
+C01612,Consumer,Nairobi,2023-05-11,Referral
+C01613,Corporate,Uasin Gishu,2022-07-13,Social
+C01614,SME,Nakuru,2022-03-03,Paid Search
+C01615,SME,Uasin Gishu,2023-09-01,Paid Search
+C01616,Consumer,Uasin Gishu,2024-05-10,Organic
+C01617,SME,Nairobi,2023-04-05,Paid Search
+C01618,Consumer,Uasin Gishu,2024-05-12,Paid Search
+C01619,Consumer,Machakos,2024-08-25,Paid Search
+C01620,Consumer,Machakos,2022-10-16,Organic
+C01621,SME,Machakos,2022-03-16,Referral
+C01622,Consumer,Uasin Gishu,2023-10-26,Organic
+C01623,Consumer,Mombasa,2022-08-31,Paid Search
+C01624,Consumer,Mombasa,2023-09-17,Paid Search
+C01625,Consumer,Kisumu,2022-01-30,Paid Search
+C01626,Consumer,Kisumu,2022-10-11,Referral
+C01627,SME,Uasin Gishu,2022-05-23,Referral
+C01628,Consumer,Mombasa,2024-10-10,Paid Search
+C01629,Consumer,Nakuru,2022-03-27,Referral
+C01630,SME,Nairobi,2024-01-22,Organic
+C01631,Consumer,Machakos,2023-03-22,Social
+C01632,Consumer,Kiambu,2022-02-02,Referral
+C01633,SME,Mombasa,2024-06-21,Social
+C01634,Consumer,Uasin Gishu,2022-08-03,Social
+C01635,Consumer,Uasin Gishu,2024-10-29,Referral
+C01636,SME,Nakuru,2024-07-08,Organic
+C01637,Consumer,Kiambu,2023-01-28,Organic
+C01638,Consumer,Uasin Gishu,2024-10-12,Referral
+C01639,Consumer,Nairobi,2022-03-31,Referral
+C01640,Consumer,Uasin Gishu,2022-04-26,Referral
+C01641,Consumer,Kisumu,2022-05-05,Referral
+C01642,Corporate,Machakos,2023-02-13,Paid Search
+C01643,Corporate,Kiambu,2022-12-10,Paid Search
+C01644,Consumer,Mombasa,2024-01-21,Paid Search
+C01645,Consumer,Kiambu,2022-03-09,Organic
+C01646,Consumer,Nakuru,2024-03-19,Social
+C01647,Consumer,Mombasa,2024-10-14,Social
+C01648,Consumer,Nakuru,2022-07-30,Organic
+C01649,SME,Nakuru,2022-02-21,Paid Search
+C01650,Consumer,Nairobi,2024-06-10,Organic
+C01651,Consumer,Kisumu,2023-09-05,Referral
+C01652,SME,Mombasa,2024-11-08,Organic
+C01653,Consumer,Nairobi,2023-06-20,Referral
+C01654,SME,Mombasa,2024-10-20,Paid Search
+C01655,Consumer,Machakos,2024-01-04,Organic
+C01656,Consumer,Kiambu,2023-09-22,Organic
+C01657,Consumer,Nakuru,2022-06-24,Referral
+C01658,Consumer,Kiambu,2024-06-22,Organic
+C01659,Consumer,Nakuru,2023-12-29,Organic
+C01660,Consumer,Mombasa,2023-05-19,Social
+C01661,Consumer,Uasin Gishu,2022-06-21,Paid Search
+C01662,Consumer,Machakos,2022-06-11,Paid Search
+C01663,Consumer,Nairobi,2023-10-20,Social
+C01664,Consumer,Kisumu,2023-02-15,Organic
+C01665,SME,Uasin Gishu,2023-07-31,Organic
+C01666,SME,Kisumu,2022-11-08,Paid Search
+C01667,Corporate,Mombasa,2022-05-18,Organic
+C01668,Consumer,Machakos,2022-07-27,Paid Search
+C01669,Corporate,Kiambu,2022-06-04,Paid Search
+C01670,Consumer,Mombasa,2024-10-22,Referral
+C01671,Consumer,Uasin Gishu,2022-08-10,Paid Search
+C01672,Corporate,Kiambu,2023-03-11,Referral
+C01673,Consumer,Mombasa,2022-07-02,Social
+C01674,Consumer,Mombasa,2023-08-29,Social
+C01675,Consumer,Uasin Gishu,2024-09-13,Paid Search
+C01676,SME,Mombasa,2023-01-15,Social
+C01677,Consumer,Kiambu,2022-11-17,Organic
+C01678,Consumer,Kiambu,2022-09-24,Referral
+C01679,Consumer,Uasin Gishu,2023-03-24,Paid Search
+C01680,Consumer,Kiambu,2023-05-16,Social
+C01681,Corporate,Nakuru,2023-12-24,Organic
+C01682,SME,Machakos,2024-06-20,Referral
+C01683,Consumer,Machakos,2022-09-28,Referral
+C01684,Consumer,Kiambu,2022-06-15,Paid Search
+C01685,SME,Mombasa,2022-02-08,Organic
+C01686,Consumer,Kiambu,2024-06-16,Organic
+C01687,Consumer,Mombasa,2023-04-15,Social
+C01688,Consumer,Uasin Gishu,2022-05-23,Social
+C01689,SME,Nairobi,2023-12-16,Organic
+C01690,Consumer,Mombasa,2022-08-30,Social
+C01691,Consumer,Nakuru,2022-03-02,Organic
+C01692,SME,Kisumu,2024-08-28,Referral
+C01693,Consumer,Mombasa,2024-07-11,Organic
+C01694,Consumer,Kiambu,2024-07-18,Referral
+C01695,SME,Kisumu,2023-09-21,Social
+C01696,Consumer,Machakos,2022-01-15,Social
+C01697,Consumer,Uasin Gishu,2024-07-16,Social
+C01698,Corporate,Mombasa,2022-10-01,Paid Search
+C01699,Consumer,Kisumu,2024-05-20,Organic
+C01700,Consumer,Uasin Gishu,2022-12-25,Social
+C01701,Consumer,Mombasa,2023-07-31,Referral
+C01702,Consumer,Kisumu,2024-06-22,Organic
+C01703,Consumer,Machakos,2023-11-05,Referral
+C01704,SME,Uasin Gishu,2023-01-21,Organic
+C01705,Consumer,Machakos,2024-04-16,Social
+C01706,SME,Nakuru,2022-07-10,Referral
+C01707,Corporate,Nairobi,2022-07-14,Social
+C01708,Consumer,Kisumu,2023-08-30,Referral
+C01709,SME,Kiambu,2024-08-30,Social
+C01710,Consumer,Machakos,2022-06-17,Referral
+C01711,Consumer,Nairobi,2023-06-26,Referral
+C01712,Consumer,Uasin Gishu,2023-05-04,Paid Search
+C01713,Consumer,Nakuru,2023-06-06,Social
+C01714,Consumer,Kiambu,2024-09-07,Organic
+C01715,Consumer,Machakos,2024-10-23,Social
+C01716,SME,Kiambu,2022-04-09,Paid Search
+C01717,Consumer,Kiambu,2024-09-19,Social
+C01718,Consumer,Machakos,2024-04-02,Referral
+C01719,Consumer,Kisumu,2024-05-20,Referral
+C01720,Consumer,Kisumu,2022-12-05,Social
+C01721,Consumer,Mombasa,2024-11-06,Referral
+C01722,Consumer,Nairobi,2023-08-27,Paid Search
+C01723,SME,Kiambu,2023-05-25,Paid Search
+C01724,SME,Kisumu,2023-08-30,Referral
+C01725,SME,Kisumu,2024-07-10,Social
+C01726,SME,Machakos,2022-11-02,Organic
+C01727,Consumer,Nakuru,2023-01-27,Organic
+C01728,Consumer,Nakuru,2022-04-02,Organic
+C01729,SME,Nairobi,2023-01-04,Social
+C01730,Corporate,Nairobi,2024-06-26,Organic
+C01731,Consumer,Kiambu,2023-12-31,Paid Search
+C01732,SME,Kiambu,2024-08-16,Paid Search
+C01733,SME,Kiambu,2022-02-07,Referral
+C01734,Consumer,Nakuru,2022-04-05,Social
+C01735,Consumer,Nairobi,2022-02-03,Paid Search
+C01736,Consumer,Nairobi,2023-12-03,Organic
+C01737,Consumer,Kiambu,2024-02-08,Social
+C01738,SME,Kiambu,2022-06-10,Organic
+C01739,Consumer,Mombasa,2022-09-05,Social
+C01740,Consumer,Uasin Gishu,2023-08-15,Social
+C01741,Consumer,Uasin Gishu,2024-09-23,Referral
+C01742,Consumer,Nakuru,2023-05-01,Paid Search
+C01743,Consumer,Kisumu,2024-03-05,Paid Search
+C01744,Consumer,Kisumu,2022-04-15,Social
+C01745,Consumer,Machakos,2024-05-11,Social
+C01746,SME,Nairobi,2022-07-03,Paid Search
+C01747,Consumer,Kiambu,2022-06-09,Organic
+C01748,Consumer,Mombasa,2023-01-23,Paid Search
+C01749,Consumer,Mombasa,2024-08-26,Organic
+C01750,Consumer,Machakos,2024-08-20,Referral
+C01751,Consumer,Nairobi,2022-04-05,Referral
+C01752,Consumer,Kiambu,2022-10-23,Paid Search
+C01753,Consumer,Nakuru,2022-01-16,Organic
+C01754,Consumer,Uasin Gishu,2024-10-22,Organic
+C01755,Consumer,Kisumu,2024-04-28,Organic
+C01756,Consumer,Nairobi,2024-05-16,Social
+C01757,Consumer,Kisumu,2022-12-12,Social
+C01758,Consumer,Uasin Gishu,2023-07-24,Referral
+C01759,SME,Nakuru,2024-01-13,Paid Search
+C01760,Consumer,Nairobi,2023-01-19,Paid Search
+C01761,SME,Mombasa,2024-02-23,Organic
+C01762,Consumer,Uasin Gishu,2024-08-12,Paid Search
+C01763,SME,Mombasa,2023-02-20,Referral
+C01764,Consumer,Nairobi,2022-08-06,Paid Search
+C01765,Consumer,Mombasa,2022-05-23,Social
+C01766,SME,Nakuru,2023-02-01,Referral
+C01767,Consumer,Kiambu,2024-11-10,Paid Search
+C01768,Consumer,Uasin Gishu,2023-10-26,Referral
+C01769,Consumer,Kisumu,2024-11-02,Social
+C01770,Consumer,Nakuru,2023-11-14,Paid Search
+C01771,Consumer,Kisumu,2023-03-05,Paid Search
+C01772,Consumer,Machakos,2023-09-26,Paid Search
+C01773,Consumer,Mombasa,2024-08-02,Referral
+C01774,Consumer,Mombasa,2023-11-24,Referral
+C01775,Consumer,Kisumu,2022-09-22,Paid Search
+C01776,Consumer,Machakos,2022-08-03,Referral
+C01777,SME,Uasin Gishu,2022-12-13,Paid Search
+C01778,Consumer,Kisumu,2024-06-30,Paid Search
+C01779,SME,Uasin Gishu,2024-02-29,Referral
+C01780,Consumer,Nairobi,2022-02-18,Paid Search
+C01781,Consumer,Nairobi,2023-08-27,Paid Search
+C01782,Consumer,Kisumu,2024-02-01,Organic
+C01783,Consumer,Kisumu,2023-10-24,Social
+C01784,Consumer,Kisumu,2024-07-25,Referral
+C01785,Consumer,Machakos,2023-07-19,Organic
+C01786,Consumer,Kisumu,2023-03-30,Social
+C01787,Consumer,Nairobi,2023-10-15,Referral
+C01788,SME,Nakuru,2023-12-27,Organic
+C01789,Consumer,Kisumu,2022-11-14,Paid Search
+C01790,Consumer,Nairobi,2023-07-22,Organic
+C01791,Consumer,Nakuru,2022-06-18,Social
+C01792,Consumer,Nakuru,2022-02-12,Organic
+C01793,Consumer,Mombasa,2024-07-04,Organic
+C01794,Consumer,Kisumu,2022-01-25,Organic
+C01795,Consumer,Mombasa,2023-12-07,Referral
+C01796,SME,Mombasa,2022-11-22,Organic
+C01797,SME,Mombasa,2022-05-12,Social
+C01798,Consumer,Nairobi,2022-11-06,Paid Search
+C01799,SME,Mombasa,2023-12-08,Paid Search
+C01800,SME,Kisumu,2023-11-03,Organic
+C01801,SME,Nairobi,2023-01-24,Referral
+C01802,Consumer,Kisumu,2024-01-03,Social
+C01803,Consumer,Kiambu,2023-04-30,Organic
+C01804,Consumer,Nakuru,2022-07-14,Paid Search
+C01805,Consumer,Nairobi,2022-10-16,Social
+C01806,Consumer,Machakos,2022-09-15,Social
+C01807,Consumer,Uasin Gishu,2023-08-25,Referral
+C01808,SME,Nairobi,2024-09-17,Social
+C01809,Consumer,Uasin Gishu,2023-06-23,Social
+C01810,Consumer,Nairobi,2023-09-15,Organic
+C01811,Consumer,Nakuru,2024-03-07,Referral
+C01812,Consumer,Mombasa,2024-08-06,Social
+C01813,SME,Kiambu,2023-08-05,Referral
+C01814,SME,Nairobi,2023-12-22,Organic
+C01815,Consumer,Uasin Gishu,2022-09-06,Social
+C01816,Consumer,Machakos,2022-10-02,Organic
+C01817,Consumer,Nakuru,2022-04-08,Organic
+C01818,Consumer,Machakos,2024-01-23,Organic
+C01819,Consumer,Nakuru,2023-06-27,Referral
+C01820,SME,Nairobi,2022-03-13,Organic
+C01821,Consumer,Kiambu,2024-10-12,Referral
+C01822,Consumer,Kisumu,2023-02-27,Organic
+C01823,Consumer,Kisumu,2022-11-23,Organic
+C01824,Consumer,Mombasa,2024-05-20,Paid Search
+C01825,Consumer,Nairobi,2023-06-03,Referral
+C01826,Consumer,Uasin Gishu,2024-10-29,Paid Search
+C01827,Consumer,Kisumu,2023-03-24,Social
+C01828,Consumer,Machakos,2024-10-22,Referral
+C01829,Consumer,Nairobi,2022-06-25,Paid Search
+C01830,Consumer,Nairobi,2023-11-11,Social
+C01831,Consumer,Nakuru,2022-11-29,Organic
+C01832,Consumer,Nakuru,2024-10-13,Social
+C01833,SME,Kiambu,2024-10-23,Social
+C01834,Consumer,Mombasa,2022-10-18,Referral
+C01835,Consumer,Kiambu,2024-08-25,Referral
+C01836,Consumer,Kiambu,2022-11-02,Paid Search
+C01837,Consumer,Nakuru,2023-10-26,Paid Search
+C01838,SME,Nakuru,2023-02-09,Referral
+C01839,Consumer,Kiambu,2024-01-01,Social
+C01840,SME,Nakuru,2022-11-10,Referral
+C01841,SME,Nakuru,2022-01-20,Paid Search
+C01842,Consumer,Mombasa,2024-02-09,Referral
+C01843,Consumer,Kisumu,2023-02-20,Organic
+C01844,Consumer,Kisumu,2024-03-09,Paid Search
+C01845,Consumer,Mombasa,2022-04-11,Paid Search
+C01846,SME,Kisumu,2024-04-01,Social
+C01847,Consumer,Nairobi,2023-06-29,Organic
+C01848,Consumer,Nairobi,2022-07-30,Social
+C01849,Consumer,Mombasa,2023-11-17,Social
+C01850,Consumer,Nakuru,2022-01-31,Paid Search
+C01851,Consumer,Machakos,2024-08-08,Referral
+C01852,Consumer,Mombasa,2022-02-07,Organic
+C01853,Consumer,Kiambu,2023-11-21,Organic
+C01854,SME,Kiambu,2024-06-28,Social
+C01855,Consumer,Kisumu,2024-01-07,Organic
+C01856,SME,Kiambu,2022-09-03,Organic
+C01857,Consumer,Uasin Gishu,2022-05-15,Social
+C01858,SME,Mombasa,2023-12-08,Paid Search
+C01859,Consumer,Uasin Gishu,2022-02-19,Paid Search
+C01860,Consumer,Nairobi,2022-01-31,Paid Search
+C01861,Consumer,Uasin Gishu,2022-09-03,Organic
+C01862,Consumer,Machakos,2023-05-08,Referral
+C01863,SME,Nairobi,2024-05-09,Organic
+C01864,Consumer,Uasin Gishu,2024-02-16,Organic
+C01865,Consumer,Mombasa,2024-10-24,Organic
+C01866,Consumer,Kiambu,2023-05-27,Paid Search
+C01867,Consumer,Nakuru,2024-03-23,Organic
+C01868,Consumer,Mombasa,2024-06-14,Referral
+C01869,Consumer,Nakuru,2023-02-03,Organic
+C01870,Consumer,Uasin Gishu,2024-07-07,Organic
+C01871,Consumer,Kisumu,2022-08-26,Organic
+C01872,Consumer,Machakos,2024-02-17,Paid Search
+C01873,SME,Kisumu,2024-06-01,Paid Search
+C01874,Consumer,Mombasa,2024-06-10,Paid Search
+C01875,Consumer,Mombasa,2024-02-03,Organic
+C01876,Consumer,Nakuru,2024-07-13,Paid Search
+C01877,Consumer,Uasin Gishu,2023-10-31,Paid Search
+C01878,Consumer,Mombasa,2023-03-30,Organic
+C01879,Consumer,Mombasa,2023-05-02,Referral
+C01880,Consumer,Uasin Gishu,2023-11-04,Organic
+C01881,Consumer,Machakos,2023-12-02,Organic
+C01882,Corporate,Mombasa,2024-03-09,Social
+C01883,Consumer,Nairobi,2023-09-22,Paid Search
+C01884,Consumer,Machakos,2024-06-18,Paid Search
+C01885,Consumer,Nairobi,2023-09-23,Organic
+C01886,Consumer,Uasin Gishu,2023-07-25,Organic
+C01887,SME,Nairobi,2022-05-31,Organic
+C01888,Corporate,Mombasa,2022-05-06,Organic
+C01889,Consumer,Machakos,2023-10-04,Organic
+C01890,Consumer,Mombasa,2024-02-01,Paid Search
+C01891,Consumer,Kisumu,2023-10-05,Referral
+C01892,SME,Nakuru,2024-06-05,Social
+C01893,Consumer,Nakuru,2022-02-16,Social
+C01894,Consumer,Machakos,2024-08-12,Paid Search
+C01895,Consumer,Nairobi,2024-02-27,Paid Search
+C01896,Consumer,Mombasa,2023-01-01,Paid Search
+C01897,Consumer,Machakos,2023-01-21,Referral
+C01898,Consumer,Machakos,2022-10-03,Social
+C01899,Consumer,Nakuru,2023-07-27,Paid Search
+C01900,Consumer,Machakos,2022-01-16,Paid Search
+C01901,Consumer,Kiambu,2024-03-20,Paid Search
+C01902,Consumer,Nairobi,2023-05-01,Social
+C01903,SME,Nakuru,2023-09-18,Organic
+C01904,SME,Machakos,2023-09-08,Social
+C01905,Consumer,Mombasa,2022-09-16,Paid Search
+C01906,SME,Kisumu,2022-09-30,Social
+C01907,SME,Nairobi,2023-03-21,Paid Search
+C01908,Consumer,Machakos,2024-10-31,Paid Search
+C01909,Consumer,Nairobi,2022-03-19,Paid Search
+C01910,SME,Nairobi,2024-01-13,Organic
+C01911,Consumer,Nairobi,2022-12-29,Organic
+C01912,Consumer,Kisumu,2023-06-13,Social
+C01913,Consumer,Nairobi,2022-10-01,Organic
+C01914,Consumer,Kisumu,2024-06-27,Paid Search
+C01915,Consumer,Nairobi,2023-04-09,Paid Search
+C01916,Consumer,Mombasa,2024-09-11,Social
+C01917,Consumer,Uasin Gishu,2022-06-04,Organic
+C01918,Consumer,Mombasa,2023-12-18,Social
+C01919,SME,Nairobi,2023-02-05,Organic
+C01920,Consumer,Kisumu,2024-09-17,Social
+C01921,Consumer,Nakuru,2022-07-12,Organic
+C01922,Consumer,Kiambu,2024-04-18,Paid Search
+C01923,SME,Mombasa,2023-07-05,Organic
+C01924,Consumer,Kisumu,2022-04-18,Social
+C01925,Consumer,Nairobi,2023-03-23,Social
+C01926,SME,Kiambu,2023-05-12,Organic
+C01927,SME,Mombasa,2023-06-29,Referral
+C01928,SME,Machakos,2023-09-10,Organic
+C01929,Consumer,Uasin Gishu,2023-07-07,Referral
+C01930,Consumer,Mombasa,2023-11-13,Organic
+C01931,Consumer,Machakos,2024-11-12,Paid Search
+C01932,Corporate,Mombasa,2024-01-31,Paid Search
+C01933,Consumer,Kiambu,2024-05-01,Referral
+C01934,Consumer,Nairobi,2024-07-17,Organic
+C01935,SME,Machakos,2022-04-02,Organic
+C01936,Consumer,Machakos,2024-03-15,Referral
+C01937,Consumer,Kisumu,2024-10-25,Social
+C01938,Consumer,Mombasa,2023-04-03,Social
+C01939,Consumer,Nairobi,2022-01-13,Referral
+C01940,Consumer,Kisumu,2023-01-25,Referral
+C01941,Consumer,Kiambu,2022-12-25,Social
+C01942,SME,Machakos,2023-02-02,Social
+C01943,Consumer,Nairobi,2022-05-28,Organic
+C01944,Consumer,Kiambu,2023-07-21,Social
+C01945,SME,Mombasa,2022-08-06,Paid Search
+C01946,Consumer,Mombasa,2024-10-06,Referral
+C01947,Consumer,Nairobi,2022-11-13,Organic
+C01948,Consumer,Mombasa,2023-04-09,Paid Search
+C01949,SME,Mombasa,2024-10-21,Paid Search
+C01950,Corporate,Kiambu,2023-11-04,Social
+C01951,SME,Nakuru,2022-11-20,Referral
+C01952,Consumer,Nakuru,2023-01-31,Referral
+C01953,Corporate,Nakuru,2023-08-29,Referral
+C01954,Consumer,Uasin Gishu,2022-10-12,Organic
+C01955,Consumer,Nakuru,2023-06-16,Referral
+C01956,SME,Uasin Gishu,2024-01-04,Social
+C01957,SME,Machakos,2023-04-08,Social
+C01958,SME,Mombasa,2023-04-20,Organic
+C01959,SME,Mombasa,2024-10-13,Organic
+C01960,Consumer,Nairobi,2022-06-27,Paid Search
+C01961,SME,Kisumu,2022-10-19,Referral
+C01962,Consumer,Nakuru,2022-03-20,Paid Search
+C01963,Consumer,Kiambu,2023-10-28,Paid Search
+C01964,Corporate,Uasin Gishu,2022-11-28,Social
+C01965,SME,Nakuru,2024-01-06,Organic
+C01966,SME,Kiambu,2024-06-02,Organic
+C01967,SME,Nairobi,2023-03-08,Paid Search
+C01968,Consumer,Nakuru,2022-03-09,Paid Search
+C01969,Consumer,Kiambu,2022-07-23,Organic
+C01970,SME,Mombasa,2024-05-08,Paid Search
+C01971,Consumer,Kiambu,2023-07-19,Paid Search
+C01972,Consumer,Kisumu,2024-04-15,Social
+C01973,Corporate,Nakuru,2022-11-26,Referral
+C01974,Consumer,Uasin Gishu,2024-02-17,Referral
+C01975,SME,Machakos,2024-10-10,Paid Search
+C01976,Consumer,Mombasa,2023-02-09,Social
+C01977,Consumer,Uasin Gishu,2023-04-11,Referral
+C01978,SME,Machakos,2023-10-19,Paid Search
+C01979,Consumer,Kiambu,2024-01-06,Referral
+C01980,Consumer,Mombasa,2022-08-02,Social
+C01981,Consumer,Machakos,2024-05-12,Paid Search
+C01982,Consumer,Machakos,2024-06-26,Organic
+C01983,Consumer,Machakos,2023-11-27,Organic
+C01984,SME,Kiambu,2022-04-13,Paid Search
+C01985,Consumer,Kisumu,2023-12-01,Social
+C01986,Corporate,Nairobi,2024-08-24,Organic
+C01987,Consumer,Mombasa,2024-08-19,Social
+C01988,Consumer,Machakos,2023-01-25,Organic
+C01989,SME,Kisumu,2024-06-30,Referral
+C01990,Consumer,Nairobi,2022-10-02,Paid Search
+C01991,Consumer,Kiambu,2023-03-26,Social
+C01992,Consumer,Machakos,2024-10-04,Paid Search
+C01993,Consumer,Mombasa,2023-11-07,Referral
+C01994,Consumer,Mombasa,2022-04-14,Organic
+C01995,Consumer,Nakuru,2024-03-06,Referral
+C01996,SME,Nakuru,2023-08-01,Referral
+C01997,SME,Kiambu,2022-09-03,Paid Search
+C01998,Consumer,Kiambu,2022-10-31,Social
+C01999,Consumer,Uasin Gishu,2024-04-02,Referral
+C02000,Consumer,Machakos,2023-12-06,Referral
+C02001,Consumer,Nairobi,2022-01-03,Paid Search
+C02002,SME,Nairobi,2022-07-03,Organic
+C02003,Consumer,Machakos,2023-01-22,Organic
+C02004,Consumer,Kiambu,2022-08-09,Referral
+C02005,Consumer,Uasin Gishu,2024-08-10,Social
+C02006,Consumer,Nakuru,2023-06-04,Social
+C02007,Consumer,Machakos,2022-05-19,Organic
+C02008,Consumer,Mombasa,2024-02-04,Referral
+C02009,Consumer,Kiambu,2022-11-23,Social
+C02010,Consumer,Mombasa,2024-02-13,Referral
+C02011,Consumer,Kiambu,2023-01-11,Organic
+C02012,Consumer,Kiambu,2023-01-25,Referral
+C02013,SME,Uasin Gishu,2024-01-08,Social
+C02014,Consumer,Nairobi,2022-05-01,Paid Search
+C02015,Consumer,Nairobi,2024-02-19,Paid Search
+C02016,Consumer,Kisumu,2023-05-04,Referral
+C02017,Consumer,Machakos,2023-06-03,Organic
+C02018,Consumer,Nakuru,2022-06-03,Referral
+C02019,Consumer,Uasin Gishu,2022-01-10,Referral
+C02020,Corporate,Machakos,2023-12-06,Organic
+C02021,Consumer,Nakuru,2024-10-03,Social
+C02022,Consumer,Mombasa,2024-09-15,Referral
+C02023,Consumer,Machakos,2023-07-01,Paid Search
+C02024,Consumer,Nairobi,2022-05-31,Social
+C02025,SME,Mombasa,2022-08-13,Organic
+C02026,Consumer,Mombasa,2024-02-20,Social
+C02027,SME,Machakos,2024-11-01,Paid Search
+C02028,Consumer,Mombasa,2023-02-05,Social
+C02029,SME,Mombasa,2022-02-07,Referral
+C02030,SME,Kisumu,2023-11-06,Social
+C02031,Consumer,Uasin Gishu,2023-01-09,Organic
+C02032,Consumer,Kisumu,2022-02-09,Referral
+C02033,SME,Kisumu,2023-08-16,Social
+C02034,SME,Kisumu,2024-05-09,Organic
+C02035,Consumer,Kiambu,2023-12-17,Paid Search
+C02036,Consumer,Kiambu,2024-10-20,Social
+C02037,Consumer,Mombasa,2022-04-08,Organic
+C02038,Consumer,Kisumu,2023-10-22,Referral
+C02039,Consumer,Mombasa,2023-03-01,Organic
+C02040,Consumer,Machakos,2023-01-06,Paid Search
+C02041,Consumer,Nakuru,2023-01-11,Social
+C02042,Consumer,Kiambu,2023-02-10,Organic
+C02043,Consumer,Nakuru,2022-02-07,Paid Search
+C02044,Consumer,Kisumu,2022-07-03,Organic
+C02045,Consumer,Nakuru,2023-06-11,Social
+C02046,SME,Kiambu,2023-03-06,Paid Search
+C02047,Consumer,Kiambu,2022-07-05,Paid Search
+C02048,Consumer,Nakuru,2023-01-12,Organic
+C02049,Consumer,Kiambu,2023-02-04,Social
+C02050,Consumer,Nakuru,2024-03-04,Social
+C02051,Consumer,Nakuru,2023-06-25,Paid Search
+C02052,Consumer,Nairobi,2023-11-09,Organic
+C02053,SME,Kisumu,2022-04-15,Social
+C02054,Consumer,Mombasa,2023-07-25,Social
+C02055,SME,Kiambu,2022-11-16,Paid Search
+C02056,Consumer,Machakos,2022-08-29,Social
+C02057,SME,Nairobi,2022-05-08,Paid Search
+C02058,Consumer,Nakuru,2023-12-16,Social
+C02059,Consumer,Kisumu,2023-03-29,Social
+C02060,SME,Machakos,2024-03-30,Referral
+C02061,Consumer,Nakuru,2022-01-30,Organic
+C02062,Consumer,Nakuru,2022-08-19,Paid Search
+C02063,Consumer,Nakuru,2022-05-20,Referral
+C02064,Consumer,Nairobi,2024-05-29,Referral
+C02065,Consumer,Machakos,2023-03-15,Organic
+C02066,Consumer,Mombasa,2022-02-03,Referral
+C02067,Consumer,Kiambu,2024-08-30,Referral
+C02068,Consumer,Kisumu,2023-01-25,Organic
+C02069,SME,Kiambu,2023-10-04,Organic
+C02070,Consumer,Machakos,2023-10-11,Paid Search
+C02071,Consumer,Nakuru,2023-12-04,Social
+C02072,SME,Kisumu,2024-02-25,Organic
+C02073,Consumer,Kisumu,2024-11-05,Referral
+C02074,Consumer,Kisumu,2022-09-20,Organic
+C02075,Consumer,Nairobi,2022-08-09,Organic
+C02076,Consumer,Nakuru,2024-01-06,Social
+C02077,SME,Nakuru,2022-11-04,Social
+C02078,Consumer,Kiambu,2023-05-06,Paid Search
+C02079,Consumer,Uasin Gishu,2023-04-03,Paid Search
+C02080,Consumer,Machakos,2023-02-24,Social
+C02081,Consumer,Machakos,2023-03-03,Social
+C02082,Consumer,Uasin Gishu,2022-11-21,Referral
+C02083,SME,Uasin Gishu,2024-05-21,Organic
+C02084,Consumer,Machakos,2024-04-20,Paid Search
+C02085,Consumer,Nakuru,2022-12-08,Paid Search
+C02086,Consumer,Uasin Gishu,2023-03-31,Social
+C02087,Corporate,Nakuru,2022-09-03,Social
+C02088,SME,Nakuru,2024-06-24,Referral
+C02089,SME,Kiambu,2023-05-04,Organic
+C02090,SME,Kiambu,2024-04-24,Referral
+C02091,SME,Kisumu,2022-06-14,Social
+C02092,Consumer,Uasin Gishu,2023-08-25,Referral
+C02093,Consumer,Nairobi,2024-10-19,Social
+C02094,Consumer,Machakos,2023-02-07,Paid Search
+C02095,Consumer,Kisumu,2024-08-30,Social
+C02096,Consumer,Nakuru,2024-03-28,Organic
+C02097,Corporate,Machakos,2022-04-28,Organic
+C02098,Consumer,Machakos,2022-09-04,Paid Search
+C02099,Consumer,Mombasa,2022-07-11,Paid Search
+C02100,Corporate,Mombasa,2022-12-14,Referral
+C02101,Consumer,Kiambu,2023-09-21,Paid Search
+C02102,Consumer,Machakos,2023-07-09,Organic
+C02103,Consumer,Kiambu,2022-07-29,Organic
+C02104,SME,Kiambu,2023-01-24,Paid Search
+C02105,Corporate,Kisumu,2022-12-08,Paid Search
+C02106,Corporate,Machakos,2024-07-13,Organic
+C02107,Consumer,Mombasa,2024-09-25,Paid Search
+C02108,SME,Mombasa,2023-01-12,Organic
+C02109,Corporate,Uasin Gishu,2022-03-25,Social
+C02110,Corporate,Nakuru,2024-02-16,Organic
+C02111,Consumer,Uasin Gishu,2023-01-07,Organic
+C02112,SME,Nakuru,2022-02-09,Paid Search
+C02113,SME,Nakuru,2023-08-08,Organic
+C02114,SME,Kiambu,2022-09-11,Social
+C02115,Consumer,Nakuru,2022-01-31,Referral
+C02116,Corporate,Machakos,2023-08-05,Paid Search
+C02117,Consumer,Mombasa,2023-08-05,Referral
+C02118,Corporate,Nakuru,2024-01-19,Organic
+C02119,Consumer,Uasin Gishu,2024-11-04,Organic
+C02120,Consumer,Nakuru,2023-05-04,Social
+C02121,SME,Machakos,2023-10-15,Paid Search
+C02122,Consumer,Nakuru,2023-12-13,Social
+C02123,Consumer,Nakuru,2024-01-10,Organic
+C02124,SME,Nairobi,2024-11-02,Social
+C02125,Consumer,Kiambu,2023-06-27,Social
+C02126,Corporate,Uasin Gishu,2023-08-04,Paid Search
+C02127,Consumer,Nairobi,2023-08-17,Social
+C02128,Consumer,Mombasa,2024-01-10,Paid Search
+C02129,Consumer,Mombasa,2023-09-11,Organic
+C02130,Consumer,Mombasa,2023-02-27,Paid Search
+C02131,Consumer,Nairobi,2023-08-17,Social
+C02132,SME,Machakos,2022-01-23,Social
+C02133,Consumer,Nakuru,2022-10-27,Paid Search
+C02134,Consumer,Kiambu,2022-01-05,Organic
+C02135,SME,Machakos,2023-05-21,Organic
+C02136,SME,Kisumu,2024-02-14,Organic
+C02137,SME,Machakos,2022-09-19,Paid Search
+C02138,Consumer,Kiambu,2022-04-29,Paid Search
+C02139,Consumer,Mombasa,2024-08-29,Paid Search
+C02140,Consumer,Nairobi,2024-09-08,Organic
+C02141,Consumer,Machakos,2024-04-02,Referral
+C02142,Consumer,Uasin Gishu,2024-02-27,Social
+C02143,Consumer,Nakuru,2022-12-15,Organic
+C02144,Consumer,Nairobi,2022-06-01,Referral
+C02145,Consumer,Machakos,2024-09-18,Paid Search
+C02146,Consumer,Machakos,2024-02-09,Social
+C02147,Consumer,Nairobi,2024-08-19,Social
+C02148,Consumer,Machakos,2023-04-07,Referral
+C02149,Consumer,Nairobi,2024-07-21,Organic
+C02150,SME,Nairobi,2024-03-22,Referral
+C02151,Consumer,Kiambu,2023-10-20,Social
+C02152,Consumer,Machakos,2024-07-11,Organic
+C02153,Consumer,Nairobi,2024-03-22,Paid Search
+C02154,SME,Uasin Gishu,2023-11-20,Referral
+C02155,Consumer,Nairobi,2023-11-15,Referral
+C02156,SME,Mombasa,2024-09-12,Paid Search
+C02157,SME,Kisumu,2024-10-17,Social
+C02158,Consumer,Mombasa,2023-02-10,Organic
+C02159,Consumer,Kiambu,2023-10-05,Social
+C02160,Consumer,Machakos,2022-10-29,Paid Search
+C02161,Consumer,Kiambu,2022-12-16,Organic
+C02162,Consumer,Kisumu,2024-06-01,Paid Search
+C02163,Consumer,Uasin Gishu,2022-10-16,Referral
+C02164,SME,Kisumu,2024-09-15,Organic
+C02165,Consumer,Nakuru,2023-07-12,Organic
+C02166,Consumer,Machakos,2022-07-16,Referral
+C02167,SME,Kiambu,2023-01-08,Referral
+C02168,Consumer,Mombasa,2023-11-15,Organic
+C02169,Consumer,Kiambu,2023-07-16,Social
+C02170,Consumer,Machakos,2024-11-06,Referral
+C02171,Consumer,Kiambu,2022-06-02,Organic
+C02172,SME,Uasin Gishu,2024-10-08,Organic
+C02173,SME,Mombasa,2022-05-20,Organic
+C02174,Consumer,Nairobi,2024-03-25,Social
+C02175,Consumer,Machakos,2022-12-06,Paid Search
+C02176,Consumer,Uasin Gishu,2023-08-25,Referral
+C02177,SME,Nairobi,2023-07-02,Social
+C02178,Consumer,Kisumu,2024-08-04,Social
+C02179,Consumer,Nakuru,2024-03-14,Organic
+C02180,Consumer,Kiambu,2023-06-23,Referral
+C02181,SME,Kisumu,2022-10-09,Social
+C02182,Consumer,Mombasa,2022-09-14,Social
+C02183,Consumer,Nairobi,2023-05-24,Paid Search
+C02184,Consumer,Kiambu,2024-05-13,Social
+C02185,Consumer,Kisumu,2022-10-03,Paid Search
+C02186,SME,Mombasa,2024-04-20,Referral
+C02187,Consumer,Kiambu,2022-06-30,Paid Search
+C02188,Consumer,Machakos,2023-04-05,Social
+C02189,Consumer,Nairobi,2023-10-08,Paid Search
+C02190,Consumer,Uasin Gishu,2022-07-19,Organic
+C02191,Consumer,Kiambu,2022-07-05,Social
+C02192,SME,Nakuru,2023-10-08,Referral
+C02193,Consumer,Kiambu,2023-10-03,Referral
+C02194,Consumer,Uasin Gishu,2023-03-26,Paid Search
+C02195,Corporate,Uasin Gishu,2022-07-18,Paid Search
+C02196,Consumer,Uasin Gishu,2023-01-09,Social
+C02197,Consumer,Nakuru,2022-07-03,Paid Search
+C02198,Consumer,Machakos,2022-10-17,Social
+C02199,SME,Nakuru,2022-11-11,Social
+C02200,Consumer,Mombasa,2022-02-22,Referral

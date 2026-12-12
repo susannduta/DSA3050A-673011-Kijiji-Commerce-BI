@@ -1,0 +1,121 @@
+﻿ProductID,ProductName,Category,Subcategory,UnitCostKES,ListPriceKES,Brand
+P001,Accessories Item 001,Electronics,Accessories,8468,14534.06,Kifaru
+P002,Smart Devices Item 002,Electronics,Smart Devices,10086,14220.51,Astra
+P003,Audio Item 003,Electronics,Audio,10201,13466.56,Urban
+P004,Accessories Item 004,Electronics,Accessories,1611,2212.93,Nova
+P005,Smart Devices Item 005,Electronics,Smart Devices,12861,20075.65,Kifaru
+P006,Audio Item 006,Electronics,Audio,9483,12127.16,Astra
+P007,Accessories Item 007,Electronics,Accessories,6943,8728.69,Urban
+P008,Smart Devices Item 008,Electronics,Smart Devices,7167,8491.25,Nova
+P009,Audio Item 009,Electronics,Audio,3554,5932.83,Kifaru
+P010,Accessories Item 010,Electronics,Accessories,13188,16468.52,Astra
+P011,Smart Devices Item 011,Electronics,Smart Devices,4513,6711.79,Urban
+P012,Audio Item 012,Electronics,Audio,9779,13122.27,Nova
+P013,Accessories Item 013,Electronics,Accessories,13451,19160.64,Kifaru
+P014,Smart Devices Item 014,Electronics,Smart Devices,1589,2402.85,Astra
+P015,Audio Item 015,Electronics,Audio,10757,13774.75,Urban
+P016,Accessories Item 016,Electronics,Accessories,11188,15159.12,Nova
+P017,Smart Devices Item 017,Electronics,Smart Devices,7764,10090.58,Kifaru
+P018,Audio Item 018,Electronics,Audio,12867,18064.06,Astra
+P019,Accessories Item 019,Electronics,Accessories,3353,4301.71,Urban
+P020,Smart Devices Item 020,Electronics,Smart Devices,4462,7336.11,Nova
+P021,Audio Item 021,Electronics,Audio,12239,16875.98,Kifaru
+P022,Accessories Item 022,Electronics,Accessories,8065,11849.9,Astra
+P023,Smart Devices Item 023,Electronics,Smart Devices,2375,3488.56,Urban
+P024,Audio Item 024,Electronics,Audio,13805,22553.69,Nova
+P025,Accessories Item 025,Electronics,Accessories,11124,16031.06,Kifaru
+P026,Smart Devices Item 026,Electronics,Smart Devices,3843,5720.14,Astra
+P027,Audio Item 027,Electronics,Audio,1528,1874.51,Urban
+P028,Accessories Item 028,Electronics,Accessories,4410,7419.73,Nova
+P029,Smart Devices Item 029,Electronics,Smart Devices,9961,13669.94,Kifaru
+P030,Audio Item 030,Electronics,Audio,590,970.07,Astra
+P031,Kitchen Item 031, home ,Kitchen,3440,4825.97,Urban
+P032,Furniture Item 032,Home,Furniture,3241,5637.86,Nova
+P033,Decor Item 033,Home,Decor,5531,9445.33,Kifaru
+P034,Kitchen Item 034,Home,Kitchen,4343,5939.3,Astra
+P035,Furniture Item 035,Home,Furniture,11190,19453.01,Urban
+P036,Decor Item 036,Home,Decor,4839,6578.92,Nova
+P037,Kitchen Item 037,Home,Kitchen,5113,7755.58,Kifaru
+P038,Furniture Item 038,Home,Furniture,7692,11750.91,Astra
+P039,Decor Item 039,Home,Decor,8070,12087.37,Urban
+P040,Kitchen Item 040,Home,Kitchen,9613,11903.47,Nova
+P041,Furniture Item 041,Home,Furniture,11129,15682.12,Kifaru
+P042,Decor Item 042,Home,Decor,1148,1883.75,Astra
+P043,Kitchen Item 043,Home,Kitchen,10840,17341.82,Urban
+P044,Furniture Item 044,Home,Furniture,5309,6807.3,Nova
+P045,Decor Item 045,Home,Decor,2803,3845.36,Kifaru
+P046,Kitchen Item 046,Home,Kitchen,6444,9772.41,Astra
+P047,Furniture Item 047,Home,Furniture,2864,3384.29,Urban
+P048,Decor Item 048,Home,Decor,13657,23675.14,Nova
+P049,Kitchen Item 049,Home,Kitchen,11126,14742.07,Kifaru
+P050,Furniture Item 050,Home,Furniture,7612,11111.73,Astra
+P051,Decor Item 051,Home,Decor,2270,2724.33,Urban
+P052,Kitchen Item 052,Home,Kitchen,7704,13352.98,Nova
+P053,Furniture Item 053,Home,Furniture,11444,19135.06,Kifaru
+P054,Decor Item 054,Home,Decor,4085,7118.07,Astra
+P055,Kitchen Item 055,Home,Kitchen,12491,21516.07,Urban
+P056,Furniture Item 056,Home,Furniture,2653,4341.69,Nova
+P057,Decor Item 057,Home,Decor,3187,4961.09,Kifaru
+P058,Kitchen Item 058,Home,Kitchen,11835,14557.78,Astra
+P059,Furniture Item 059,Home,Furniture,8428,14171.66,Urban
+P060,Decor Item 060,Home,Decor,13074,16045.41,Nova
+P061,Sports Item 061,Lifestyle,Sports,905,1422.91,Kifaru
+P062,Beauty Item 062, lifestyle ,Beauty,11680,20170.26,Astra
+P063,Fashion Item 063,Lifestyle,Fashion,1757,2840.29,Urban
+P064,Sports Item 064,Lifestyle,Sports,9988,13787.2,Nova
+P065,Beauty Item 065,Lifestyle,Beauty,796,1252.08,Kifaru
+P066,Fashion Item 066,Lifestyle,Fashion,7732,12716.36,Astra
+P067,Sports Item 067,Lifestyle,Sports,3027,4424.0,Urban
+P068,Beauty Item 068,Lifestyle,Beauty,13596,21371.05,Nova
+P069,Fashion Item 069,Lifestyle,Fashion,8231,13172.92,Kifaru
+P070,Sports Item 070,Lifestyle,Sports,13753,19289.21,Astra
+P071,Beauty Item 071,Lifestyle,Beauty,3339,4510.21,Urban
+P072,Fashion Item 072,Lifestyle,Fashion,13198,21202.65,Nova
+P073,Sports Item 073,Lifestyle,Sports,13353,16729.72,Kifaru
+P074,Beauty Item 074,Lifestyle,Beauty,7507,12495.72,Astra
+P075,Fashion Item 075,Lifestyle,Fashion,10933,17596.86,Urban
+P076,Sports Item 076,Lifestyle,Sports,6134,7311.53,Nova
+P077,Beauty Item 077,Lifestyle,Beauty,4995,8219.76,Kifaru
+P078,Fashion Item 078,Lifestyle,Fashion,9359,14879.15,Astra
+P079,Sports Item 079,Lifestyle,Sports,8800,10741.1,Urban
+P080,Beauty Item 080,Lifestyle,Beauty,1353,2333.21,Nova
+P081,Fashion Item 081,Lifestyle,Fashion,481,754.28,Kifaru
+P082,Sports Item 082,Lifestyle,Sports,4869,5992.75,Astra
+P083,Beauty Item 083,Lifestyle,Beauty,5159,8689.58,Urban
+P084,Fashion Item 084,Lifestyle,Fashion,8870,15338.45,Nova
+P085,Sports Item 085,Lifestyle,Sports,6595,9224.32,Kifaru
+P086,Beauty Item 086,Lifestyle,Beauty,377,470.53,Astra
+P087,Fashion Item 087,Lifestyle,Fashion,3256,5055.7,Urban
+P088,Sports Item 088,Lifestyle,Sports,5695,9790.6,Nova
+P089,Beauty Item 089,Lifestyle,Beauty,353,418.79,Kifaru
+P090,Fashion Item 090,Lifestyle,Fashion,4927,6908.1,Astra
+P091,Stationery Item 091,Office,Stationery,12705,17052.16,Urban
+P092,Equipment Item 092,Office,Equipment,7668,13084.11,Nova
+P093,Furniture Item 093, office ,Furniture,4884,8198.69,Kifaru
+P094,Stationery Item 094,Office,Stationery,8792,15378.41,Astra
+P095,Equipment Item 095,Office,Equipment,1646,2566.67,Urban
+P096,Furniture Item 096,Office,Furniture,4339,6933.85,Nova
+P097,Stationery Item 097,Office,Stationery,5378,6518.53,Kifaru
+P098,Equipment Item 098,Office,Equipment,10303,17677.89,Astra
+P099,Furniture Item 099,Office,Furniture,13537,22887.91,Urban
+P100,Stationery Item 100,Office,Stationery,3286,4171.76,Nova
+P101,Equipment Item 101,Office,Equipment,5803,7536.55,Kifaru
+P102,Furniture Item 102,Office,Furniture,7654,11058.8,Astra
+P103,Stationery Item 103,Office,Stationery,4026,5347.14,Urban
+P104,Equipment Item 104,Office,Equipment,12637,18180.19,Nova
+P105,Furniture Item 105,Office,Furniture,1162,1932.44,Kifaru
+P106,Stationery Item 106,Office,Stationery,9639,14341.55,Astra
+P107,Equipment Item 107,Office,Equipment,8573,12517.45,Urban
+P108,Furniture Item 108,Office,Furniture,12035,20654.68,Nova
+P109,Stationery Item 109,Office,Stationery,10617,16153.51,Kifaru
+P110,Equipment Item 110,Office,Equipment,2246,3384.39,Astra
+P111,Furniture Item 111,Office,Furniture,13707,23072.51,Urban
+P112,Stationery Item 112,Office,Stationery,12881,21488.41,Nova
+P113,Equipment Item 113,Office,Equipment,2016,2895.86,Kifaru
+P114,Furniture Item 114,Office,Furniture,13208,18474.31,Astra
+P115,Stationery Item 115,Office,Stationery,7343,9218.28,Urban
+P116,Equipment Item 116,Office,Equipment,11687,20323.57,Nova
+P117,Furniture Item 117,Office,Furniture,2163,3261.67,Kifaru
+P118,Stationery Item 118,Office,Stationery,5187,8339.95,Astra
+P119,Equipment Item 119,Office,Equipment,6193,10561.63,Urban
+P120,Furniture Item 120,Office,Furniture,2696,4454.33,Nova

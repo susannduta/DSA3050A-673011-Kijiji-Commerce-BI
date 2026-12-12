@@ -1,0 +1,13 @@
+﻿StoreID,StoreName,Region,StoreType
+S01,Nairobi Hub 1,Nairobi,Retail
+S02,Nairobi Hub 2,Nairobi,Retail
+S03,Nairobi Hub 3,Nairobi,Retail
+S04,Central Hub 1,Central,Online Fulfilment
+S05,Central Hub 2,Central,Retail
+S06,Central Hub 3,Central,Retail
+S07,Coast Hub 1,Coast,Retail
+S08,Coast Hub 2,Coast,Online Fulfilment
+S09,Coast Hub 3,Coast,Retail
+S10,Rift Valley Hub 1,Rift Valley,Retail
+S11,Rift Valley Hub 2,Rift Valley,Retail
+S12,Rift Valley Hub 3,Rift Valley,Online Fulfilment
