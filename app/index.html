@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kijiji Commerce – Management BI Project</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* VOICE a retailer's management ledger shown to an examiner: exact, calm, sure
+   IDEA a Kenyan market day: cream paper, teal ledger ink, orange price tags marking problems
+   COLOUR cream ground, deep teal ink and bars, one orange accent for "needs attention"
+   TYPE Fraunces (serif) for titles and figures + Inter for text */
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f1,#0f1a1b);--ink:light-dark(#13302f,#e9f1ef);--soft:light-dark(#5c6b69,#a6b8b5);--line:light-dark(#e3dccd,#24393a);--panel:light-dark(#f3ede0,#162526);--teal:light-dark(#0b6e72,#3fb7b3);--teal2:light-dark(#11999e,#2a8f8c);--tealsoft:light-dark(#cfe6e4,#1f4344);--or:#e8833a;--orink:light-dark(#b85a14,#f2a161);--bar:light-dark(#0b3b3d,#081314)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.fig-n{font-family:Fraunces,Georgia,serif;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px);font-weight:750;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(26px,3.3vw,36px);font-weight:700;line-height:1.1;text-wrap:balance}
+h3{font-size:21px;font-weight:650;line-height:1.2}
+p{margin:0}
+.muted{color:var(--soft)}
+.app{position:sticky;top:0;z-index:5;background:var(--bar);color:#eef5f3;display:flex;gap:20px;align-items:center;padding:0 max(5vw,16px);min-height:62px;flex-wrap:wrap}
+.logo{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:23px;white-space:nowrap;display:flex;align-items:center;gap:10px}
+.logo i{width:14px;height:14px;border-radius:3px;background:var(--or);display:inline-block;transform:rotate(45deg)}
+.logo span{color:#7fd3cf;font-weight:500}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav a{flex:none;color:#c6d8d5;text-decoration:none;padding:0 12px;min-height:44px;display:flex;align-items:center;border-radius:6px;font-size:15px}
+nav a:hover{color:#fff;background:#14504f}
+nav a[aria-current=page]{color:#fff;font-weight:600;box-shadow:inset 0 -3px 0 var(--or)}
+.tbtn{font:inherit;font-size:13.5px;background:transparent;color:#c6d8d5;border:1px solid #2f6a68;border-radius:6px;min-height:36px;padding:0 10px;cursor:pointer}
+nav a:focus-visible,button:focus-visible,input:focus-visible,.ep:focus-visible,[data-n]:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+section[hidden]{display:none}
+.lead{font-size:18px;color:var(--soft);max-width:70ch;margin-top:12px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:24px}
+.figs div{background:var(--bg);padding:14px 16px}
+.fig-n{display:block;white-space:nowrap;font-size:clamp(24px,2.8vw,34px);font-weight:750;line-height:1;color:var(--teal)}
+.figs .warn .fig-n{color:var(--orink)}
+.figs small{display:block;color:var(--soft);font-size:13.5px;margin-top:6px}
+.ov{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:32px;margin-top:28px}
+.box{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--panel)}
+.box>h3{margin-bottom:4px}
+.fig{position:relative;min-height:360px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,sans-serif;fill:var(--soft)}
+svg .lab{fill:var(--ink);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--soft);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.eps{display:grid;gap:10px}
+.ep{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:10px;padding:10px;min-height:44px;background:var(--bg)}
+.ep:hover{border-color:var(--teal)}
+.ep b{font-family:Fraunces,Georgia,serif;font-size:12px;font-weight:600;letter-spacing:.08em;background:var(--teal);color:#fff;border-radius:8px;display:grid;place-items:center;aspect-ratio:1;line-height:1.1;text-align:center}
+.ep b span{font-size:26px;letter-spacing:0;font-weight:800}
+.ep strong{display:block;font-size:15.5px}
+.ep em{font-style:normal;color:var(--soft);font-size:14px}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:24px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.st{padding:16px;border-right:1px solid var(--line);background:var(--bg)}
+.st:last-child{border-right:0}
+.st .fig-n{font-size:32px}
+.st.hl{background:var(--tealsoft)}
+.st p{font-size:14px;color:var(--soft);margin-top:4px}
+.st h3{font-size:18px;margin-top:6px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 12px;align-items:center}
+.chip{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:0 14px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+input[type=search]{font:inherit;font-size:16px;border:1px solid var(--soft);background:var(--bg);color:var(--ink);border-radius:8px;padding:0 12px;min-height:44px;width:min(320px,100%)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th{text-align:left;font-weight:600;border-bottom:2px solid var(--teal);padding:8px 10px;white-space:nowrap}
+td{border-bottom:1px solid var(--line);padding:9px 10px;vertical-align:top}
+td.id{font-weight:700;color:var(--teal);white-space:nowrap}
+td.ok{color:var(--teal);font-weight:700;white-space:nowrap}
+.count{font-size:14px;color:var(--soft)}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px}
+.ba img,.shot img{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;display:block;background:var(--panel)}
+.ba p{font-size:14px;color:var(--soft);margin-top:8px}
+.model{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px;margin-top:24px}
+.model .fig{min-height:520px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.node rect{fill:var(--bg);stroke:var(--soft);stroke-width:1.2;cursor:pointer}
+.node.fact rect{stroke:var(--teal);stroke-width:2.2}
+.node.helper rect{stroke-dasharray:4 3}
+.node.on rect{fill:var(--tealsoft);stroke:var(--or);stroke-width:2.6}
+.node text{fill:var(--ink);font-weight:600;pointer-events:none}
+.node .sub{fill:var(--soft);font-weight:400;font-size:12px}
+.edge{stroke:var(--soft);stroke-width:1.4;fill:none}
+.edge.off{stroke:var(--orink);stroke-dasharray:6 4}
+.card{border:1px solid var(--line);border-radius:12px;padding:18px;background:var(--bg)}
+.card h3{margin-top:4px}
+.kv{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;margin:14px 0;font-size:14.5px}
+.kv dt{color:var(--soft)}
+.kv dd{margin:0}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--orink)}
+.ms{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.m{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.m h3{font-size:19px}
+.m p{font-size:14.5px;color:var(--soft)}
+pre{margin:0;background:var(--panel);border-radius:8px;padding:10px 12px;font:12.5px/1.5 'JetBrains Mono',ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.res{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;align-items:center;margin-top:auto}
+.res b{font-variant-numeric:tabular-nums;color:var(--teal)}
+.copy{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;min-height:36px;padding:0 10px;cursor:pointer;margin-left:auto}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-top:20px}
+.shot{flex:0 0 min(100%,940px);scroll-snap-align:start;margin:0}
+.shot p{margin-top:10px;font-size:15px}
+.gnav{display:flex;gap:8px;margin-top:12px}
+.fs{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px;margin-top:24px}
+.f{border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.f h3{font-size:20px}
+.f>p{font-size:14.5px;color:var(--soft)}
+.rows{display:grid;gap:6px}
+.r{display:grid;grid-template-columns:8.5em minmax(0,1fr) 5.4em;gap:10px;align-items:center;font-size:14px}
+.r span:first-child{text-align:right;color:var(--soft)}
+.r i{display:block;height:14px;background:var(--teal2);border-radius:0 3px 3px 0}
+.r i.hi{background:var(--or)}
+.r b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.acts{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;margin-top:24px}
+.lims{display:grid;gap:10px}
+.lims div{background:var(--panel);border-radius:8px;padding:12px 14px;font-size:14.5px;border-left:4px solid var(--or)}
+.lims b{display:block}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:12px;margin-top:20px}
+.team div{background:var(--bar);color:#eef5f3;border-radius:10px;padding:16px}
+.team b{display:block;font-family:Fraunces,Georgia,serif;font-size:22px}
+.team span{color:#a9c4c0;font-size:14px}
+footer{border-top:1px solid var(--line);font-size:13.5px;color:var(--soft)}
+@media(max-width:900px){.ov,.model,.acts{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:repeat(3,minmax(0,1fr))}.st{border-bottom:1px solid var(--line)}}
+@media(max-width:600px){.app{padding-top:10px;gap:4px}.logo{font-size:20px}nav{flex-basis:100%}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.ba{grid-template-columns:minmax(0,1fr)}.model .fig{min-height:600px}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:8px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--soft)}.ms,.fs{grid-template-columns:minmax(0,1fr)}.r{grid-template-columns:7.4em minmax(0,1fr) 4.8em}}
+@media(prefers-reduced-motion:no-preference){.grow{transform-origin:left;animation:g .6s ease-out both}@keyframes g{from{transform:scaleX(0)}}}
+</style>
+</head>
+<body>
+<header class="app">
+  <span class="logo"><i></i>KIJIJI <span>COMMERCE</span></span>
+  <nav id="nav" aria-label="Project sections">
+    <a href="#overview">Overview</a><a href="#pipeline">Cleaning</a><a href="#model">Model</a><a href="#measures">DAX measures</a><a href="#validation">Validation</a><a href="#dashboard">Dashboard</a><a href="#findings">Findings</a><a href="#actions">Actions</a>
+  </nav>
+  <button class="tbtn" id="theme" type="button" aria-label="Switch light or dark theme">Dark</button>
+</header>
+
+<main>
+<section id="v-overview" class="band"><div class="wrap">
+  <h1>Kijiji Commerce: every store reached only about half of its target</h1>
+  <p class="lead">DSA 3050A end-semester Power BI practical. A trustworthy, refreshable management report for a Kenyan omnichannel retailer, built from seven raw CSV files covering January 2024 to December 2025.</p>
+  <div class="figs">
+    <div><span class="fig-n">KES 820M</span><small>net revenue, completed orders only</small></div>
+    <div><span class="fig-n">27.9%</span><small>gross margin (KES 229M gross profit)</small></div>
+    <div><span class="fig-n">11,564</span><small>completed orders; 436 cancelled excluded</small></div>
+    <div class="warn"><span class="fig-n">51.7%</span><small>target attainment; 268 of 288 store-months missed</small></div>
+    <div class="warn"><span class="fig-n">4.7%</span><small>of units returned (KES 40.9M)</small></div>
+    <div><span class="fig-n">6 / 6</span><small>hand-calculated checks passed</small></div>
+  </div>
+  <div class="ov">
+    <div class="box">
+      <h3>Target attainment by store, 2024–2025</h3>
+      <p class="muted" style="font-size:14px">Net revenue ÷ revenue target. The lowest store is marked in orange.</p>
+      <div class="fig" id="chart"><svg role="img" aria-label="Horizontal bars of target attainment for 12 stores, from 48.4% to 55.0%"></svg></div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:10px">The exam in six parts</h3>
+      <div class="eps" id="eps"></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="v-pipeline" class="band" hidden><div class="wrap">
+  <h2>From seven raw CSV files to a clean model, without deleting a single row</h2>
+  <p class="lead">Every change is a named Power Query step with its reason. Problems are fixed, flagged in an audit column, or documented; none are hidden.</p>
+  <div class="flow">
+    <div class="st"><span class="fig-n">7</span><h3>Sources</h3><p>orders, lines, products, customers, stores, returns, targets</p></div>
+    <div class="st"><span class="fig-n">10</span><h3>Issues logged</h3><p>dates, discounts, labels, types, grain, keys</p></div>
+    <div class="st hl"><span class="fig-n">15</span><h3>Key steps</h3><p>parameter, trimming, parsing, merges, quality flag</p></div>
+    <div class="st"><span class="fig-n">0</span><h3>Rows deleted</h3><p>anomalies flagged or documented instead</p></div>
+    <div class="st"><span class="fig-n">36,073</span><h3>Fact lines</h3><p>same count before and after every merge</p></div>
+    <div class="st"><span class="fig-n">0</span><h3>Orphan keys</h3><p>every relationship is clean one-to-many</p></div>
+  </div>
+  <div class="tools" id="qchips"><input type="search" id="q" placeholder="Search steps, e.g. discount" aria-label="Search transformation steps"></div>
+  <p class="count" id="qcount"></p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Step</th><th>Query</th><th>Transformation</th><th>Why</th><th>Rows / effect</th></tr></thead><tbody id="steps"></tbody></table></div>
+  <div class="ba">
+    <div><img src="img/pqb.jpg" alt="SalesChannel column before cleaning, with 8 distinct values" loading="lazy"><p><b>Before:</b> SalesChannel had 8 distinct values because of extra spaces and lower case.</p></div>
+    <div><img src="img/pqa.jpg" alt="SalesChannel column after cleaning, with 4 distinct values" loading="lazy"><p><b>After:</b> 4 values (In-store, Web, Mobile App, Marketplace) and no UNMAPPED rows.</p></div>
+  </div>
+</div></section>
+
+<section id="v-model" class="band" hidden><div class="wrap">
+  <h2>A star schema: three fact tables share the same dimensions</h2>
+  <p class="lead">Select a table to see its grain, key and why it exists. Solid lines filter one way, from dimension to fact. The dashed orange line is the inactive return-date relationship, used only inside one measure.</p>
+  <div class="model">
+    <div class="fig" id="schema"><svg role="img" aria-label="Star schema diagram of the model tables and their relationships"></svg></div>
+    <div class="card" id="detail" aria-live="polite"></div>
+  </div>
+  <div class="ba" style="grid-template-columns:minmax(0,1fr)"><div><img src="img/model.jpg" alt="Power BI model view" loading="lazy"><p>The same model in Power BI's model view.</p></div></div>
+</div></section>
+
+<section id="v-measures" class="band" hidden><div class="wrap">
+  <h2>DAX measures that count completed orders only and subtract returns once</h2>
+  <p class="lead">Every sales measure uses KEEPFILTERS(OrderStatus = "Completed"), every ratio uses DIVIDE, and Revenue Target returns blank below its store-month grain. The value shown is the measure's total for all stores, 2024–2025.</p>
+  <div class="tools" id="mchips"><input type="search" id="mq" placeholder="Search measures, e.g. target" aria-label="Search measures"></div>
+  <p class="count" id="mcount"></p>
+  <div class="ms" id="ms"></div>
+</div></section>
+
+<section id="v-validation" class="band" hidden><div class="wrap">
+  <h2>Six hand calculations, six exact matches</h2>
+  <p class="lead">For each test the raw CSV rows were filtered by ID, the expected value was worked out by hand from the business rules, and the result was compared with a DAX query in the PBIX.</p>
+  <div class="scroll" style="margin-top:24px"><table class="stack"><thead><tr><th>Test</th><th>Case</th><th>Input</th><th>Expected = PBIX</th><th>What it proves</th><th>Result</th></tr></thead><tbody id="tests"></tbody></table></div>
+  <div class="figs" style="margin-top:28px">
+    <div><span class="fig-n">926.9M</span><small>Gross sales (KES)</small></div>
+    <div><span class="fig-n">−65.6M</span><small>Discounts</small></div>
+    <div><span class="fig-n">−40.9M</span><small>Returns</small></div>
+    <div><span class="fig-n">820.4M</span><small>Net revenue</small></div>
+    <div><span class="fig-n">−591.1M</span><small>Cost of goods</small></div>
+    <div><span class="fig-n">229.2M</span><small>Gross profit</small></div>
+  </div>
+  <p class="count" style="margin-top:10px">Control totals, KES, all stores, 2024–2025. The close, reopen and refresh test gave the same totals.</p>
+</div></section>
+
+<section id="v-dashboard" class="band" hidden><div class="wrap">
+  <h2>Four report pages from performance to decisions, plus drill-through and a tooltip</h2>
+  <p class="lead">Three slicers on every page, cross-filtering, page-navigator buttons, right-click drill-through to Store Detail, and a report-page tooltip. Use the arrow keys or the buttons to browse.</p>
+  <div class="gal" id="gal" tabindex="0" aria-label="Dashboard screenshots"></div>
+  <div class="gnav"><button class="chip" id="prev">Previous</button><button class="chip" id="next">Next</button><span class="count" id="gpos" style="align-self:center"></span></div>
+</div></section>
+
+<section id="v-findings" class="band" hidden><div class="wrap">
+  <h2>Five findings, each with its number and its comparison</h2>
+  <p class="lead">These are observed patterns in synthetic data. A dashboard pattern alone does not prove the cause.</p>
+  <div class="fs" id="fs"></div>
+</div></section>
+
+<section id="v-actions" class="band" hidden><div class="wrap">
+  <h2>Four actions for management, and what the evidence cannot say</h2>
+  <div class="acts">
+    <div class="scroll"><table class="stack"><thead><tr><th>#</th><th>Action</th><th>Supporting metric</th><th>Risk</th></tr></thead><tbody id="recs"></tbody></table></div>
+    <div class="lims" id="lims"></div>
+  </div>
+  <h3 style="margin-top:36px">Author</h3>
+  <div class="team"><div><b>Susan Wanjiru</b><span>Student ID 673011 · DSA 3050A · USIU-Africa</span></div></div>
+</div></section>
+</main>
+<footer class="band"><div class="wrap">Data: Kijiji Commerce synthetic teaching dataset (fictional retailer; no real customers). Built in Power BI Desktop. Source files, PBIX and documentation are in this repository.</div></footer>
+
+<script type="application/json" id="data">{"steps": [{"id": "P1", "q": "All queries", "step": "SourceFolder parameter", "op": "Every File.Contents path reads from one text parameter", "why": "A hard-coded path breaks on another computer. Changing one value lets anyone refresh the report from their own copy of data/raw/.", "rows": "7 source queries"}, {"id": "P2", "q": "All queries", "step": "Promoted Headers", "op": "Table.PromoteHeaders", "why": "Some imports loaded the header row as data (Column1…Column7), so no column had a usable name.", "rows": "All 7 tables"}, {"id": "P3", "q": "All queries", "step": "Trimmed and Cleaned Text", "op": "Text.Clean(Text.Trim(_)) on every text column", "why": "Leading and trailing spaces split one value into two (\" web \" vs \"Web\") and can break key matches.", "rows": "All text columns"}, {"id": "P4", "q": "orders", "step": "Standardised Sales Channel", "op": "Lower-case, then explicit mapping to 4 labels; anything else becomes UNMAPPED", "why": "Channel charts would show 8 bars. An explicit map means an unexpected new value is visible, not silently merged or dropped.", "rows": "226 orders fixed; 8 → 4 values"}, {"id": "P5", "q": "orders", "step": "Flagged Order Date Format", "op": "Flag rows written as dd/mm/yyyy vs yyyy-mm-dd", "why": "Two date formats in one column. 174 slash dates have a day above 12, which proves day/month/year.", "rows": "292 orders flagged"}, {"id": "P6", "q": "orders", "step": "Parsed Mixed Order Dates", "op": "Date.FromText with an explicit format and culture for each pattern; raw text kept as OrderDateRaw", "why": "Automatic detection depends on the PC locale and would move sales into the wrong month. The raw column is an audit trail.", "rows": "12,000 valid dates; 0 errors"}, {"id": "P7", "q": "order_lines", "step": "Flagged Blank Discount", "op": "Audit column DiscountWasBlank", "why": "Records which discounts were filled, so the change can be traced.", "rows": "539 lines flagged"}, {"id": "P8", "q": "order_lines", "step": "Replaced Blank Discount With Zero", "op": "Replace \"\" with 0 (business rule 9)", "why": "A blank discount makes Qty × Price × (1 − blank) blank, so real sales would vanish from revenue.", "rows": "539 lines; 0 empty after"}, {"id": "P9", "q": "products", "step": "Standardised Category Case", "op": "Text.Proper after trimming", "why": "Category charts would show 7 categories and split margins.", "rows": "3 products; 7 → 4 values"}, {"id": "P10", "q": "All queries", "step": "Set Numeric / Currency Types", "op": "Table.TransformColumnTypes with culture en-US", "why": "Text numbers cannot be summed; an explicit culture keeps the decimal point correct on any PC.", "rows": "All numeric columns typed"}, {"id": "P11", "q": "order_lines", "step": "Merged Order Header", "op": "Left join to the cleaned orders staging query (load disabled)", "why": "Order date, store, customer, channel and status live on the header. One line-grain fact keeps the star schema simple.", "rows": "36,073 rows before and after"}, {"id": "P12", "q": "order_lines", "step": "Grouped Returns By Line + merge", "op": "Group returns by LineID, then left join; nulls → 0", "why": "Joining returns directly could repeat a line with two returns and double its revenue.", "rows": "ReturnRecords max = 1; Σ 4,067 units both sides"}, {"id": "P13", "q": "order_lines", "step": "Added Line Quality Check", "op": "Rule-based text flag for invalid quantity, discount, price or returns", "why": "Invalid rows are flagged, not deleted, so totals stay honest and auditable.", "rows": "36,073 lines = \"OK\""}, {"id": "P14", "q": "Every table", "step": "Removed Duplicate …ID", "op": "Table.Distinct on the key", "why": "A safeguard so every relationship stays one-to-many.", "rows": "0 rows removed"}, {"id": "P15", "q": "orders", "step": "Load disabled", "op": "Staging query only", "why": "Avoids a second header-grain fact table in the model.", "rows": "Merged into order_lines"}, {"id": "DQ8", "q": "customers", "step": "JoinDate after OrderDate", "op": "Documented, not changed", "why": "It does not affect any KPI, and changing it would be guessing.", "rows": "740 orders"}, {"id": "DQ9", "q": "returns", "step": "Returns dated Jan 2026", "op": "Kept; Calendar runs to 31 Jan 2026; report filter hides 2026", "why": "Returns are valued on the order date. Deleting them would understate returns.", "rows": "66 returns (119 units)"}, {"id": "DQ10", "q": "order_lines", "step": "Cancelled orders", "op": "Kept in data; excluded in DAX with KEEPFILTERS", "why": "Keeps cancellations auditable while never counting them as sales.", "rows": "436 orders; KES 34.8M gross"}], "measures": [{"name": "Gross Sales", "folder": "1 Sales Waterfall", "expr": "CALCULATE (\n    SUMX ( order_lines, order_lines[Quantity] * order_lines[UnitPriceKES] ),\n    KEEPFILTERS ( order_lines[OrderStatus] = \"Completed\" )\n)", "desc": "Quantity × unit selling price before discount, completed orders only.", "val": "KES 926,851,980"}, {"name": "Net Sales Before Returns", "folder": "1 Sales Waterfall", "expr": "CALCULATE (\n    SUMX (\n        order_lines,\n        order_lines[Quantity] * order_lines[UnitPriceKES] * ( 1 - order_lines[DiscountPct] / 100 )\n    ),\n    KEEPFILTERS ( order_lines[OrderStatus] = \"Completed\" )\n)", "desc": "Sales after line discount, before returns. Blank discounts are 0 (cleaned in Power Query).", "val": "KES 861,262,393"}, {"name": "Discount Amount", "folder": "1 Sales Waterfall", "expr": "[Gross Sales] - [Net Sales Before Returns]", "desc": "Gross Sales − Net Sales Before Returns (the discount step of the waterfall).", "val": "KES 65,589,587"}, {"name": "Discount Rate %", "folder": "1 Sales Waterfall", "expr": "DIVIDE ( [Discount Amount], [Gross Sales] )", "desc": "Discount as a share of gross sales.", "val": "7.1%"}, {"name": "Returns Value", "folder": "2 Returns and Profitability", "expr": "CALCULATE (\n    SUMX (\n        order_lines,\n        order_lines[ReturnedQty] * order_lines[UnitPriceKES] * ( 1 - order_lines[DiscountPct] / 100 )\n    ),\n    KEEPFILTERS ( order_lines[OrderStatus] = \"Completed\" )\n)", "desc": "ReturnedQty × UnitPrice × (1 − Discount/100). Shown as a positive value and subtracted exactly once in Net Revenue.", "val": "KES 40,896,212"}, {"name": "Net Revenue", "folder": "2 Returns and Profitability", "expr": "[Net Sales Before Returns] - [Returns Value]", "desc": "Net Sales Before Returns − Returns Value. Shipping is excluded.", "val": "KES 820,366,180"}, {"name": "COGS", "folder": "2 Returns and Profitability", "expr": "CALCULATE (\n    SUMX (\n        order_lines,\n        ( order_lines[Quantity] - order_lines[ReturnedQty] ) * RELATED ( products[UnitCostKES] )\n    ),\n    KEEPFILTERS ( order_lines[OrderStatus] = \"Completed\" )\n)", "desc": "(Quantity − ReturnedQty) × product UnitCostKES. Returned units are not costed.", "val": "KES 591,135,626"}, {"name": "Gross Profit", "folder": "2 Returns and Profitability", "expr": "[Net Revenue] - [COGS]", "desc": "Net Revenue − COGS.", "val": "KES 229,230,554"}, {"name": "Gross Margin %", "folder": "2 Returns and Profitability", "expr": "DIVIDE ( [Gross Profit], [Net Revenue] )", "desc": "Gross Profit / Net Revenue.", "val": "27.9%"}, {"name": "Returns Margin Impact", "folder": "2 Returns and Profitability", "expr": "CALCULATE (\n    SUMX (\n        order_lines,\n        order_lines[ReturnedQty]\n            * ( order_lines[UnitPriceKES] * ( 1 - order_lines[DiscountPct] / 100 ) - RELATED ( products[UnitCostKES] ) )\n    ),\n    KEEPFILTERS ( order_lines[OrderStatus] = \"Completed\" )\n)", "desc": "Gross profit lost on returned units (net price − unit cost) × returned qty.", "val": "KES 11.5M"}, {"name": "Returns Value (by Reason)", "folder": "2 Returns and Profitability", "expr": "CALCULATE (\n    SUMX (\n        returns,\n        returns[ReturnQty] * RELATED ( order_lines[UnitPriceKES] ) * ( 1 - RELATED ( order_lines[DiscountPct] ) / 100 )\n    ),\n    KEEPFILTERS ( order_lines[OrderStatus] = \"Completed\" )\n)", "desc": "Return value computed from the returns table so it can be split by ReturnReason. Total equals Returns Value.", "val": ""}, {"name": "Completed Orders", "folder": "3 Orders and Returns", "expr": "CALCULATE (\n    DISTINCTCOUNT ( order_lines[OrderID] ),\n    KEEPFILTERS ( order_lines[OrderStatus] = \"Completed\" )\n)", "desc": "Distinct completed OrderIDs (not lines).", "val": "11,564"}, {"name": "Cancelled Orders", "folder": "3 Orders and Returns", "expr": "CALCULATE (\n    DISTINCTCOUNT ( order_lines[OrderID] ),\n    KEEPFILTERS ( order_lines[OrderStatus] = \"Cancelled\" )\n)", "desc": "Distinct cancelled OrderIDs (audit only).", "val": "436"}, {"name": "Cancelled Gross Value (Excluded)", "folder": "3 Orders and Returns", "expr": "CALCULATE (\n    SUMX ( order_lines, order_lines[Quantity] * order_lines[UnitPriceKES] ),\n    KEEPFILTERS ( order_lines[OrderStatus] = \"Cancelled\" )\n)", "desc": "Gross value of cancelled orders, which is excluded from all sales KPIs (audit only).", "val": "KES 34.8M"}, {"name": "Average Order Value", "folder": "3 Orders and Returns", "expr": "DIVIDE ( [Net Revenue], [Completed Orders] )", "desc": "Net Revenue / Completed Orders.", "val": "KES 70,941"}, {"name": "Units Sold", "folder": "3 Orders and Returns", "expr": "CALCULATE (\n    SUM ( order_lines[Quantity] ),\n    KEEPFILTERS ( order_lines[OrderStatus] = \"Completed\" )\n)", "desc": "Units on completed lines.", "val": "86,383"}, {"name": "Units Returned", "folder": "3 Orders and Returns", "expr": "CALCULATE (\n    SUM ( order_lines[ReturnedQty] ),\n    KEEPFILTERS ( order_lines[OrderStatus] = \"Completed\" )\n)", "desc": "Returned units on completed lines.", "val": "4,067"}, {"name": "Return Rate %", "folder": "3 Orders and Returns", "expr": "DIVIDE ( [Units Returned], [Units Sold] )", "desc": "Return Rate % =", "val": "4.7%"}, {"name": "Return Value Rate %", "folder": "3 Orders and Returns", "expr": "DIVIDE ( [Returns Value], [Net Sales Before Returns] )", "desc": "Financial return rate: Returns Value / Net Sales Before Returns (both KES).", "val": "4.7%"}, {"name": "Units Returned (Return Date)", "folder": "3 Orders and Returns", "expr": "CALCULATE (\n    SUM ( returns[ReturnQty] ),\n    USERELATIONSHIP ( returns[ReturnDate], Calendar[Date] ),\n    CROSSFILTER ( order_lines[OrderDate], Calendar[Date], NONE ),\n    KEEPFILTERS ( order_lines[OrderStatus] = \"Completed\" )\n)", "desc": "Returned units by return-event date (activates the inactive ReturnDate relationship and switches off the order-date path).", "val": ""}, {"name": "Shipping Cost (Reporting Only)", "folder": "3 Orders and Returns", "expr": "CALCULATE (\n    SUM ( order_lines[ShippingKES] ),\n    KEEPFILTERS ( order_lines[OrderStatus] = \"Completed\" )\n)", "desc": "Shipping per line. Reporting only; never added to revenue (rule 8).", "val": ""}, {"name": "Revenue Target", "folder": "4 Targets", "expr": "VAR UnsupportedFilter =\n    ISFILTERED ( order_lines[SalesChannel] )\n        || ISFILTERED ( order_lines[PaymentMethod] )\n        || ISFILTERED ( order_lines[OrderStatus] )\n        || ISCROSSFILTERED ( products )\n        || ISCROSSFILTERED ( customers )\nRETURN\n    IF ( UnsupportedFilter, BLANK (), SUM ( monthly_targets[RevenueTargetKES] ) )", "desc": "Sum of store-month targets. BLANK when a filter below target grain (channel, payment, status, product, customer) is active.", "val": "KES 1,588,090,278"}, {"name": "Target Attainment %", "folder": "4 Targets", "expr": "DIVIDE ( [Net Revenue], [Revenue Target] )", "desc": "Net Revenue / Revenue Target.", "val": "51.7%"}, {"name": "Target Variance", "folder": "4 Targets", "expr": "IF ( ISBLANK ( [Revenue Target] ), BLANK (), [Net Revenue] - [Revenue Target] )", "desc": "Net Revenue − Revenue Target (negative = shortfall).", "val": "−KES 767,724,098"}, {"name": "Months Below Target", "folder": "4 Targets", "expr": "SUMX (\n    SUMMARIZE ( monthly_targets, stores[StoreID], Calendar[Year-Month] ),\n    IF ( [Target Attainment %] < 1, 1, 0 )\n)", "desc": "Number of store-months where attainment < 100%.", "val": "268"}, {"name": "Profit Bridge Value", "folder": "2 Returns and Profitability", "expr": "VAR StepName = SELECTEDVALUE ( 'Profit Bridge'[Step] )\nRETURN\n    SWITCH (\n        StepName,\n        \"Gross sales\", [Gross Sales],\n        \"Discounts\", - [Discount Amount],\n        \"Returns\", - [Returns Value],\n        \"Cost of goods\", - [COGS]\n    )", "desc": "Feeds the waterfall on page 3. Profit Bridge is a 4-row DATATABLE (Gross sales, Discounts, Returns, Cost of goods) with no relationship. The measure reads the step on the axis with SELECTEDVALUE and returns the matching measure, negated for deductions. The waterfall total therefore equals Gross Profit (KES 229.2M).", "val": "Total = KES 229,230,554"}], "tests": [{"id": "V1", "case": "Completed order O000001", "input": "4 lines, one blank discount, no return", "result": "Net Revenue 117,656.22 · COGS 84,868 · Gross Profit 32,788.22", "proves": "Blank discount counted as 0; orders counted once"}, {"id": "V2", "case": "Cancelled order O000030", "input": "Status Cancelled, gross 20,112.81", "result": "Sales blank · Cancelled Gross Value 20,112.81", "proves": "Cancelled orders excluded from every sales KPI"}, {"id": "V3", "case": "Return R00001 (line O000011-L2)", "input": "1 of 4 units returned, 15% discount", "result": "Net 61,417.80 − returns 15,354.45 = 46,063.35 · GP 7,462.35", "proves": "Returns subtracted once, at the discounted price"}, {"id": "V4", "case": "Target S01, January 2024", "input": "One target row; 49 completed orders", "result": "Target 8,145,028 · Net Revenue 3,673,254.08 · 45.1%", "proves": "Target not repeated per order"}, {"id": "V5", "case": "Grain safety", "input": "Row and unit counts", "result": "36,073 lines = 36,073 LineIDs · 4,067 units both sides", "proves": "Merges did not duplicate rows"}, {"id": "V6", "case": "Mixed date O000041", "input": "Raw 26/09/2025", "result": "Parsed as 26 Sep 2025", "proves": "Day/month dates read correctly"}]}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const views=['overview','pipeline','model','measures','validation','dashboard','findings','actions'];
+const route=()=>{const h=location.hash.slice(1);const v=views.includes(h)?h:'overview';for(const x of views)$('v-'+x).hidden=x!==v;for(const a of $('nav').querySelectorAll('a'))a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(v==='overview')drawChart();if(v==='model')drawSchema();window.scrollTo(0,0)};
+
+// theme toggle
+const root=document.documentElement;let th=null;try{th=localStorage.getItem('kj-theme')}catch(_){}
+const setTh=t=>{if(t)root.dataset.theme=t;else delete root.dataset.theme;const dark=t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches;$('theme').textContent=dark?'Light':'Dark'};setTh(th);
+$('theme').onclick=()=>{const dark=$('theme').textContent==='Light';th=dark?'light':'dark';try{localStorage.setItem('kj-theme',th)}catch(_){}setTh(th);drawChart();drawSchema()};
+
+// ---- overview chart ----
+const stores=[['Central Hub 1',48.4],['Rift Valley Hub 1',49.1],['Central Hub 3',49.5],['Rift Valley Hub 3',50.5],['Central Hub 2',50.8],['Coast Hub 1',51.0],['Coast Hub 2',52.9],['Coast Hub 3',53.0],['Nairobi Hub 2',53.1],['Rift Valley Hub 2',53.2],['Nairobi Hub 1',53.8],['Nairobi Hub 3',55.0]];
+const cs=$('chart').querySelector('svg');
+function drawChart(){const W=cs.clientWidth,H=cs.clientHeight;if(!W)return;const lw=W<420?96:124,m={l:lw,r:52,t:8,b:26},iw=W-m.l-m.r,ih=H-m.t-m.b,rh=ih/stores.length,x=v=>m.l+v/100*iw;let g='';for(const t of [0,25,50,75,100])g+=`<line x1="${x(t)}" x2="${x(t)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--line)"/><text x="${x(t)}" y="${H-8}" text-anchor="middle">${t}%</text>`;g+=`<line x1="${x(100)}" x2="${x(100)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--ink)" stroke-dasharray="4 3"/>`;stores.forEach((s,i)=>{const y=m.t+i*rh+rh*.18,h=rh*.64,lo=i===0;g+=`<text x="${m.l-8}" y="${y+h/2+4}" text-anchor="end"${lo?' class="lab"':''}>${W<420?s[0].replace('Rift Valley','R. Valley'):s[0]}</text><rect class="grow" x="${m.l}" y="${y}" width="${x(s[1])-m.l}" height="${h}" rx="2" fill="${lo?'var(--or)':'var(--teal2)'}"/><text class="lab" x="${x(s[1])+6}" y="${y+h/2+4}">${s[1].toFixed(1)}%</text>`});g+=`<text x="${x(100)-4}" y="${m.t+10}" text-anchor="end">target = 100%</text>`;cs.innerHTML=g}
+new ResizeObserver(drawChart).observe(cs);
+
+const eps=[['A','Import, profile, clean','7 CSVs, 10 data-quality issues, named Power Query steps','pipeline'],['B','Data model','Star schema, Calendar, one inactive relationship','model'],['C','DAX and validation','26 measures; 6 hand-calculated checks','measures'],['D','Report pages','4 pages, 3 slicers, drill-through, tooltip, navigation','dashboard'],['E','Insights','5 findings and 4 prioritised recommendations','findings'],['F','Documentation','README, executive summary, refresh test, GitHub','validation']];
+$('eps').innerHTML=eps.map(e=>`<a class="ep" href="#${e[3]}"><b>PART<span>${e[0]}</span></b><div><strong>${e[1]}</strong><em>${e[2]}</em></div></a>`).join('');
+
+// ---- pipeline ----
+const qs=['All',...new Set(D.steps.map(s=>s.q))];let qf='All';
+$('qchips').insertAdjacentHTML('afterbegin',qs.map(q=>`<button class="chip" data-q="${esc(q)}" aria-pressed="${q==='All'}">${esc(q)}</button>`).join(''));
+function renderSteps(){const t=$('q').value.toLowerCase();const r=D.steps.filter(s=>(qf==='All'||s.q===qf)&&(!t||Object.values(s).join(' ').toLowerCase().includes(t)));$('steps').innerHTML=r.map(s=>`<tr><td class="id" data-l="Step">${esc(s.id)}</td><td data-l="Query">${esc(s.q)}</td><td data-l="Transform"><b>${esc(s.step)}</b><br><span class="muted">${esc(s.op)}</span></td><td data-l="Why">${esc(s.why)}</td><td data-l="Effect">${esc(s.rows)}</td></tr>`).join('')||'<tr><td colspan="5">No steps match.</td></tr>';$('qcount').textContent=`${r.length} of ${D.steps.length} steps`}
+$('qchips').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;qf=b.dataset.q;for(const c of $('qchips').querySelectorAll('[data-q]'))c.setAttribute('aria-pressed',c===b);renderSteps()});
+$('q').addEventListener('input',renderSteps);renderSteps();
+
+// ---- model ----
+const T={
+ order_lines:{t:'fact',p:[.5,.5],grain:'One order line',rows:'36,073',key:'LineID',cols:'OrderID, OrderDate, StoreID, CustomerID, ProductID, SalesChannel, PaymentMethod, OrderStatus, Quantity, UnitPriceKES, DiscountPct, ReturnedQty',why:'The sales fact. Order header columns were merged in from the cleaned orders query, so every KPI works at one grain. OrderID stays as a degenerate dimension for counting orders.'},
+ returns:{t:'fact',p:[.84,.82],grain:'One return event',rows:'2,353',key:'ReturnID',cols:'LineID, ReturnDate, ReturnQty, ReturnReason',why:'Return reasons and return-event timing. Filtered by order_lines, so return reasons follow every sales slicer.'},
+ monthly_targets:{t:'fact',p:[.16,.82],grain:'One store per month',rows:'288',key:'TargetID',cols:'StoreID, MonthStart, RevenueTargetKES',why:'Targets stay at their own grain and are never joined to order lines. Otherwise each target would repeat on every line and be inflated many times.'},
+ Calendar:{t:'dim',p:[.16,.2],grain:'One day, 1 Jan 2024 – 31 Jan 2026',rows:'762',key:'Date (marked date table)',cols:'Year, Quarter, Month Number, Month Name, Year-Month, Month Start, Is Order Period',why:'Shared by sales and targets, so one Year slicer filters both. It runs to Jan 2026 so late returns have a matching date; a report filter hides 2026.'},
+ stores:{t:'dim',p:[.5,.12],grain:'One store',rows:'12',key:'StoreID',cols:'StoreName, Region, StoreType',why:'Conformed dimension: filters sales and targets together, which makes target attainment by store possible.'},
+ customers:{t:'dim',p:[.84,.2],grain:'One customer',rows:'2,200',key:'CustomerID',cols:'CustomerSegment, County, AcquisitionChannel, JoinDate',why:'Segment, county and acquisition channel analysis on page 2.'},
+ products:{t:'dim',p:[.86,.5],grain:'One product',rows:'120',key:'ProductID',cols:'ProductName, Category, Subcategory, Brand, ListPriceKES, UnitCostKES',why:'Category and brand analysis, and the unit cost used for COGS.'},
+ 'Profit Bridge':{t:'helper',p:[.5,.9],grain:'One waterfall step',rows:'4',key:'Step',cols:'Step, StepOrder (hidden, for sorting)',why:'A disconnected helper table. Its measure returns gross sales, then each deduction, so the page 3 waterfall ends at gross profit. It has no relationship on purpose.'}
+};
+const E=[['Calendar','order_lines'],['stores','order_lines'],['customers','order_lines'],['products','order_lines'],['order_lines','returns'],['stores','monthly_targets'],['Calendar','monthly_targets'],['Calendar','returns',1]];
+let sel='order_lines';const ss=$('schema').querySelector('svg');
+function drawSchema(){const W=ss.clientWidth,H=ss.clientHeight;if(!W)return;const nar=W<560,nw=nar?Math.min(140,W*.42):Math.min(160,W/4.8),nh=48,NN={stores:[.5,.05],Calendar:[.24,.19],customers:[.76,.19],order_lines:[.5,.4],products:[.76,.6],monthly_targets:[.24,.78],returns:[.76,.82],'Profit Bridge':[.38,.95]},P=n=>{const c=nar?NN[n]:T[n].p;return{x:Math.max(nw/2+6,Math.min(W-nw/2-6,c[0]*W)),y:Math.max(nh/2+6,Math.min(H-nh/2-6,c[1]*H))}};let g='';for(const [a,b,off] of E){const p=P(a),q=P(b);let d=`M${p.x} ${p.y}L${q.x} ${q.y}`;if(off){const mx=(p.x+q.x)/2,my=Math.max(p.y,q.y)+H*.12;d=`M${p.x} ${p.y}Q${mx} ${my} ${q.x} ${q.y}`}g+=`<path class="edge${off?' off':''}" d="${d}"/>`;const lx=p.x+(q.x-p.x)*.3,ly=p.y+(q.y-p.y)*.3,kx=p.x+(q.x-p.x)*.72,ky=p.y+(q.y-p.y)*.72;if(!off)g+=`<text class="lab" x="${lx}" y="${ly-4}" text-anchor="middle">1</text><text class="lab" x="${kx}" y="${ky-4}" text-anchor="middle">*</text>`}for(const n in T){const p=P(n),t=T[n];g+=`<g class="node ${t.t}${n===sel?' on':''}" data-n="${n}" tabindex="0" role="button" aria-label="${n}"><rect x="${p.x-nw/2}" y="${p.y-nh/2}" width="${nw}" height="${nh}" rx="8"/><text x="${p.x}" y="${p.y-3}" text-anchor="middle">${n}</text><text class="sub" x="${p.x}" y="${p.y+14}" text-anchor="middle">${t.t==='helper'?'helper':t.t} · ${t.rows}</text></g>`}ss.innerHTML=g}
+function detail(){const t=T[sel];$('detail').innerHTML=`<span class="tag">${t.t==='fact'?'Fact table':t.t==='dim'?'Dimension':'Disconnected helper'}</span><h3>${sel}</h3><dl class="kv"><dt>Grain</dt><dd>${t.grain}</dd><dt>Rows</dt><dd>${t.rows}</dd><dt>Key</dt><dd>${t.key}</dd><dt>Columns</dt><dd>${t.cols}</dd></dl><p>${t.why}</p><p class="muted" style="margin-top:12px;font-size:14px">${E.filter(e=>e.includes(sel)).map(e=>e[0]+' → '+e[1]+(e[2]?' (ReturnDate, inactive)':'')).join('<br>')||'No relationships (by design)'}</p>`}
+const pick=n=>{if(!T[n])return;sel=n;drawSchema();detail()};
+ss.addEventListener('click',e=>{const g=e.target.closest('[data-n]');if(g)pick(g.dataset.n)});
+ss.addEventListener('keydown',e=>{const g=e.target.closest('[data-n]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(g.dataset.n)}});
+new ResizeObserver(drawSchema).observe(ss);detail();
+
+// ---- measures ----
+const fol=['All',...new Set(D.measures.map(m=>m.folder))];let mf='All';
+$('mchips').insertAdjacentHTML('afterbegin',fol.map(f=>`<button class="chip" data-f="${esc(f)}" aria-pressed="${f==='All'}">${esc(f.replace(/^\d /,''))}</button>`).join(''));
+function renderM(){const t=$('mq').value.toLowerCase();const r=D.measures.filter(m=>(mf==='All'||m.folder===mf)&&(!t||(m.name+m.expr+m.desc).toLowerCase().includes(t)));$('ms').innerHTML=r.map(m=>`<article class="m"><span class="tag">${esc(m.folder.replace(/^\d /,''))}</span><h3>${esc(m.name)}</h3><p>${esc(m.desc)}</p><pre>${esc(m.name+' =\n'+m.expr)}</pre><div class="res">${m.val?`<span>Total <b>${esc(m.val)}</b></span>`:'<span class="muted">Used by visuals with a filter</span>'}<button class="copy" data-c="${D.measures.indexOf(m)}">Copy DAX</button></div></article>`).join('')||'<p>No measures match.</p>';$('mcount').textContent=`${r.length} of ${D.measures.length} measures`}
+$('mchips').addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;mf=b.dataset.f;for(const c of $('mchips').querySelectorAll('[data-f]'))c.setAttribute('aria-pressed',c===b);renderM()});
+$('mq').addEventListener('input',renderM);
+$('ms').addEventListener('click',async e=>{const b=e.target.closest('[data-c]');if(!b)return;const m=D.measures[+b.dataset.c];try{await navigator.clipboard.writeText(`${m.name} =\n${m.expr}`);b.textContent='Copied'}catch(_){b.textContent='Copy blocked'}setTimeout(()=>b.textContent='Copy DAX',1500)});
+renderM();
+
+// ---- validation ----
+$('tests').innerHTML=D.tests.map(t=>`<tr><td class="id" data-l="Test">${esc(t.id)}</td><td data-l="Case"><b>${esc(t.case)}</b></td><td data-l="Input">${esc(t.input)}</td><td data-l="Result">${esc(t.result)}</td><td data-l="Proves">${esc(t.proves)}</td><td class="ok" data-l="Status">Pass</td></tr>`).join('');
+
+// ---- gallery ----
+const shots=[['p1','Page 1 · Executive Overview: five KPI cards, monthly net revenue vs target, revenue by region and channel, key insights'],['p2','Page 2 · Sales and Customers: category revenue vs profit, brands, store comparison, segments, acquisition channels, top and bottom products'],['p3','Page 3 · Returns and Profitability: return KPIs, return reasons, margins by category, profit-bridge waterfall, return-rate trend'],['p4','Page 4 · Target Monitoring and Decisions: target KPIs, monthly actual vs target, attainment by store, scorecard, recommendations'],['p5','Drill-through · Store Detail for Central Hub 1 (right-click a store bar → Drill through)'],['tt','Tooltip page · Store KPIs, shown when hovering a store bar']];
+$('gal').innerHTML=shots.map(s=>`<figure class="shot"><img src="img/${s[0]}.jpg" alt="${esc(s[1])}" loading="lazy"><p>${esc(s[1])}</p></figure>`).join('');
+let gi=0;const go=d=>{gi=Math.max(0,Math.min(shots.length-1,gi+d));$('gal').children[gi].scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'});$('gpos').textContent=`${gi+1} of ${shots.length}`};
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);
+$('gal').addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+$('gal').addEventListener('scroll',()=>{const g=$('gal');gi=Math.round(g.scrollLeft/(g.children[0].offsetWidth+16));$('gpos').textContent=`${gi+1} of ${shots.length}`},{passive:true});
+$('gpos').textContent=`1 of ${shots.length}`;
+
+// ---- findings ----
+const bars=(rows,max,fmt)=>`<div class="rows">${rows.map(r=>`<div class="r"><span>${r[0]}</span><i class="${r[2]?'hi':''}" style="width:${Math.abs(r[1])/max*100}%"></i><b>${fmt(r[1])}</b></div>`).join('')}</div>`;
+const F=[
+ ['I1 · Revenue','Revenue is flat: +1.7% in 2025','Net revenue by year, KES M. Q1 2025 was the weakest quarter, 11.2% below Q1 2024.',bars([['2024',406.8],['2025',413.6,1]],413.6,v=>v.toFixed(1))],
+ ['I2 · Channels','In-store leads; Marketplace trails','Net revenue by channel, KES M. Order value is similar in every channel, so the gap is order volume.',bars([['In-store',286.1],['Web',250.8],['Mobile App',197.9],['Marketplace',85.6,1]],286.1,v=>v.toFixed(1))],
+ ['I3 · Margin','Electronics has the lowest margin','Gross margin % by category. Overall 27.9%; the Sports subcategory is lowest at 20.2%.',bars([['Office',30.5],['Lifestyle',28.8],['Home',28.4],['Electronics',24.0,1]],32,v=>v.toFixed(1)+'%')],
+ ['I4 · Returns','Most return value is a fulfilment problem','Return value by reason, KES M. Wrong item + Late delivery = 52.8% of KES 40.9M.',bars([['Wrong item',11.1,1],['Late delivery',10.5,1],['Damaged',10.4],['Not as expected',8.9]],11.1,v=>v.toFixed(1))],
+ ['I5 · Targets','Every store missed target by about half','Target attainment %. 268 of 288 store-months missed; Central Hub 1 also has the highest return rate (5.1%).',bars([['Nairobi Hub 3',55.0],['Coast Hub 1',51.0],['Central Hub 1',48.4,1],['All stores',51.7]],60,v=>v.toFixed(1)+'%')]
+];
+$('fs').innerHTML=F.map(f=>`<article class="f"><span class="tag">${f[0]}</span><h3>${f[1]}</h3><p>${f[2]}</p>${f[3]}</article>`).join('');
+
+// ---- actions ----
+const R=[['R1','Review the target-setting method with Finance before using attainment to judge stores','Attainment 51.7%; targets about 2× actual in every store','Resetting targets could hide real underperformance'],['R2','Cut Wrong-item and Late-delivery returns with pick-and-pack checks and a delivery SLA','KES 21.6M of return value (52.8%); return rate 5.3% in Q4 2025','Extra cost; reasons are self-reported'],['R3','Turnaround review for Central Hub 1: return root causes, staff training, local promotion','Lowest attainment 48.4%; highest return rate 5.1%','Store gaps are small and may be noise'],['R4','Margin plan for Electronics and Sports: renegotiate cost, cap discounts, re-price','Electronics 24.0%, Sports 20.2% vs 27.9% overall','Price rises may cut volume']];
+$('recs').innerHTML=R.map(r=>`<tr><td class="id" data-l="#">${r[0]}</td><td data-l="Action">${r[1]}</td><td data-l="Metric">${r[2]}</td><td data-l="Risk">${r[3]}</td></tr>`).join('');
+const L=[['Synthetic data','Findings illustrate the method, not a real business.'],['Order-date view','Returns are valued in the order month; return-event timing uses the inactive ReturnDate relationship.'],['Join-date anomaly','740 orders have a customer join date after the order date; documented, not changed.'],['Target grain','Targets have no channel, product or customer grain, so attainment is blank under those filters.'],['Association, not cause','A pattern in the report does not prove its cause; test actions before scaling.']];
+$('lims').innerHTML='<h3>Limitations</h3>'+L.map(l=>`<div><b>${l[0]}</b>${l[1]}</div>`).join('');
+
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
